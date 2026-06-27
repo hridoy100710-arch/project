@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="সস্য - সার ও কীটনাশক গাইড। জৈব ও রাসায়নিক সার, কীটনাশক নির্দেশিকা, পোকা দমন পদ্ধতি ও পরিবেশ সুরক্ষা।">
+    <meta name="keywords" content="সার, কীটনাশক, জৈব সার, রাসায়নিক সার, কীটদমন, পেস্টিসাইড, কৃষি">
+    <meta name="author" content="Sosso Bangladesh">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="সস্য - সার ও কীটনাশক গাইড">
+    <meta property="og:description" content="বাংলাদেশি কৃষকদের জন্য সার প্রয়োগ ও কীটনাশক ব্যবহারের সম্পূর্ণ গাইড">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="bn_BD">
+
+    <link rel="icon" type="image/svg+xml" href="/vite.svg">
+    <title>সার ও কীটনাশক গাইড | সস্য - বাংলাদেশের কৃষি জ্ঞান প্ল্যাটফর্ম</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader-wrapper" id="loader">
+        <div class="loader">
+            <div class="leaf-loader"></div>
+            <p>লোড হচ্ছে...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🌾</span>
+                    <span class="logo-text">সস্য</span>
+                </a>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">হোম</a></li>
+                    <li><a href="crops.html" class="nav-link">ফসল চাষ</a></li>
+                    <li><a href="fertilizers.html" class="nav-link active">সার ও কীটনাশক</a></li>
+                    <li><a href="livestock.html" class="nav-link">গবাদি পশু</a></li>
+                    <li><a href="calendar.html" class="nav-link">ঋতু ক্যালেন্ডার</a></li>
+                    <li><a href="blog.html" class="nav-link">ব্লগ</a></li>
+                    <li><a href="about.html" class="nav-link">আমাদের সম্পর্কে</a></li>
+                    <li><a href="contact.html" class="nav-link">যোগাযোগ</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                        <span class="sun-icon">☀</span>
+                        <span class="moon-icon">☾</span>
+                    </button>
+                    <button class="search-btn" id="searchBtn" aria-label="Search">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="M21 21l-4.35-4.35"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-content">
+            <button class="search-close" id="searchClose">&times;</button>
+            <h3>কৃষি বিষয় খুঁজুন</h3>
+            <div class="search-input-wrapper">
+                <input type="text" id="searchInput" placeholder="ফসল, সার, রোগ ইত্যাদি খুঁজুন..." autocomplete="off">
+                <button class="search-submit">খুঁজুন</button>
+            </div>
+            <div class="search-results" id="searchResults">
+                <p class="search-hint">জনপ্রিয় অনুসন্ধান: ধান চাষ, গম, সার প্রয়োগ, গরু পালন</p>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Page Header with Breadcrumb -->
+        <section class="page-header section">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html">হোম</a>
+                    <span class="separator">/</span>
+                    <span class="current">সার ও কীটনাশক</span>
+                </div>
+                <h1 class="page-title">সার ও কীটনাশক গাইড</h1>
+                <p class="page-subtitle">সঠিক সার ও কীটনাশক প্রয়োগে সুস্থ ফসল ও নিরাপদ উৎপাদন</p>
+            </div>
+        </section>
+
+        <!-- Fertilizer Types Overview Section -->
+        <section class="fertilizer-overview section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">সার প্রয়োগের মূলনীতি</span>
+                    <h2 class="section-title">সার কী এবং কেন প্রয়োজন?</h2>
+                    <p class="section-subtitle">ফসলের পুষ্টি চাহিদা পূরণে সার গুরুত্বপূর্ণ ভূমিকা পালন করে</p>
+                </div>
+
+                <div class="overview-cards">
+                    <div class="overview-card">
+                        <div class="card-icon">🌱</div>
+                        <h3>সার কী?</h3>
+                        <p>সার হল প্রাকৃতিক বা কৃত্রিম উপাদান যা মাটিতে যোগ করা হয় ফসলের বৃদ্ধির জন্য প্রয়োজনীয় পুষ্টি উপাদান সরবরাহ করতে।</p>
+                    </div>
+                    <div class="overview-card">
+                        <div class="card-icon">📊</div>
+                        <h3>ফসলের পুষ্টি চাহিদা</h3>
+                        <p>প্রতিটি ফসলের বিভিন্ন পর্যায়ে বিভিন্ন পুষ্টির চাহিদা থাকে। সঠিক সার প্রয়োগ ফসলের ফলন ৩০-৪০% বাড়াতে পারে।</p>
+                    </div>
+                    <div class="overview-card">
+                        <div class="card-icon">♻️</div>
+                        <h3>টেকসই কৃষি</h3>
+                        <p>জৈব ও রাসায়নিক সারের সঠিক সমন্বয় মাটির উর্বরতা বৃদ্ধি করে এবং পরিবেশ রক্ষা করে।</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Organic Fertilizers Section -->
+        <section class="organic-fertilizers section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">প্রাকৃতিক সম্পদ</span>
+                    <h2 class="section-title">জৈব সার (জৈব সার)</h2>
+                    <p class="section-subtitle">পরিবেশবান্ধব এবং টেকসই চাষ পদ্ধতি</p>
+                </div>
+
+                <div class="fertilizer-grid">
+                    <!-- Compost -->
+                    <div class="fertilizer-card">
+                        <div class="fertilizer-header">
+                            <span class="fertilizer-icon">♻️</span>
+                            <h3>কম্পোস্ট (পচা সার)</h3>
+                        </div>
+                        <div class="fertilizer-content">
+                            <p><strong>উপাদান:</strong> গাছের পাতা, ডাল, ঘাস, খাদ্য বর্জ্য</p>
+                            <p><strong>তৈরির সময়:</strong> ৩-৪ মাস</p>
+                            <p><strong>ব্যবহারের পরিমাণ:</strong> ৫-১০ টন/হেক্টর</p>
+                            <p><strong>সুবিধা:</strong></p>
+                            <ul>
+                                <li>মাটির জৈবপদার্থ বৃদ্ধি করে</li>
+                                <li>মাটির গঠন উন্নত করে</li>
+                                <li>জল ধারণ ক্ষমতা বাড়ায়</li>
+                                <li>খরচ সাশ্রয়ী</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Cow Dung -->
+                    <div class="fertilizer-card">
+                        <div class="fertilizer-header">
+                            <span class="fertilizer-icon">🐄</span>
+                            <h3>গোবর (গবাদি পশুর গোবর)</h3>
+                        </div>
+                        <div class="fertilizer-content">
+                            <p><strong>উপাদান:</strong> গরু ও মহিষের গোবর</p>
+                            <p><strong>ব্যবহারের পরিমাণ:</strong> ৮-১০ টন/হেক্টর</p>
+                            <p><strong>NPK মাত্রা:</strong> ০.৫ - ০.৩ - ০.৫</p>
+                            <p><strong>সুবিধা:</strong></p>
+                            <ul>
+                                <li>সব ধরনের ফসলের জন্য উপযুক্ত</li>
+                                <li>মাটির উপকারী জীবাণু বৃদ্ধি করে</li>
+                                <li>দীর্ঘস্থায়ী প্রভাব ফেলে</li>
+                                <li>খরচ কম</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Green Manure -->
+                    <div class="fertilizer-card">
+                        <div class="fertilizer-header">
+                            <span class="fertilizer-icon">🌿</span>
+                            <h3>সবুজ সার (সবুজ সার)</h3>
+                        </div>
+                        <div class="fertilizer-content">
+                            <p><strong>উপাদান:</strong> ডাইনিয়া, শিম জাতীয় গাছ</p>
+                            <p><strong>ব্যবহারের সময়:</strong> বীজ বপনের আগে</p>
+                            <p><strong>নাইট্রোজেন সরবরাহ:</strong> ৮০-১০০ কেজি/হেক্টর</p>
+                            <p><strong>সুবিধা:</strong></p>
+                            <ul>
+                                <li>বায়ুমণ্ডলের নাইট্রোজেন সংরক্ষণ</li>
+                                <li>দোআঁশ মাটির জন্য বিশেষভাবে উপযোগী</li>
+                                <li>কোন খরচ ছাড়াই নাইট্রোজেন সরবরাহ</li>
+                                <li>মাটি ক্ষয় রোধ করে</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chemical Fertilizers Section -->
+        <section class="chemical-fertilizers section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">কর্মক্ষমতা বৃদ্ধি</span>
+                    <h2 class="section-title">রাসায়নিক সার (রাসায়নিক সার)</h2>
+                    <p class="section-subtitle">দ্রুত কাজ করে এবং পরিমাপযোগ্য ফলাফল দেয়</p>
+                </div>
+
+                <div class="chemical-fertilizer-grid">
+                    <!-- Urea -->
+                    <div class="chemical-card">
+                        <div class="chemical-header">
+                            <h3>ইউরিয়া (ইউরিয়া)</h3>
+                            <span class="chemical-formula">CO(NH₂)₂</span>
+                        </div>
+                        <div class="chemical-content">
+                            <p><strong>নাইট্রোজেন শতাংশ:</strong> ৪৬%</p>
+                            <p><strong>ব্যবহারের পরিমাণ:</strong> ১৫০-২০০ কেজি/হেক্টর</p>
+                            <p><strong>প্রয়োগ পদ্ধতি:</strong> কিস্তি বন্টন (২-৩ কিস্তিতে)</p>
+                            <p><strong>উপযুক্ত ফসল:</strong> ধান, গম, পাট, তৈল বীজ</p>
+                            <p><strong>প্রয়োগের সময়:</strong> জমিতে পানি থাকা অবস্থায়</p>
+                        </div>
+                    </div>
+
+                    <!-- TSP -->
+                    <div class="chemical-card">
+                        <div class="chemical-header">
+                            <h3>ট্রিপল সুপার ফসফেট (TSP)</h3>
+                            <span class="chemical-formula">P₂O₅: ৪৬%</span>
+                        </div>
+                        <div class="chemical-content">
+                            <p><strong>ফসফরাস শতাংশ:</strong> ৪৬%</p>
+                            <p><strong>ব্যবহারের পরিমাণ:</strong> ১০০-১৫০ কেজি/হেক্টর</p>
+                            <p><strong>প্রয়োগ পদ্ধতি:</strong> এককালীন (বীজ বপনের আগে)</p>
+                            <p><strong>উপযুক্ত ফসল:</strong> সব ধরনের ফসল</p>
+                            <p><strong>প্রভাব:</strong> শিকড় ও ফুল বৃদ্ধিতে সহায়ক</p>
+                        </div>
+                    </div>
+
+                    <!-- MOP -->
+                    <div class="chemical-card">
+                        <div class="chemical-header">
+                            <h3>মিউরেট অফ পটাশ (MOP)</h3>
+                            <span class="chemical-formula">K₂O: ৬০%</span>
+                        </div>
+                        <div class="chemical-content">
+                            <p><strong>পটাশিয়াম শতাংশ:</strong> ৬০%</p>
+                            <p><strong>ব্যবহারের পরিমাণ:</strong> ৫০-১০০ কেজি/হেক্টর</p>
+                            <p><strong>প্রয়োগ পদ্ধতি:</strong> এককালীন বা দুই কিস্তিতে</p>
+                            <p><strong>উপযুক্ত ফসল:</strong> ধান, পেঁয়াজ, আলু, তামাক</p>
+                            <p><strong>প্রভাব:</strong> ফল ও বীজ গঠনে গুরুত্বপূর্ণ</p>
+                        </div>
+                    </div>
+
+                    <!-- DAP -->
+                    <div class="chemical-card">
+                        <div class="chemical-header">
+                            <h3>ডাই অ্যামোনিয়াম ফসফেট (DAP)</h3>
+                            <span class="chemical-formula">N: ১৮%, P₂O₅: ৪৬%</span>
+                        </div>
+                        <div class="chemical-content">
+                            <p><strong>নাইট্রোজেন:</strong> ১৮%, ফসফরাস: ৪৬%</p>
+                            <p><strong>ব্যবহারের পরিমাণ:</strong> ১৫০-২০০ কেজি/হেক্টর</p>
+                            <p><strong>প্রয়োগ পদ্ধতি:</strong> এককালীন (বীজ বপনের সাথে)</p>
+                            <p><strong>উপযুক্ত ফসল:</strong> ধান, গম, ভুট্টা, সবজি</p>
+                            <p><strong>প্রভাব:</strong> দ্রুত বৃদ্ধি ও শিকড় উন্নয়নে সহায়ক</p>
+                        </div>
+                    </div>
+
+                    <!-- Gypsum -->
+                    <div class="chemical-card">
+                        <div class="chemical-header">
+                            <h3>জিপসাম (কলশি)</h3>
+                            <span class="chemical-formula">CaSO₄·2H₂O</span>
+                        </div>
+                        <div class="chemical-content">
+                            <p><strong>ক্যালশিয়াম ও সালফার:</strong> উভয়ই সমৃদ্ধ</p>
+                            <p><strong>ব্যবহারের পরিমাণ:</strong> ১-২ টন/হেক্টর</p>
+                            <p><strong>প্রয়োগ পদ্ধতি:</strong> বৃষ্টির সময় বা সেচের সাথে</p>
+                            <p><strong>উপযুক্ত ফসল:</strong> তৈল বীজ, ডাল, পেঁয়াজ</p>
+                            <p><strong>প্রভাব:</strong> মাটি সংস্কার এবং ফলন বৃদ্ধিতে কার্যকর</p>
+                        </div>
+                    </div>
+
+                    <!-- Micronutrients -->
+                    <div class="chemical-card">
+                        <div class="chemical-header">
+                            <h3>সূক্ষ্ম পুষ্টি উপাদান</h3>
+                            <span class="chemical-formula">Zn, Mn, Cu, B</span>
+                        </div>
+                        <div class="chemical-content">
+                            <p><strong>উপাদান:</strong> জিংক, ম্যাঙ্গানিজ, তামা, বোরন</p>
+                            <p><strong>ব্যবহারের পরিমাণ:</strong> কম পরিমাণে (পরীক্ষার ভিত্তিতে)</p>
+                            <p><strong>প্রয়োগ পদ্ধতি:</strong> স্প্রে বা মাটিতে প্রয়োগ</p>
+                            <p><strong>উপযুক্ত ফসল:</strong> সব ধরনের ফসল</p>
+                            <p><strong>প্রভাব:</strong> গাছের বৃদ্ধি ও রোগ প্রতিরোধ ক্ষমতা বৃদ্ধি</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Usage Schedule Tables -->
+        <section class="usage-schedule section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">সার প্রয়োগ সূচি</span>
+                    <h2 class="section-title">প্রধান ফসলে সার প্রয়োগ পরিমাণ</h2>
+                    <p class="section-subtitle">সঠিক সময়ে সঠিক পরিমাণ সার প্রয়োগ করুন</p>
+                </div>
+
+                <!-- Rice Schedule -->
+                <div class="schedule-table-wrapper">
+                    <h3 class="table-title">ধান চাষে সার প্রয়োগ (কেজি/হেক্টর)</h3>
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>সার প্রকার</th>
+                                <th>মোট পরিমাণ</th>
+                                <th>প্রথম কিস্তি</th>
+                                <th>দ্বিতীয় কিস্তি</th>
+                                <th>তৃতীয় কিস্তি</th>
+                                <th>প্রয়োগের সময়</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>ইউরিয়া</td>
+                                <td>১৫০</td>
+                                <td>৫০ (বপনের ২০ দিন পর)</td>
+                                <td>৫০ (ফুল আসার ২০ দিন আগে)</td>
+                                <td>৫০ (ফুল আসার সময়)</td>
+                                <td>জমিতে পানি অবস্থায়</td>
+                            </tr>
+                            <tr>
+                                <td>TSP/DAP</td>
+                                <td>১০০</td>
+                                <td>১০০ (বীজ বপনের সাথে)</td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td>শুকনো অবস্থায় প্রয়োগ</td>
+                            </tr>
+                            <tr>
+                                <td>MOP</td>
+                                <td>৫০</td>
+                                <td>২৫ (বপনের ২০ দিন পর)</td>
+                                <td>২৫ (ফুল আসার আগে)</td>
+                                <td>—</td>
+                                <td>জমিতে পানি অবস্থায়</td>
+                            </tr>
+                            <tr>
+                                <td>জৈব সার/গোবর</td>
+                                <td>৮-১০ টন</td>
+                                <td>সম্পূর্ণ (জমি প্রস্তুতির সময়)</td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td>মৌসুমের আগে মিশিয়ে দিন</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Wheat Schedule -->
+                <div class="schedule-table-wrapper">
+                    <h3 class="table-title">গম চাষে সার প্রয়োগ (কেজি/হেক্টর)</h3>
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>সার প্রকার</th>
+                                <th>মোট পরিমাণ</th>
+                                <th>প্রথম কিস্তি</th>
+                                <th>দ্বিতীয় কিস্তি</th>
+                                <th>তৃতীয় কিস্তি</th>
+                                <th>প্রয়োগের সময়</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>ইউরিয়া</td>
+                                <td>১২০</td>
+                                <td>৬০ (বীজ বপনের সাথে)</td>
+                                <td>৪০ (২৫-৩০ দিন পর)</td>
+                                <td>২০ (ফুল আসার আগে)</td>
+                                <td>জমিতে আর্দ্র অবস্থায়</td>
+                            </tr>
+                            <tr>
+                                <td>DAP</td>
+                                <td>১০০</td>
+                                <td>১০০ (বীজ বপনের সাথে)</td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td>শুকনো অবস্থায় মিশিয়ে দিন</td>
+                            </tr>
+                            <tr>
+                                <td>MOP</td>
+                                <td>৬০</td>
+                                <td>৬০ (বীজ বপনের সাথে)</td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td>জমি প্রস্তুতির সময়</td>
+                            </tr>
+                            <tr>
+                                <td>জৈব সার/গোবর</td>
+                                <td>৫ টন</td>
+                                <td>সম্পূর্ণ (জমি প্রস্তুতির সময়)</td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td>ট্রাক্টর দিয়ে মিশিয়ে দিন</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Vegetable Schedule -->
+                <div class="schedule-table-wrapper">
+                    <h3 class="table-title">সবজি চাষে সার প্রয়োগ (টন/হেক্টর)</h3>
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>সবজি প্রকার</th>
+                                <th>জৈব সার</th>
+                                <th>নাইট্রোজেন (কেজি)</th>
+                                <th>ফসফরাস (কেজি)</th>
+                                <th>পটাশিয়াম (কেজি)</th>
+                                <th>বিশেষ মনোযোগ</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>টমেটো</td>
+                                <td>১০</td>
+                                <td>১২০</td>
+                                <td>১০০</td>
+                                <td>১০০</td>
+                                <td>মাল্চিং করুন, নিয়মিত সেচ</td>
+                            </tr>
+                            <tr>
+                                <td>আলু</td>
+                                <td>১২</td>
+                                <td>১০০</td>
+                                <td>৯০</td>
+                                <td>১২০</td>
+                                <td>বীজ বপনের সময় সার মিশিয়ে দিন</td>
+                            </tr>
+                            <tr>
+                                <td>বাঁধাকপি/ফুলকপি</td>
+                                <td>১০</td>
+                                <td>১৫০</td>
+                                <td>১০০</td>
+                                <td>১২০</td>
+                                <td>দুই সপ্তাহ অন্তর ইউরিয়া ছিটান</td>
+                            </tr>
+                            <tr>
+                                <td>পেঁয়াজ</td>
+                                <td>১০</td>
+                                <td>১১০</td>
+                                <td>১০০</td>
+                                <td>১৫০</td>
+                                <td>কম আর্দ্রতায় চাষ করুন</td>
+                            </tr>
+                            <tr>
+                                <td>করলা/লাউ</td>
+                                <td>৮</td>
+                                <td>১০০</td>
+                                <td>৮০</td>
+                                <td>১০০</td>
+                                <td>মাটি ভালো হওয়া পর্যন্ত অপেক্ষা করুন</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Safety Instructions Section -->
+        <section class="safety-section section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">নিরাপত্তা প্রথম</span>
+                    <h2 class="section-title">সার ব্যবহারের নিরাপত্তা নির্দেশাবলী</h2>
+                    <p class="section-subtitle">স্বাস্থ্য এবং পরিবেশ রক্ষার জন্য গুরুত্বপূর্ণ নিয়মকানুন</p>
+                </div>
+
+                <div class="safety-grid">
+                    <div class="safety-card">
+                        <div class="safety-icon">👕</div>
+                        <h3>সুরক্ষা পোশাক</h3>
+                        <ul>
+                            <li>লম্বা প্যান্ট এবং শার্ট পরুন</li>
+                            <li>জুতা এবং মোজা পরুন</li>
+                            <li>টুপি বা মাথার কাপড় ব্যবহার করুন</li>
+                            <li>চোখ ও মুখ রক্ষার জন্য মাস্ক ব্যবহার করুন</li>
+                        </ul>
+                    </div>
+
+                    <div class="safety-card">
+                        <div class="safety-icon">⏰</div>
+                        <h3>প্রয়োগের সঠিক সময়</h3>
+                        <ul>
+                            <li>সেবে বা সূর্যোদয়ের সময় সার প্রয়োগ করুন</li>
+                            <li>প্রচণ্ড রোদে সার প্রয়োগ এড়িয়ে চলুন</li>
+                            <li>বৃষ্টির দিনে কীটনাশক স্প্রে করবেন না</li>
+                            <li>সার মিশানোর সময় চিকচিক সূর্য এড়িয়ে চলুন</li>
+                        </ul>
+                    </div>
+
+                    <div class="safety-card">
+                        <div class="safety-icon">💧</div>
+                        <h3>হাত ও শরীর পরিষ্কার করা</h3>
+                        <ul>
+                            <li>কাজের পরে হাত ও পা ভালোভাবে সাবান দিয়ে ধুয়ে নিন</li>
+                            <li>জমি থেকে বাড়িতে ফিরে গোসল করুন</li>
+                            <li>খাওয়ার আগে হাত পরিষ্কার করুন</li>
+                            <li>দূষিত পোশাক পরিবর্তন করুন</li>
+                        </ul>
+                    </div>
+
+                    <div class="safety-card">
+                        <div class="safety-icon">🍽️</div>
+                        <h3>খাদ্য সামগ্রীর নিরাপত্তা</h3>
+                        <ul>
+                            <li>কাজের সময় খাবার বা পানীয় গ্রহণ করবেন না</li>
+                            <li>সার স্পর্শ করার পর নাক বা মুখে হাত দেবেন না</li>
+                            <li>ফসল সংগ্রহ করার আগে নির্দিষ্ট সময় অপেক্ষা করুন</li>
+                            <li>ধোয়া ফসল ভালোভাবে রান্না করে খান</li>
+                        </ul>
+                    </div>
+
+                    <div class="safety-card">
+                        <div class="safety-icon">⚠️</div>
+                        <h3>সার সংরক্ষণ</h3>
+                        <ul>
+                            <li>সার শীতল ও শুষ্ক জায়গায় রাখুন</li>
+                            <li>বাচ্চাদের নাগালের বাইরে রাখুন</li>
+                            <li>বিভিন্ন সার আলাদা জায়গায় রাখুন</li>
+                            <li>মেয়াদ উত্তীর্ণ সার ব্যবহার করবেন না</li>
+                        </ul>
+                    </div>
+
+                    <div class="safety-card">
+                        <div class="safety-icon">🚨</div>
+                        <h3>জরুরি অবস্থায় করণীয়</h3>
+                        <ul>
+                            <li>ত্বকে লাগলে প্রচুর পানি দিয়ে ধুয়ে ফেলুন</li>
+                            <li>চোখে পড়লে তৎক্ষণাৎ পানি দিয়ে ধুয়ে চোখ খুলে রাখুন</li>
+                            <li>গিলে ফেললে অবিলম্বে চিকিৎসক দেখান</li>
+                            <li>গুরুতর অ্যালার্জি হলে হাসপাতালে যান</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pesticide Guidelines Section -->
+        <section class="pesticide-section section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">রোগ ও পোকা দমন</span>
+                    <h2 class="section-title">কীটনাশক ব্যবহার নির্দেশিকা (কীটনাশক ব্যবহার নির্দেশিকা)</h2>
+                    <p class="section-subtitle">নিরাপদ এবং কার্যকর কীটনাশক প্রয়োগের পদ্ধতি</p>
+                </div>
+
+                <div class="pesticide-cards">
+                    <div class="pesticide-card">
+                        <h3 class="pesticide-title">কীটনাশক কী?</h3>
+                        <p>কীটনাশক হল রাসায়নিক বা জৈবিক পদার্থ যা পোকামাকড় এবং রোগ নিয়ন্ত্রণে ব্যবহৃত হয়। এটি ফসলের ক্ষতিকারক প্রাণী ও রোগ নিয়ন্ত্রণ করে ফসলের উৎপাদন বৃদ্ধি করে।</p>
+                    </div>
+
+                    <div class="pesticide-card">
+                        <h3 class="pesticide-title">কীটনাশকের প্রকার</h3>
+                        <ul>
+                            <li><strong>রাসায়নিক কীটনাশক:</strong> দ্রুত কাজ করে এবং কার্যকর</li>
+                            <li><strong>জৈব কীটনাশক:</strong> পরিবেশবান্ধব এবং নিরাপদ</li>
+                            <li><strong>ছত্রাকনাশক:</strong> ছত্রাক ঘটিত রোগ দমনে ব্যবহৃত</li>
+                            <li><strong>ব্যাকটেরিয়া নাশক:</strong> ব্যাকটেরিয়া সংক্রমণ প্রতিরোধ করে</li>
+                        </ul>
+                    </div>
+
+                    <div class="pesticide-card">
+                        <h3 class="pesticide-title">সাধারণ কীটনাশক ও মাত্রা</h3>
+                        <table class="pesticide-table">
+                            <tr>
+                                <th>কীটনাশকের নাম</th>
+                                <th>ব্যবহারের ক্ষেত্র</th>
+                                <th>মাত্রা (প্রতি ১০ লিটার পানিতে)</th>
+                            </tr>
+                            <tr>
+                                <td>ম্যালাথিয়ন</td>
+                                <td>শস্য বীটল, ফল মাছি</td>
+                                <td>২০ মিলি</td>
+                            </tr>
+                            <tr>
+                                <td>ক্লোরপাইরিফস</td>
+                                <td>পাতা খাওয়া পোকা</td>
+                                <td>১০ মিলি</td>
+                            </tr>
+                            <tr>
+                                <td>কার্বারিল</td>
+                                <td>বাদামি গাছ ফড়িং</td>
+                                <td>১২ গ্রাম</td>
+                            </tr>
+                            <tr>
+                                <td>মেটালাক্সাইল</td>
+                                <td>ছত্রাক রোগ</td>
+                                <td>৬ গ্রাম</td>
+                            </tr>
+                            <tr>
+                                <td>ডাইথেন M-৪৫</td>
+                                <td>পত্রছেদকারী রোগ</td>
+                                <td>২৫ গ্রাম</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Pesticide Safety Instructions -->
+                <div class="pesticide-safety">
+                    <h3>কীটনাশক ব্যবহারে নিরাপত্তা নির্দেশনা</h3>
+                    <div class="safety-points">
+                        <div class="point">
+                            <span class="point-number">১</span>
+                            <div>
+                                <h4>লেবেল পড়ুন</h4>
+                                <p>পণ্য ব্যবহারের আগে সম্পূর্ণ লেবেল এবং নির্দেশনা পড়ুন।</p>
+                            </div>
+                        </div>
+                        <div class="point">
+                            <span class="point-number">২</span>
+                            <div>
+                                <h4>সঠিক মাত্রা ব্যবহার করুন</h4>
+                                <p>নির্দেশিত মাত্রার চেয়ে বেশি কীটনাশক ব্যবহার করবেন না।</p>
+                            </div>
+                        </div>
+                        <div class="point">
+                            <span class="point-number">৩</span>
+                            <div>
+                                <h4>সঠিক সময়ে ছিটান</h4>
+                                <p>প্রাথমিক পর্যায়ে পোকা নিয়ন্ত্রণ করলে ভালো ফলাফল পাবেন।</p>
+                            </div>
+                        </div>
+                        <div class="point">
+                            <span class="point-number">৪</span>
+                            <div>
+                                <h4>সুরক্ষা সরঞ্জাম ব্যবহার করুন</h4>
+                                <p>স্প্রে করার সময় মাস্ক, গ্লাভস এবং চোখের সুরক্ষা ব্যবহার করুন।</p>
+                            </div>
+                        </div>
+                        <div class="point">
+                            <span class="point-number">৫</span>
+                            <div>
+                                <h4>শেষ দিন মেনে চলুন</h4>
+                                <p>শেষ স্প্রে এবং ফসল সংগ্রহের মধ্যে নির্ধারিত দিন অপেক্ষা করুন।</p>
+                            </div>
+                        </div>
+                        <div class="point">
+                            <span class="point-number">৬</span>
+                            <div>
+                                <h4>প্রতিবন্ধী গাছ এড়িয়ে চলুন</h4>
+                                <p>পানির উৎস এবং মানুষের বসবাসের কাছাকাছি স্প্রে করবেন না।</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pest Control Methods Section -->
+        <section class="pest-control-section section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">প্রাকৃতিক সমাধান</span>
+                    <h2 class="section-title">পোকা দমন পদ্ধতি (পোকা দমন পদ্ধতি)</h2>
+                    <p class="section-subtitle">রাসায়নিক সার ছাড়াই পোকা নিয়ন্ত্রণের কার্যকর উপায়</p>
+                </div>
+
+                <div class="pest-control-methods">
+                    <div class="method-card">
+                        <div class="method-icon">🌱</div>
+                        <h3>সাংস্কৃতিক পদ্ধতি</h3>
+                        <ul>
+                            <li><strong>ফসল চক্র অনুসরণ:</strong> পোকার জীবনচক্র ভেঙে ফেলে</li>
+                            <li><strong>গভীর চাষ:</strong> মাটিতে লুকানো পোকা নিয়ন্ত্রণ করে</li>
+                            <li><strong>সময়মত বপন:</strong> সংবেদনশীল পর্যায়ে পোকার আক্রমণ এড়ায়</li>
+                            <li><strong>আগাছা নিয়ন্ত্রণ:</strong> পোকার খাবার উৎস দূর করে</li>
+                            <li><strong>রোপণ দূরত্ব:</strong> সঠিক দূরত্ব রোগ প্রতিরোধ করে</li>
+                        </ul>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-icon">🦗</div>
+                        <h3>জৈব নিয়ন্ত্রণ</h3>
+                        <ul>
+                            <li><strong>ট্রাইকোডার্মা:</strong> মাটির ছত্রাক রোগ দমনে</li>
+                            <li><strong>বৈসিলাস থুরিনজিয়েনসিস:</strong> শুঁয়োপোকা দমনে কার্যকর</li>
+                            <li><strong>সুগন্ধি উদ্ভিদ লাগান:</strong> উপকারী কীট আকৃষ্ট করে</li>
+                            <li><strong>মধু মৌমাছি রক্ষা করুন:</strong> প্রাকৃতিক পরাগায়নকারী</li>
+                            <li><strong>সিলভার মাল্চ ব্যবহার:</strong> থ্রিপস ও মাছি নিয়ন্ত্রণ করে</li>
+                        </ul>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-icon">🧴</div>
+                        <h3>জৈব কীটনাশক তৈরি</h3>
+                        <ul>
+                            <li><strong>নিম তেল স্প্রে:</strong> নিম গাছের পাতা পিষে পানিতে মেশান</li>
+                            <li><strong>পেঁয়াজ-রসুন মিশ্রণ:</strong> পোকার জন্য অপছন্দ্য</li>
+                            <li><strong>মরিচ বা বোর্যাক্স মিশ্রণ:</strong> জৈব কীটনাশক হিসেবে কাজ করে</li>
+                            <li><strong>মাটির তেল ইমালশন:</strong> স্কেল পোকা নিয়ন্ত্রণে কার্যকর</li>
+                            <li><strong>ছাই ও চুন মিশ্রণ:</strong> পোকার বিরুদ্ধে প্রতিরক্ষামূলক</li>
+                        </ul>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-icon">🪤</div>
+                        <h3>যান্ত্রিক পদ্ধতি</h3>
+                        <ul>
+                            <li><strong>হাতে তোলা:</strong> বড় পোকা হাতে তুলে মেরে ফেলা</li>
+                            <li><strong>হলুদ স্টিকি ট্র্যাপ:</strong> উড়ন্ত পোকা ধরতে</li>
+                            <li><strong>ফেরোমোন ফাঁদ:</strong> নর পোকা আকৃষ্ট করে মেরে ফেলে</li>
+                            <li><strong>আলোর ফাঁদ:</strong> রাত্রিকালীন পোকা নিয়ন্ত্রণে</li>
+                            <li><strong>নেট ব্যবহার:</strong> সুরক্ষা কভার হিসেবে কার্যকর</li>
+                        </ul>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-icon">⚡</div>
+                        <h3>একীভূত নিয়ন্ত্রণ (IPM)</h3>
+                        <ul>
+                            <li><strong>পর্যবেক্ষণ করুন:</strong> নিয়মিত ফসল পর্যবেক্ষণ করুন</li>
+                            <li><strong>সহনশীলতা স্তর:</strong> কখনও সম্পূর্ণ নিয়ন্ত্রণ প্রয়োজন নয়</li>
+                            <li><strong>বহু কৌশল ব্যবহার:</strong> সাংস্কৃতিক ও জৈব পদ্ধতি একসাথে</li>
+                            <li><strong>রেকর্ড রাখুন:</strong> কী কাজ করেছে তা নোট করুন</li>
+                            <li><strong>বিশেষজ্ঞ পরামর্শ নিন:</strong> দ্রুত সমাধানের জন্য</li>
+                        </ul>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-icon">🌾</div>
+                        <h3>প্রতিরোধমূলক ব্যবস্থা</h3>
+                        <ul>
+                            <li><strong>রোগ প্রতিরোধী জাত:</strong> শক্তিশালী জাত নির্বাচন করুন</li>
+                            <li><strong>বীজ শোধন:</strong> বীজ বপনের আগে শোধন করুন</li>
+                            <li><strong>স্বাস্থ্যকর বীজ ব্যবহার:</strong> রোগমুক্ত বীজ সংগ্রহ করুন</li>
+                            <li><strong>পুষ্টি ব্যবস্থাপনা:</strong> স্বাস্থ্যকর গাছ রোগ প্রতিরোধী</li>
+                            <li><strong>সঠিক সেচ:</strong> অতিরিক্ত পানি এড়িয়ে চলুন</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Environmental Precautions Section -->
+        <section class="environmental-section section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">পরিবেশ রক্ষা</span>
+                    <h2 class="section-title">পরিবেশগত সতর্কতা ও সুরক্ষা</h2>
+                    <p class="section-subtitle">টেকসই কৃষির মাধ্যমে প্রকৃতি রক্ষা করুন</p>
+                </div>
+
+                <div class="env-grid">
+                    <div class="env-card">
+                        <div class="env-icon">💧</div>
+                        <h3>জল সম্পদ রক্ষা</h3>
+                        <div class="env-content">
+                            <p><strong>করণীয়:</strong></p>
+                            <ul>
+                                <li>পুকুর বা নদীর পাশে কীটনাশক প্রয়োগ করবেন না</li>
+                                <li>নর্দমা বা নালায় সরাসরি রাসায়নিক ফেলবেন না</li>
+                                <li>পানির ট্যাঙ্ক ভর্তি করার আগে নিশ্চিত করুন এটি নিরাপদ</li>
+                                <li>সার বা কীটনাশক মিশানোর জায়গা পানির উৎস থেকে দূরে রাখুন</li>
+                                <li>মাটির নিচে পানি আছে এমন জায়গায় সার ব্যবহার সীমিত করুন</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="env-card">
+                        <div class="env-icon">🌍</div>
+                        <h3>মাটির স্বাস্থ্য</h3>
+                        <div class="env-content">
+                            <p><strong>করণীয়:</strong></p>
+                            <ul>
+                                <li>জৈব সার ব্যবহার করে মাটির জীবনীশক্তি বাড়ান</li>
+                                <li>ক্রপ রোটেশন অনুসরণ করে মাটি পুনরুজ্জীবিত করুন</li>
+                                <li>অতিরিক্ত রাসায়নিক সার ব্যবহার এড়িয়ে চলুন</li>
+                                <li>নিয়মিত মাটি পরীক্ষা করান এবং অনুযায়ী সার দিন</li>
+                                <li>আন্তঃফসল চাষ মাটির গঠন উন্নত করে</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="env-card">
+                        <div class="env-icon">🦋</div>
+                        <h3>জীববৈচিত্র্য রক্ষা</h3>
+                        <div class="env-content">
+                            <p><strong>করণীয়:</strong></p>
+                            <ul>
+                                <li>উপকারী কীট রক্ষা করুন, শুধু ক্ষতিকারক নিয়ন্ত্রণ করুন</li>
+                                <li>মৌমাছি এবং পরাগায়নকারী কীট সুরক্ষিত রাখুন</li>
+                                <li>ক্ষেতের পাড়ে দেশী গাছপালা রোপণ করুন</li>
+                                <li>মাটির জীবাণু সংরক্ষণে জৈব পদ্ধতি ব্যবহার করুন</li>
+                                <li>জলপ্রপাত পাড়ে বৃক্ষরোপণ করে জীবনীশক্তি বাড়ান</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="env-card">
+                        <div class="env-icon">🌫️</div>
+                        <h3>বাতাস দূষণ কমানো</h3>
+                        <div class="env-content">
+                            <p><strong>করণীয়:</strong></p>
+                            <ul>
+                                <li>স্প্রে মেশিন থেকে ড্রিফ্ট কমান সঠিক কৌশলে</li>
+                                <li>জৈব কীটনাশক ব্যবহার করে রাসায়নিক নির্গমন কমান</li>
+                                <li>বায়ু প্রবাহের বিপরীতে স্প্রে করবেন না</li>
+                                <li>অন্যের ক্ষেতে কীটনাশক ঘূর্ণায়মান না করে সাবধানে স্প্রে করুন</li>
+                                <li>শহর বা মানুষের বসবাসের কাছাকাছি স্প্রে এড়িয়ে চলুন</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="env-card">
+                        <div class="env-icon">📚</div>
+                        <h3>শিক্ষা ও সচেতনতা</h3>
+                        <div class="env-content">
+                            <p><strong>করণীয়:</strong></p>
+                            <ul>
+                                <li>পরিবার ও প্রতিবেশীদের নিরাপদ কৃষি পদ্ধতি শেখান</li>
+                                <li>কৃষি দপ্তর থেকে নিয়মিত প্রশিক্ষণ নিন</li>
+                                <li>নতুন পরিবেশবান্ধব প্রযুক্তি অবলম্বন করুন</li>
+                                <li>অন্যদের সাফল্যের গল্প শেয়ার করুন</li>
+                                <li>জৈব চাষ ও একীভূত নিয়ন্ত্রণ পদ্ধতি প্রচার করুন</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="env-card">
+                        <div class="env-icon">♻️</div>
+                        <h3>বর্জ্য ব্যবস্থাপনা</h3>
+                        <div class="env-content">
+                            <p><strong>করণীয়:</strong></p>
+                            <ul>
+                                <li>খালি কীটনাশক/সার বোতল পুনর্ব্যবহার করুন বা পুনর্ব্যবহারযোগ্য করুন</li>
+                                <li>বর্জ্য সামগ্রী নিরাপদে নিষ্পত্তি করুন</li>
+                                <li>প্লাস্টিক প্যাকেজিং সংগ্রহ করে পুনর্ব্যবহার করুন</li>
+                                <li>কম্পোস্টিং এর মাধ্যমে জৈব বর্জ্য উপযোগী করুন</li>
+                                <li>ক্ষেতে ছড়িয়ে থাকা প্লাস্টিক একত্রিত করুন</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="env-highlights">
+                    <div class="highlight">
+                        <span class="highlight-icon">✓</span>
+                        <div>
+                            <h4>টেকসই কৃষির সুবিধা</h4>
+                            <p>পরিবেশ সুরক্ষা করে দীর্ঘমেয়াদী উৎপাদন নিশ্চিত করুন এবং ভবিষ্যত প্রজন্মের জন্য সুস্থ পৃথিবী রেখে যান।</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Reference Guide Section -->
+        <section class="quick-reference section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">দ্রুত নির্দেশনা</span>
+                    <h2 class="section-title">সার ও কীটনাশক দ্রুত তথ্য</h2>
+                    <p class="section-subtitle">সাধারণ প্রশ্ন ও উত্তর</p>
+                </div>
+
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>কতটুকু সার দেব?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>সার প্রয়োগের পরিমাণ ফসলের ধরন, মাটির অবস্থা এবং ফসলের বৃদ্ধির পর্যায়ের উপর নির্ভর করে। মাটি পরীক্ষা করান এবং স্থানীয় কৃষি কর্মকর্তার পরামর্শ নিন। সাধারণত ধান চাষে ইউরিয়া ১৫০ কেজি/হেক্টর দেওয়া যায় কিন্তু তা কিস্তিতে দেওয়া ভাল।</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>জৈব সার ও রাসায়নিক সার কোনটি ভাল?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>দুটোর সমন্বয় সবচেয়ে ভাল। জৈব সার মাটির গঠন উন্নত করে ও দীর্ঘস্থায়ী প্রভাব ফেলে। রাসায়নিক সার দ্রুত কাজ করে এবং নির্দিষ্ট পুষ্টি দেয়। ৫ টন গোবর সার + রাসায়নিক সার এর সংমিশ্রণ অত্যন্ত কার্যকর।</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>কীটনাশক কখন স্প্রে করব?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>সেবে বা সন্ধ্যায় যখন সূর্য কম তখন স্প্রে করা ভাল কারণ রাসায়নিক বর্ণনা হয় না। পোকার প্রাথমিক অবস্থায় নিয়ন্ত্রণ করলে ভাল ফলাফল পাওয়া যায়। বৃষ্টি হওয়ার ১-২ ঘণ্টা আগে স্প্রে করবেন না কারণ ধুয়ে যাবে।</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>ফসল কাটার আগে কত দিন অপেক্ষা করব?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>শেষ স্প্রে থেকে ফসল সংগ্রহের আগে নির্ধারিত সময় অপেক্ষা করা অপরিহার্য। এটি কীটনাশকের লেবেলে লেখা থাকে, সাধারণত ১-২ সপ্তাহ। এই সময় মেনে চলা খাদ্য নিরাপত্তা এবং স্বাস্থ্যের জন্য জরুরি।</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>মাটি পরীক্ষা কোথায় করাব?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>আপনার উপজেলার কৃষি কর্মসংস্থা সেবা কেন্দ্র বা মাটি সম্পদ উন্নয়ন কেন্দ্রে মাটি পরীক্ষা করান। সাধারণত এটি বিনামূল্যে। আপনার নাম, গ্রাম, মোবাইল নম্বর ও জমির বিবরণ সহ যোগাযোগ করুন।</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>নিমতেল কীভাবে তৈরি করি?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>নিম গাছের পাতা ও বীজ ১ কেজি নিন, এক বালতি পানিতে ১২ ঘণ্টা ভিজিয়ে রাখুন, তারপর ভালোভাবে পিষে নিন। এখন এই মিশ্রণ ১০ লিটার পানিতে মিশিয়ে স্প্রে করুন। এটি সব ধরনের পোকার বিরুদ্ধে কার্যকর এবং সম্পূর্ণ জৈব।</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="cta-section section" id="ctaSection">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">সঠিক সার ও কীটনাশক ব্যবহার করে ফলন বাড়ান</h2>
+                    <p class="cta-text">নিরাপদ এবং পরিবেশবান্ধব পদ্ধতি অনুসরণ করে স্বাস্থ্যকর ফসল উৎপাদন করুন। সস্যর সাথে যুক্ত থেকে সর্বশেষ কৃষি তথ্য পান।</p>
+                    <div class="cta-btns">
+                        <a href="crops.html" class="btn btn-primary btn-lg">ফসল গাইড দেখুন</a>
+                        <a href="contact.html" class="btn btn-outline btn-lg">বিশেষজ্ঞ পরামর্শ নিন</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-icon">🌾</span>
+                        <span class="logo-text">সস্য</span>
+                    </a>
+                    <p class="footer-description">বাংলাদেশের কৃষি জ্ঞান প্ল্যাটফর্ম। কৃষকদের জন্য নির্ভরযোগ্য তথ্য ও পরামর্শ।</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3V2z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#fff"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5 0-.28-.03-.56-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-title">দ্রুত লিংক</h3>
+                    <ul>
+                        <li><a href="index.html">হোম</a></li>
+                        <li><a href="crops.html">ফসল চাষ</a></li>
+                        <li><a href="fertilizers.html">সার ও কীটনাশক</a></li>
+                        <li><a href="livestock.html">গবাদি পশু</a></li>
+                        <li><a href="calendar.html">ঋতু ক্যালেন্ডার</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-title">সম্পদ</h3>
+                    <ul>
+                        <li><a href="blog.html">ব্লগ</a></li>
+                        <li><a href="about.html">আমাদের সম্পর্কে</a></li>
+                        <li><a href="contact.html">যোগাযোগ</a></li>
+                        <li><a href="#">গ্যালারি</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3 class="footer-title">যোগাযোগ</h3>
+                    <ul>
+                        <li>
+                            <span class="contact-icon">📍</span>
+                            <span>ঢাকা, বাংলাদেশ</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">📞</span>
+                            <span>+৮৮০ ১৭XX-XXXXXX</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">✉️</span>
+                            <span>info@sosso.bd</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; ২০২৬ সস্য। সর্বস্বত্ব সংরক্ষিত।</p>
+                <div class="footer-legal">
+                    <a href="#">গোপনীয়তা নীতি</a>
+                    <a href="#">শর্তাবলী</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script type="module" src="/main.js"></script>
+</body>
+</html>

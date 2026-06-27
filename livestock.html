@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="গবাদি পশু পালন গাইড - গরু, ছাগল, মুরগি এবং হাঁস পালনের সম্পূর্ণ নির্দেশিকা। জাত, খাদ্য, টিকা, রোগ প্রতিকার এবং লাভজনকতা সম্পর্কে বিস্তারিত তথ্য।">
+    <meta name="keywords" content="গবাদি পশু, গরু পালন, ছাগল পালন, মুরগি পালন, হাঁস পালন, পশুপালন, খামার, গবাদি পশুর রোগ, টিকা, লাভজনকতা">
+    <meta name="author" content="Sosso Bangladesh">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="গবাদি পশু পালন গাইড - সস্য">
+    <meta property="og:description" content="গরু, ছাগল, মুরগি এবং হাঁস পালনের সম্পূর্ণ গাইড ও লাভজনক পদ্ধতি">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="bn_BD">
+
+    <link rel="icon" type="image/svg+xml" href="/vite.svg">
+    <title>গবাদি পশু পালন গাইড | সস্য - বাংলাদেশের কৃষি জ্ঞান প্ল্যাটফর্ম</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader-wrapper" id="loader">
+        <div class="loader">
+            <div class="leaf-loader"></div>
+            <p>লোড হচ্ছে...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🌾</span>
+                    <span class="logo-text">সস্য</span>
+                </a>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">হোম</a></li>
+                    <li><a href="crops.html" class="nav-link">ফসল চাষ</a></li>
+                    <li><a href="fertilizers.html" class="nav-link">সার ও কীটনাশক</a></li>
+                    <li><a href="livestock.html" class="nav-link active">গবাদি পশু</a></li>
+                    <li><a href="calendar.html" class="nav-link">ঋতু ক্যালেন্ডার</a></li>
+                    <li><a href="blog.html" class="nav-link">ব্লগ</a></li>
+                    <li><a href="about.html" class="nav-link">আমাদের সম্পর্কে</a></li>
+                    <li><a href="contact.html" class="nav-link">যোগাযোগ</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                        <span class="sun-icon">☀</span>
+                        <span class="moon-icon">☾</span>
+                    </button>
+                    <button class="search-btn" id="searchBtn" aria-label="Search">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="M21 21l-4.35-4.35"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-content">
+            <button class="search-close" id="searchClose">&times;</button>
+            <h3>কৃষি বিষয় খুঁজুন</h3>
+            <div class="search-input-wrapper">
+                <input type="text" id="searchInput" placeholder="ফসল, সার, রোগ ইত্যাদি খুঁজুন..." autocomplete="off">
+                <button class="search-submit">খুঁজুন</button>
+            </div>
+            <div class="search-results" id="searchResults">
+                <p class="search-hint">জনপ্রিয় অনুসন্ধান: গরু পালন, ছাগল পালন, মুরগি পালন, হাঁস পালন</p>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-bg">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="hero-badge">🐄 গবাদি পশু পালন</span>
+                    <h1 class="hero-title">
+                        লাভজনক পশুপালনের<br>
+                        <span class="highlight">সম্পূর্ণ গাইড</span>
+                    </h1>
+                    <p class="hero-description">
+                        গরু, ছাগল, মুরগি এবং হাঁস পালনের আধুনিক পদ্ধতি, খাদ্য ব্যবস্থাপনা, টিকা সূচি এবং
+                        রোগ প্রতিকার সম্পর্কে বিস্তারিত তথ্য। আপনার পশুপালন ব্যবসায় সফলতা নিশ্চিত করুন।
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#cattle" class="btn btn-primary">গরু পালন শুরু করুন</a>
+                        <a href="#poultry" class="btn btn-secondary">মুরগি পালন</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <span class="stat-number" data-count="4">0</span>
+                            <span class="stat-label">পশু ধরন</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="stat-number" data-count="50">0</span>+
+                            <span class="stat-label">বিস্তারিত গাইড</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="stat-number" data-count="100">0</span>%
+                            <span class="stat-label">লাভজনক</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image-wrapper">
+                        <img src="https://images.pexels.com/photos/1253499/pexels-photo-1253499.jpeg?auto=compress&cs=tinysrgb&w=600" alt="গবাদি পশু" class="hero-image" loading="lazy">
+                        <div class="floating-card card-1">
+                            <span class="card-icon">🐄</span>
+                            <span class="card-text">গরু পালন</span>
+                        </div>
+                        <div class="floating-card card-2">
+                            <span class="card-icon">🐐</span>
+                            <span class="card-text">ছাগল পালন</span>
+                        </div>
+                        <div class="floating-card card-3">
+                            <span class="card-icon">🐔</span>
+                            <span class="card-text">মুরগি পালন</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-wave">
+                <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                    <path d="M0,60 C360,120 1080,0 1440,60 L1440,120 L0,120 Z" fill="currentColor"/>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Quick Navigation Section -->
+        <section class="quick-nav section bg-light" id="quickNav">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">পশুপালন বিষয় নির্বাচন করুন</h2>
+                    <p class="section-subtitle">যে বিষয়ে জানতে চান সেটিতে ক্লিক করুন</p>
+                </div>
+                <div class="nav-cards-grid">
+                    <a href="#cattle" class="nav-card">
+                        <div class="nav-card-icon">🐄</div>
+                        <h3>গরু পালন</h3>
+                        <p>জাত, খাদ্য, টিকা এবং লাভজনকতা</p>
+                    </a>
+                    <a href="#goat" class="nav-card">
+                        <div class="nav-card-icon">🐐</div>
+                        <h3>ছাগল পালন</h3>
+                        <p>দেশি ও বিদেশি জাত, প্রজনন ব্যবস্থা</p>
+                    </a>
+                    <a href="#poultry" class="nav-card">
+                        <div class="nav-card-icon">🐔</div>
+                        <h3>মুরগি পালন</h3>
+                        <p>ব্রয়লার ও ডিমের মুরগি, খামার স্থাপন</p>
+                    </a>
+                    <a href="#duck" class="nav-card">
+                        <div class="nav-card-icon">🦆</div>
+                        <h3>হাঁস পালন</h3>
+                        <p>হাঁসের জাত, রোগ নিয়ন্ত্রণ</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cattle Farming Section -->
+        <section class="livestock-detail section" id="cattle">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">গরু পালন (গরু পালন)</h2>
+                    <p class="section-subtitle">দুধ এবং মাংস উৎপাদনের লাভজনক ব্যবসা</p>
+                </div>
+
+                <div class="livestock-content">
+                    <!-- Breeds -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">১. গরুর জাত নির্বাচন</h3>
+                        <div class="subsection-grid">
+                            <div class="subsection-card">
+                                <h4>দেশি জাত</h4>
+                                <ul class="feature-list">
+                                    <li><strong>ঝিংগা:</strong> দুধ ও মাংস উভয় জন্য উপযুক্ত, ৮-১০ লিটার দুধ দেয়</li>
+                                    <li><strong>সাহিওয়াল:</strong> উচ্চ দুধ উৎপাদনশীল, ১২-১৬ লিটার দৈনিক</li>
+                                    <li><strong>গীর:</strong> মানসম্পন্ন দুধ, গরমে সহনশীল</li>
+                                </ul>
+                            </div>
+                            <div class="subsection-card">
+                                <h4>বিদেশি জাত</h4>
+                                <ul class="feature-list">
+                                    <li><strong>হোলস্টেইন:</strong> অতি উচ্চ দুধ উৎপাদনশীল, ২০-২৫ লিটার দৈনিক</li>
+                                    <li><strong>জার্সি:</strong> সমৃদ্ধ ও মসৃণ দুধ, প্রোটিন বেশি</li>
+                                    <li><strong>ব্রাউন সুইস:</strong> দুধ ও মাংস উভয়ের জন্য উপযুক্ত</li>
+                                </ul>
+                            </div>
+                            <div class="subsection-card">
+                                <h4>সংকর জাত</h4>
+                                <ul class="feature-list">
+                                    <li><strong>ফ্রিসিয়ান:</strong> হোলস্টেইন ও দেশি জাতের মিশ্রণ, ১৫-১৮ লিটার</li>
+                                    <li><strong>রেড সিন্ধি:</strong> গরম জলবায়ু সহনশীল, ১০-১২ লিটার</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Housing -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">২. গৃহ নির্মাণ ও ব্যবস্থাপনা</h3>
+                        <div class="info-box">
+                            <h4>গোয়ালঘর নির্মাণের নিয়ম:</h4>
+                            <ul class="feature-list">
+                                <li><strong>স্থান নির্বাচন:</strong> উঁচু, বায়ু চলাচল ভালো, দক্ষিণমুখী অবস্থান</li>
+                                <li><strong>আয়তন:</strong> প্রতিটি পরিপক্ক গরুর জন্য ৪৫-৫০ বর্গফুট</li>
+                                <li><strong>মাটির ব্যবস্থা:</strong> ইট বা পাথরের মেঝে, ঢালু করে নিকাশের ব্যবস্থা</li>
+                                <li><strong>ছাদ:</strong> দ্বিমুখী ঢাল, উচ্চতা ১০-১২ ফুট</li>
+                                <li><strong>জানালা:</strong> প্রাকৃতিক আলো ও বায়ু সংবহনের জন্য</li>
+                                <li><strong>পানির ব্যবস্থা:</strong> প্রতিটি গরুর জন্য আলাদা পানির পাত্র</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Feeding -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৩. খাদ্য ও পুষ্টি ব্যবস্থাপনা</h3>
+                        <div class="info-box">
+                            <h4>দৈনিক খাদ্য সংরচনা (প্রতি গরু):</h4>
+                            <ul class="feature-list">
+                                <li><strong>সবুজ খাবার:</strong> ৩০-৪০ কেজি (ঘাস, লুসার্ন, শাকসবজি অবশিষ্ট)</li>
+                                <li><strong>শুষ্ক খাবার:</strong> ৭-১০ কেজি (খড়, ভুসি)</li>
+                                <li><strong>ঘনীভূত খাবার:</strong> ৫-৮ কেজি (গম, ভুট্টার ভাঙা, সয়াবিন খৈল)</li>
+                                <li><strong>লবণ ও খনিজ:</strong> দৈনিক ১০০-২০০ গ্রাম সল্ট মিক্সচার</li>
+                            </ul>
+                            <h4>দুধ উৎপাদনের জন্য অতিরিক্ত খাবার:</h4>
+                            <ul class="feature-list">
+                                <li>প্রতি লিটার দুধের জন্য ৫০০ গ্রাম অতিরিক্ত ঘনীভূত খাবার</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Vaccination -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৪. টিকা ও প্রতিরোধমূলক যত্ন</h3>
+                        <div class="table-wrapper">
+                            <table class="livestock-table">
+                                <thead>
+                                    <tr>
+                                        <th>রোগ</th>
+                                        <th>টিকার নাম</th>
+                                        <th>প্রথম ডোজ</th>
+                                        <th>বুস্টার ডোজ</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>তড়কা (Anthrax)</td>
+                                        <td>অ্যান্থ্র্যাক্স ভ্যাকসিন</td>
+                                        <td>জন্মের ৬ মাসে</td>
+                                        <td>বার্ষিক</td>
+                                    </tr>
+                                    <tr>
+                                        <td>গলা ফোলা (ব্ল্যাকলেগ)</td>
+                                        <td>ব্ল্যাকলেগ ভ্যাকসিন</td>
+                                        <td>৬ মাসে</td>
+                                        <td>বার্ষিক</td>
+                                    </tr>
+                                    <tr>
+                                        <td>মুখ ও খুর রোগ (FMD)</td>
+                                        <td>FMD ভ্যাকসিন</td>
+                                        <td>৬ সপ্তাহে</td>
+                                        <td>৬ মাস পর</td>
+                                    </tr>
+                                    <tr>
+                                        <td>ব্রুসেলোসিস</td>
+                                        <td>ব্রুসেলা ভ্যাকসিন</td>
+                                        <td>৪-৮ মাসে</td>
+                                        <td>বার্ষিক</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Disease Prevention -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৫. রোগ প্রতিকার ও স্বাস্থ্য ব্যবস্থাপনা</h3>
+                        <div class="subsection-grid">
+                            <div class="subsection-card">
+                                <h4>সাধারণ রোগসমূহ</h4>
+                                <ul class="feature-list">
+                                    <li><strong>আঠালি রোগ:</strong> ভাইরাসজনিত, দ্রুত ছড়ায়, মুখ ও খুরে ফোসকা</li>
+                                    <li><strong>তড়কা:</strong> ব্যাকটেরিয়াজনিত, জীবনঘাতী, টিকা আবশ্যক</li>
+                                    <li><strong>গলাফোলা:</strong> ক্লস্ট্রিডিয়াম দ্বারা সংক্রমণ, ভ্যাকসিন প্রতিরোধক</li>
+                                </ul>
+                            </div>
+                            <div class="subsection-card">
+                                <h4>প্রতিরোধমূলক ব্যবস্থা</h4>
+                                <ul class="feature-list">
+                                    <li>গোয়ালঘর পরিষ্কার ও জীবাণুমুক্ত রাখা</li>
+                                    <li>১৫ দিন অন্তর নোট ঝলসে পরিষ্কার করা</li>
+                                    <li>নিয়মিত স্বাস্থ্য পরীক্ষা করানো</li>
+                                    <li>অসুস্থ পশু আলাদা করে রাখা</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Breeding -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৬. প্রজনন ব্যবস্থাপনা</h3>
+                        <div class="info-box">
+                            <h4>প্রজনন তথ্য:</h4>
+                            <ul class="feature-list">
+                                <li><strong>বয়স:</strong> স্ত্রী গরু ২-২.৫ বছর, পুরুষ গরু ১.৫-২ বছর</li>
+                                <li><strong>ঋতু চক্র:</strong> ২০-২২ দিন, গরম লক্ষণ ১২-২৪ ঘণ্টা স্থায়ী</li>
+                                <li><strong>গর্ভকাল:</strong> ২৮০-২৮৫ দিন</li>
+                                <li><strong>প্রসব পরবর্তী যত্ন:</strong> উষ্ণ খাবার, বিশ্রাম, সংক্রমণ রোধ</li>
+                                <li><strong>বাছুর প্রতিপালন:</strong> মা-দুধ ৩-৪ মাস পর্যন্ত, তারপর ধীরে ধীরে দানাদার খাবার</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Profitability -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৭. লাভজনকতা বিশ্লেষণ</h3>
+                        <div class="info-box">
+                            <h4>প্রাথমিক বিনিয়োগ (প্রতিটি গরুর জন্য):</h4>
+                            <ul class="feature-list">
+                                <li>গরু ক্রয়: ৬০,০০০-৮০,০০০ টাকা</li>
+                                <li>গোয়ালঘর নির্মাণ (প্রতি গরু): ১৫,০০০-২০,০০০ টাকা</li>
+                                <li>সরঞ্জাম ও যন্ত্রপাতি: ৫,০০০ টাকা</li>
+                                <li><strong>মোট:</strong> ৮০,০০০-১,০৫,০০০ টাকা</li>
+                            </ul>
+                            <h4>মাসিক খরচ:</h4>
+                            <ul class="feature-list">
+                                <li>খাদ্য খরচ: ৪,০০০-৫,০০০ টাকা</li>
+                                <li>স্বাস্থ্য ও চিকিৎসা: ৫০০-১,০০০ টাকা</li>
+                                <li>শ্রম: ২,০০০-৩,০০০ টাকা</li>
+                                <li><strong>মোট:</strong> ৬,৫০০-৯,০০০ টাকা</li>
+                            </ul>
+                            <h4>মাসিক আয়:</h4>
+                            <ul class="feature-list">
+                                <li>দুধ বিক্রয় (১০ লিটার দৈনিক): ৩০,০০০-৩৫,০০০ টাকা</li>
+                                <li>গোবর বিক্রয়: ১,০০০-১,৫০০ টাকা</li>
+                                <li><strong>মোট আয়:</strong> ৩১,০০০-৩৬,৫০০ টাকা</li>
+                            </ul>
+                            <h4><strong>মাসিক লাভ: ২২,০০০-৩০,০০০ টাকা</strong></h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Goat Farming Section -->
+        <section class="livestock-detail section bg-light" id="goat">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">ছাগল পালন (ছাগল পালন)</h2>
+                    <p class="section-subtitle">কম খরচে বেশি লাভের পশুপালন ব্যবসা</p>
+                </div>
+
+                <div class="livestock-content">
+                    <!-- Breeds -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">১. ছাগলের জাত নির্বাচন</h3>
+                        <div class="subsection-grid">
+                            <div class="subsection-card">
+                                <h4>স্থানীয় জাত</h4>
+                                <ul class="feature-list">
+                                    <li><strong>দেশি ছাগল:</strong> শক্তিশালী, সব জলবায়ুতে খাপ খায়, মাংস উৎপাদন</li>
+                                    <li><strong>বাংলাদেশি:</strong> মধ্যম আকার, দুধ ও মাংস উভয়ের জন্য</li>
+                                    <li><strong>কলরাবি:</strong> ছোট আকার, রোগ প্রতিরোধী</li>
+                                </ul>
+                            </div>
+                            <div class="subsection-card">
+                                <h4>বিদেশি জাত</h4>
+                                <ul class="feature-list">
+                                    <li><strong>আল্পাইন:</strong> উচ্চ দুধ উৎপাদনশীল, ৩.৫-৪ লিটার দৈনিক</li>
+                                    <li><strong>জামুনাপারি:</strong> বড় আকার, শক্তিশালী, মাংস ভালো</li>
+                                    <li><strong>বোয়ার:</strong> মাংস উৎপাদনে সেরা, দ্রুত বৃদ্ধি</li>
+                                </ul>
+                            </div>
+                            <div class="subsection-card">
+                                <h4>সংকর জাত</h4>
+                                <ul class="feature-list">
+                                    <li><strong>আল্পাইন সংকর:</strong> দুধ ও মাংস, ২-২.৫ লিটার দুধ</li>
+                                    <li><strong>বোয়ার সংকর:</strong> মাংস উৎপাদনে উন্নত</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Housing -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">২. বসবাসের ব্যবস্থা</h3>
+                        <div class="info-box">
+                            <h4>ছাগলের ঘর নির্মাণে বিবেচনা:</h4>
+                            <ul class="feature-list">
+                                <li><strong>আয়তন:</strong> প্রতিটি পূর্ণবয়স্ক ছাগলের জন্য ৮-১০ বর্গফুট</li>
+                                <li><strong>মেঝে:</strong> পাথর বা ইট, ২-৩% ঢাল নিকাশের জন্য</li>
+                                <li><strong>ছাদ:</strong> শক্ত ছাদ, উচ্চতা ৭-৮ ফুট</li>
+                                <li><strong>বায়ু চলাচল:</strong> পর্যাপ্ত জানালা ও দরজা</li>
+                                <li><strong>খড়ের বিছানা:</strong> ২-৩ ইঞ্চি পুরু, প্রতি সপ্তাহে পরিবর্তন</li>
+                                <li><strong>পানির ব্যবস্থা:</strong> পরিষ্কার পানি সবসময় উপলব্ধ</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Feeding -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৩. খাদ্য ব্যবস্থাপনা</h3>
+                        <div class="info-box">
+                            <h4>দৈনিক খাবার (প্রতি ছাগল):</h4>
+                            <ul class="feature-list">
+                                <li><strong>সবুজ খাবার:</strong> ৮-১০ কেজি (ঘাস, পাতা, গাছের ডাল)</li>
+                                <li><strong>শুষ্ক খাবার:</strong> ৩-৪ কেজি (খড়)</li>
+                                <li><strong>ঘনীভূত খাবার:</strong> ৩০০-৫০০ গ্রাম (গম, ভুট্টা, চাউল ভাঙা)</li>
+                                <li><strong>লবণ ও খনিজ:</strong> ১০-১৫ গ্রাম মিশ্রণ</li>
+                                <li><strong>কলিজা তেল:</strong> শীতকালে সপ্তাহে ২ চামচ</li>
+                            </ul>
+                            <h4>বিশেষ খাবার (পালক সময়ে):</h4>
+                            <ul class="feature-list">
+                                <li>ঘনীভূত খাবার ৫০% বৃদ্ধি করুন</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Vaccination -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৪. টিকা সূচি ও স্বাস্থ্য ব্যবস্থা</h3>
+                        <div class="table-wrapper">
+                            <table class="livestock-table">
+                                <thead>
+                                    <tr>
+                                        <th>রোগ</th>
+                                        <th>টিকার নাম</th>
+                                        <th>প্রথম ডোজ</th>
+                                        <th>বুস্টার</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>পিপিআর (ছাগলের প্লেগ)</td>
+                                        <td>PPR ভ্যাকসিন</td>
+                                        <td>৪ সপ্তাহে</td>
+                                        <td>বার্ষিক</td>
+                                    </tr>
+                                    <tr>
+                                        <td>তড়কা</td>
+                                        <td>অ্যান্থ্র্যাক্স ভ্যাকসিন</td>
+                                        <td>৪ মাসে</td>
+                                        <td>বার্ষিক</td>
+                                    </tr>
+                                    <tr>
+                                        <td>গলাফোলা</td>
+                                        <td>এন্টারোটক্সেমিয়া ভ্যাকসিন</td>
+                                        <td>৬ সপ্তাহে</td>
+                                        <td>বার্ষিক</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Disease Prevention -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৫. রোগ নিয়ন্ত্রণ</h3>
+                        <div class="subsection-grid">
+                            <div class="subsection-card">
+                                <h4>সাধারণ রোগ</h4>
+                                <ul class="feature-list">
+                                    <li><strong>পিপিআর:</strong> ভাইরাসজনিত, জ্বর ও ডায়রিয়া</li>
+                                    <li><strong>কক্সিডিওসিস:</strong> আন্ত্রিক পরজীবী, বাচ্চার মৃত্যুর কারণ</li>
+                                    <li><strong>কৃমি সংক্রমণ:</strong> ডায়রিয়া ও ক্ষয়</li>
+                                </ul>
+                            </div>
+                            <div class="subsection-card">
+                                <h4>প্রতিরোধ</h4>
+                                <ul class="feature-list">
+                                    <li>ঘর পরিষ্কার ও শুষ্ক রাখা</li>
+                                    <li>৩ মাস পর কৃমিনাশক ওষুধ</li>
+                                    <li>টিকা কর্মসূচি মেনে চলা</li>
+                                    <li>ভাল পুষ্টি নিশ্চিত করা</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Breeding -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৬. প্রজনন ব্যবস্থাপনা</h3>
+                        <div class="info-box">
+                            <h4>প্রজনন তথ্য:</h4>
+                            <ul class="feature-list">
+                                <li><strong>বয়স:</strong> স্ত্রী ৭-৮ মাস, পুরুষ ৬-৭ মাস</li>
+                                <li><strong>ঋতু চক্র:</strong> ১৮-২১ দিন</li>
+                                <li><strong>গর্ভকাল:</strong> ১৪৯-১৫১ দিন</li>
+                                <li><strong>বাচ্চা প্রতি জন্ম:</strong> সাধারণত ২-৩টি</li>
+                                <li><strong>দুধ পালক সময়:</strong> ৪-৫ মাস</li>
+                                <li><strong>প্রজনন চক্র:</strong> ৬-৭ মাস অন্তরে</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Profitability -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৭. লাভজনকতা হিসাব</h3>
+                        <div class="info-box">
+                            <h4>প্রাথমিক বিনিয়োগ (১০টি ছাগলের জন্য):</h4>
+                            <ul class="feature-list">
+                                <li>ছাগল ক্রয় (৫টি মাদা, ২টি বাচ্চা): ৪০,০০০-৫০,০০০ টাকা</li>
+                                <li>ঘর নির্মাণ: ১৫,০০০-২০,০০০ টাকা</li>
+                                <li>সরঞ্জাম: ৫,০০০ টাকা</li>
+                                <li><strong>মোট:</strong> ৬০,০००-৭৫,০০০ টাকা</li>
+                            </ul>
+                            <h4>মাসিক খরচ:</h4>
+                            <ul class="feature-list">
+                                <li>খাদ্য খরচ: ২,০০০-২,৫০০ টাকা</li>
+                                <li>স্বাস্থ্য ও টিকা: ৩০০-৫০০ টাকা</li>
+                                <li>শ্রম: ১,০০০-১,৫০০ টাকা</li>
+                                <li><strong>মোট:</strong> ৩,৩০০-৪,৫০০ টাকা</li>
+                            </ul>
+                            <h4>মাসিক আয় (বছরের পর বছর):</h4>
+                            <ul class="feature-list">
+                                <li>দুধ বিক্রয় (১-১.৫ লিটার দৈনিক): ৮,০০০-১০,০০০ টাকা</li>
+                                <li>বাচ্চা বিক্রয় (বছরে ২-৩টি): ৩,০০০-৫,০০০ টাকা</li>
+                                <li>পুরাতন ছাগল বিক্রয়: ২,০০০-৩,০০০ টাকা</li>
+                                <li><strong>গড় মাসিক আয়:</strong> ১২,০০০-১৫,০০০ টাকা</li>
+                            </ul>
+                            <h4><strong>মাসিক লাভ: ৭,০০০-১১,০০০ টাকা</strong></h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Poultry Farming Section -->
+        <section class="livestock-detail section" id="poultry">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">মুরগি পালন (মুরগি পালন)</h2>
+                    <p class="section-subtitle">মাংস ও ডিম উৎপাদনে সর্বোচ্চ লাভজনক ব্যবসা</p>
+                </div>
+
+                <div class="livestock-content">
+                    <!-- Breeds -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">১. মুরগির জাত নির্বাচন</h3>
+                        <div class="subsection-grid">
+                            <div class="subsection-card">
+                                <h4>দেশি/স্থানীয় জাত</h4>
+                                <ul class="feature-list">
+                                    <li><strong>দেশি মুরগি:</strong> কম খরচে বেশি মাংস, ৫-৬ মাসে রেডি</li>
+                                    <li><strong>কুকুড়া:</strong> হালকা ও দ্রুত বৃদ্ধি, মাংস ভালো</li>
+                                    <li><strong>লোহমান:</strong> ডিম উৎপাদনে ভালো</li>
+                                </ul>
+                            </div>
+                            <div class="subsection-card">
+                                <h4>বিদেশি জাত (ব্রয়লার)</h4>
+                                <ul class="feature-list">
+                                    <li><strong>ফাউলার:</strong> দ্রুত বৃদ্ধি, ৫ সপ্তাহে ২ কেজি</li>
+                                    <li><strong>হাবার্ড:</strong> শক্তিশালী, রোগ প্রতিরোধী</li>
+                                    <li><strong>কব:</strong> উচ্চ মাংসের পরিমাণ, ফিড রূপান্তর ভালো</li>
+                                </ul>
+                            </div>
+                            <div class="subsection-card">
+                                <h4>ডিম উৎপাদন জাত</h4>
+                                <ul class="feature-list">
+                                    <li><strong>লোহমান ব্রাউন:</strong> ৩৮০-৪০০টি ডিম বার্ষিক</li>
+                                    <li><strong>হাইলাইন:</strong> ৩৮৫-৪০০টি ডিম বার্ষিক</li>
+                                    <li><strong>বোভান:</strong> ধারাবাহিক ডিম উৎপাদনশীল</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Farm Setup -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">২. খামার স্থাপন ও ঘর নির্মাণ</h3>
+                        <div class="info-box">
+                            <h4>খামার স্থাপনের নিয়ম:</h4>
+                            <ul class="feature-list">
+                                <li><strong>স্থান:</strong> গ্রাম থেকে দূরে, ভালো বায়ু প্রবাহ</li>
+                                <li><strong>ঘরের মাপ:</strong> ব্রয়লারের জন্য ৫০০-১০০০টি পাখিতে ১০x৩০ ফুট</li>
+                                <li><strong>উচ্চতা:</strong> ১.৫ মিটার (৫ ফুট) কমপক্ষে</li>
+                                <li><strong>মেঝে:</strong> খড়, কাঠের মিশ্রণ বা স্যান্ড (৩ ইঞ্চি পুরু)</li>
+                                <li><strong>তাপমাত্রা নিয়ন্ত্রণ:</strong> হিটার ব্রুডিং এর জন্য</li>
+                                <li><strong>আলোর ব্যবস্থা:</strong> ২৩ ঘণ্টা আলো (ব্রয়লার), ১৬ ঘণ্টা (লেয়ার)</li>
+                            </ul>
+                            <h4>সরঞ্জাম:</h4>
+                            <ul class="feature-list">
+                                <li>খাবারের পাত্র (ফিডার), পানির পাত্র (ডিংকার)</li>
+                                <li>বিছানা, ঝোলানো পার্চ, ডিমের নিড বাক্স</li>
+                                <li>তাপমাত্রা ও আর্দ্রতা নিয়ন্ত্রণ যন্ত্র</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Vaccination Schedule -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৩. টিকা সূচি</h3>
+                        <div class="table-wrapper">
+                            <table class="livestock-table">
+                                <thead>
+                                    <tr>
+                                        <th>বয়স</th>
+                                        <th>টিকার নাম</th>
+                                        <th>পদ্ধতি</th>
+                                        <th>মন্তব্য</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>জন্মের ১ দিন</td>
+                                        <td>নিউক্যাসেল ডিজিজ ভ্যাকসিন</td>
+                                        <td>চোখে ড্রপ (নেজাল)</td>
+                                        <td>খুবই গুরুত্বপূর্ণ</td>
+                                    </tr>
+                                    <tr>
+                                        <td>৫ দিন</td>
+                                        <td>গামবোরো ভ্যাকসিন</td>
+                                        <td>পানিতে মিশিয়ে পান করানো</td>
+                                        <td>রোগ প্রতিরোধ ক্ষমতা বাড়ায়</td>
+                                    </tr>
+                                    <tr>
+                                        <td>১০-১৪ দিন</td>
+                                        <td>নিউক্যাসেল ভ্যাকসিন</td>
+                                        <td>পানিতে মিশিয়ে পান করানো</td>
+                                        <td>বুস্টার ডোজ</td>
+                                    </tr>
+                                    <tr>
+                                        <td>৩ সপ্তাহ</td>
+                                        <td>গামবোরো ভ্যাকসিন</td>
+                                        <td>দ্বিতীয় ডোজ</td>
+                                        <td>শক্তিশালী রোগ প্রতিরোধ</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Feeding Chart -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৪. খাদ্য তালিকা</h3>
+                        <div class="info-box">
+                            <h4>ব্রয়লার মুরগির খাদ্য তালিকা:</h4>
+                            <div class="table-wrapper">
+                                <table class="livestock-table">
+                                    <thead>
+                                        <tr>
+                                            <th>বয়স</th>
+                                            <th>প্রোটিন %</th>
+                                            <th>শক্তি (কিলোক্যালোরি)</th>
+                                            <th>খাবার পরিমাণ (গ্রাম/দিন)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>০-২ সপ্তাহ (স্টার্টার)</td>
+                                            <td>২৩-২৪%</td>
+                                            <td>৩০০০-৩১০০</td>
+                                            <td>৫০-১০০</td>
+                                        </tr>
+                                        <tr>
+                                            <td>২-৪ সপ্তাহ (গ্রোয়ার)</td>
+                                            <td>২০-২২%</td>
+                                            <td>৩০০০-৩১০০</td>
+                                            <td>১০০-১৫০</td>
+                                        </tr>
+                                        <tr>
+                                            <td>৪-৬ সপ্তাহ (ফিনিশার)</td>
+                                            <td>১৮-২০%</td>
+                                            <td>৩০০০-৩১০০</td>
+                                            <td>১৫০-২০০</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <h4>স্তর মুরগির খাবার:</h4>
+                            <ul class="feature-list">
+                                <li><strong>প্রোটিন:</strong> ১৬-১৮% (ডিম উৎপাদন বজায় রাখতে)</li>
+                                <li><strong>শক্তি:</strong> ২৬০০-২৮০০ কিলোক্যালোরি/কেজি</li>
+                                <li><strong>ক্যালসিয়াম:</strong> ৩.৫-৪% (শক্ত ডিমের খোসার জন্য)</li>
+                                <li><strong>প্রতিদিনের খাবার:</strong> ১০০-১১০ গ্রাম প্রতি পাখি</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Disease Prevention -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৫. রোগ প্রতিকার</h3>
+                        <div class="subsection-grid">
+                            <div class="subsection-card">
+                                <h4>সাধারণ মুরগির রোগ</h4>
+                                <ul class="feature-list">
+                                    <li><strong>নিউক্যাসেল:</strong> ভাইরাসজনিত, মৃত্যুর হার উচ্চ</li>
+                                    <li><strong>গামবোরো:</strong> রোগ প্রতিরোধ ক্ষমতা নষ্ট করে</li>
+                                    <li><strong>পুলোরাম:</strong> ব্যাকটেরিয়াজনিত, বাচ্চা মৃত্যু</li>
+                                </ul>
+                            </div>
+                            <div class="subsection-card">
+                                <h4>প্রতিরোধমূলক ব্যবস্থা</h4>
+                                <ul class="feature-list">
+                                    <li>খামার বায়ো-সিকিউরিটি মেনে চলা</li>
+                                    <li>আধুনিক টিকা কর্মসূচি অনুসরণ</li>
+                                    <li>ঘর পরিষ্কার ও জীবাণুমুক্ত রাখা</li>
+                                    <li>ভাল মানের খাদ্য প্রদান</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Breeding -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৬. প্রজনন ব্যবস্থাপনা</h3>
+                        <div class="info-box">
+                            <h4>প্রজনন তথ্য:</h4>
+                            <ul class="feature-list">
+                                <li><strong>ডিম পাড়ার বয়স:</strong> ১৮-২০ সপ্তাহ</li>
+                                <li><strong>পুরুষ মুরগি অনুপাত:</strong> ১টি পুরুষ : ১০-১২টি স্ত্রী</li>
+                                <li><strong>ডিম পাড়ার হার:</strong> ৮০-৯০% প্রতি সপ্তাহ</li>
+                                <li><strong>বংশ বৃদ্ধির সময়:</strong> ১২ মাসের মধ্যে</li>
+                                <li><strong>হ্যাচিং সময়:</strong> ২১ দিন</li>
+                                <li><strong>হ্যাচেবিলিটি:</strong> ৮০-৯০% ভাল পরিচর্যায়</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Profitability -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৭. লাভজনকতা বিশ্লেষণ</h3>
+                        <div class="info-box">
+                            <h4>ব্রয়লার মুরগি (১০০০টি পাখির জন্য):</h4>
+                            <h5>প্রাথমিক বিনিয়োগ:</h5>
+                            <ul class="feature-list">
+                                <li>বাচ্চা মুরগি (চিক): ৪,০০০-৫,০০০ টাকা</li>
+                                <li>ঘর নির্মাণ: ২০,০০০-২৫,০০০ টাকা</li>
+                                <li>সরঞ্জাম: ৫,০০০-১০,০০০ টাকা</li>
+                                <li><strong>মোট:</strong> ২৯,০००-৪০,০०० টাকা</li>
+                            </ul>
+                            <h5>মোট খরচ (৬ সপ্তাহে):</h5>
+                            <ul class="feature-list">
+                                <li>খাবার খরচ: ১৫,০००-১৮,০००টাকা</li>
+                                <li>টিকা ও ওষুধ: ১,০००টাকা</li>
+                                <li>বিছানা ও যন্ত্রপাতি: ৫,০००টাকা</li>
+                                <li><strong>মোট:</strong> ২১,০००-২৪,০००টাকা</li>
+                            </ul>
+                            <h5>আয়:</h5>
+                            <ul class="feature-list">
+                                <li>মৃত্যুর হার ৫%ধরে ৯৫০টি মুরগি বিক্রয়</li>
+                                <li>প্রতিটি ২.২-২.৫ কেজি ওজনে বিক্রয়</li>
+                                <li>মোট ওজন: ২,০৯০-২,৩৭৫ কেজি</li>
+                                <li>দাম ১৩০-১৫০ টাকা/কেজি</li>
+                                <li><strong>মোট আয়: ২৭,১৭০-৩৫,৬২৫ টাকা</strong></li>
+                            </ul>
+                            <h4><strong>লাভ (১ ব্যাচে): ৬,০০০-১৪,০००টাকা</strong></h4>
+                            <h4><strong>বার্ষিক লাভ (৬ ব্যাচ): ৩৬,০००-৮৪,०००টাকা</strong></h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Duck Farming Section -->
+        <section class="livestock-detail section bg-light" id="duck">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">হাঁস পালন (হাঁস পালন)</h2>
+                    <p class="section-subtitle">ডিম ও মাংস উভয় থেকে লাভজনক ব্যবসা</p>
+                </div>
+
+                <div class="livestock-content">
+                    <!-- Breeds -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">১. হাঁসের জাত নির্বাচন</h3>
+                        <div class="subsection-grid">
+                            <div class="subsection-card">
+                                <h4>দেশি/স্থানীয় জাত</h4>
+                                <ul class="feature-list">
+                                    <li><strong>দেশি হাঁস:</strong> কম খরচে লালন, ডিম ও মাংস উভয়ের জন্য</li>
+                                    <li><strong>ফুলানী:</strong> বড় আকার, মাংস উৎপাদনে ভালো</li>
+                                    <li><strong>খাকি ক্যাম্পবেল:</strong> স্থানীয় হাঁসের মতো খাপ খাইয়ে নেয়</li>
+                                </ul>
+                            </div>
+                            <div class="subsection-card">
+                                <h4>উচ্চ উৎপাদন জাত</h4>
+                                <ul class="feature-list">
+                                    <li><strong>খাকি ক্যাম্পবেল:</strong> ৩০০+ ডিম বার্ষিক, দ্রুত বৃদ্ধি</li>
+                                    <li><strong>ইন্ডিয়ান রানার:</strong> কম খাদ্য খরচ, বেশি ডিম</li>
+                                    <li><strong>পেকিং:</strong> মাংস উৎপাদনের জন্য সেরা, ৩-৪ কেজি</li>
+                                </ul>
+                            </div>
+                            <div class="subsection-card">
+                                <h4>দ্বৈত উদ্দেশ্য জাত</h4>
+                                <ul class="feature-list">
+                                    <li><strong>মাস্কভি:</strong> মাংস ও ডিম উভয়ের জন্য উপযুক্ত</li>
+                                    <li><strong>টেলিং:</strong> ঐতিহ্যবাহী জাত, খাপ খাইয়ে নেওয়া ক্ষমতা</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Housing -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">২. বাসস্থান ও পরিবেশ</h3>
+                        <div class="info-box">
+                            <h4>হাঁসের ঘর তৈরির নিয়ম:</h4>
+                            <ul class="feature-list">
+                                <li><strong>স্থান:</strong> পুকুর বা জলাভূমির কাছাকাছি, পানি নিকাশের ব্যবস্থা</li>
+                                <li><strong>আয়তন:</strong> প্রতি হাঁসে ২ বর্গ ফুট ঘরে, ১০ বর্গ ফুট খোলা জায়গায়</li>
+                                <li><strong>বিছানা:</strong> খড়, করাত বা মাটি দিয়ে ৩-৪ ইঞ্চি পুরু</li>
+                                <li><strong>পানির ব্যবস্থা:</strong> সাঁতার কাটার জন্য পুকুর বা নালা</li>
+                                <li><strong>ছাদ:</strong> শক্ত ছাদ, ৬-৭ ফুট উচ্চতা</li>
+                                <li><strong>শেড:</strong> ডিম পাড়ার জন্য অন্ধকার শেড প্রয়োজন</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Feeding -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৩. খাদ্য ব্যবস্থাপনা</h3>
+                        <div class="info-box">
+                            <h4>দৈনিক খাদ্য তালিকা (প্রতি হাঁস):</h4>
+                            <ul class="feature-list">
+                                <li><strong>খোলা চারণ সময় (পুকুর/জলায়):</strong> প্রাকৃতিক খাবার থেকে ৩০-৪০% পুষ্টি পায়</li>
+                                <li><strong>সম্পূরক খাবার:</strong> ১৫০-২০০ গ্রাম (গম, ভুট্টা, চাউল ভাঙা, খৈল)</li>
+                                <li><strong>সবুজ খাবার:</strong> ৫০-১০০ গ্রাম (কাঁচা ঘাস, পাতা)</li>
+                                <li><strong>প্রোটিন উৎস:</strong> শেলফিশ খৈল, ফিশ মিল (১০-১৫ গ্রাম)</li>
+                                <li><strong>লবণ ও খনিজ:</strong> ৭-১০ গ্রাম মিশ্রণ</li>
+                            </ul>
+                            <h4>বিশেষ খাবার (ডিম পাড়ার সময়):</h4>
+                            <ul class="feature-list">
+                                <li>খাবার ১৫% বৃদ্ধি করুন</li>
+                                <li>প্রোটিন ১৬-১৮% বজায় রাখুন</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Vaccination -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৪. টিকা সূচি</h3>
+                        <div class="table-wrapper">
+                            <table class="livestock-table">
+                                <thead>
+                                    <tr>
+                                        <th>বয়স</th>
+                                        <th>টিকার নাম</th>
+                                        <th>পদ্ধতি</th>
+                                        <th>মন্তব্য</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>জন্মের ২ দিন</td>
+                                        <td>ডাক প্লেগ ভ্যাকসিন</td>
+                                        <td>ইনজেকশন বা নাসাল ড্রপ</td>
+                                        <td>খুবই গুরুত্বপূর্ণ</td>
+                                    </tr>
+                                    <tr>
+                                        <td>২ সপ্তাহ</td>
+                                        <td>টাইফয়েড ভ্যাকসিন</td>
+                                        <td>পানিতে মিশিয়ে পান করানো</td>
+                                        <td>রোগ প্রতিরোধ</td>
+                                    </tr>
+                                    <tr>
+                                        <td>১ মাস</td>
+                                        <td>হেপাটাইটিস ভ্যাকসিন</td>
+                                        <td>ইনজেকশন</td>
+                                        <td>লিভার রোগ প্রতিরোধ</td>
+                                    </tr>
+                                    <tr>
+                                        <td>৩ মাসে এবং ৬ মাসে</td>
+                                        <td>বুস্টার ডোজ</td>
+                                        <td>অনুযায়ী</td>
+                                        <td>রোগ প্রতিরোধ শক্তি বাড়াতে</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Disease Prevention -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৫. রোগ নিয়ন্ত্রণ ও প্রতিরোধ</h3>
+                        <div class="subsection-grid">
+                            <div class="subsection-card">
+                                <h4>সাধারণ রোগ</h4>
+                                <ul class="feature-list">
+                                    <li><strong>ডাক প্লেগ:</strong> ভাইরাসজনিত, উচ্চ মৃত্যুর হার</li>
+                                    <li><strong>টাইফয়েড:</strong> ব্যাকটেরিয়া সংক্রমণ, ডায়রিয়া</li>
+                                    <li><strong>কলিব্যাসিলোসিস:</strong> ব্যাকটেরিয়াজনিত, বাচ্চা মৃত্যু</li>
+                                </ul>
+                            </div>
+                            <div class="subsection-card">
+                                <h4>প্রতিরোধমূলক ব্যবস্থা</h4>
+                                <ul class="feature-list">
+                                    <li>নিয়মিত পানি পরিবর্তন করা</li>
+                                    <li>ঘর পরিষ্কার রাখা ও জীবাণুমুক্ত করা</li>
+                                    <li>টিকা কর্মসূচি কঠোরভাবে অনুসরণ</li>
+                                    <li>স্বাস্থ্যকর খাবার ও পরিবেশ নিশ্চিত করা</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Breeding -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৬. প্রজনন ব্যবস্থাপনা</h3>
+                        <div class="info-box">
+                            <h4>প্রজনন তথ্য:</h4>
+                            <ul class="feature-list">
+                                <li><strong>ডিম পাড়ার বয়স:</strong> ১৬-২০ সপ্তাহ (জাত অনুযায়ী)</li>
+                                <li><strong>পুরুষ অনুপাত:</strong> ১টি পুরুষ : ৫-৬টি স্ত্রী</li>
+                                <li><strong>ডিম পাড়ার মৌসুম:</strong> সেপ্টেম্বর - মার্চ (প্রধান)</li>
+                                <li><strong>ডিম পাড়ার হার:</strong> ২০০-৩০০টি ডিম বার্ষিক (জাত অনুযায়ী)</li>
+                                <li><strong>ইনকিউবেশন সময়:</strong> ২৮-২৯ দিন</li>
+                                <li><strong>হ্যাচেবিলিটি:</strong> ৭০-৭৫% ভাল পরিচর্যায়</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Profitability -->
+                    <div class="livestock-subsection">
+                        <h3 class="subsection-title">৭. লাভজনকতা বিশ্লেষণ</h3>
+                        <div class="info-box">
+                            <h4>প্রাথমিক বিনিয়োগ (৫০টি হাঁসের জন্য):</h4>
+                            <ul class="feature-list">
+                                <li>হাঁস ক্রয়: ৩,০००-৪,০০० টাকা</li>
+                                <li>ঘর নির্মাণ: ১০,०००-১৫,००० টাকা</li>
+                                <li>সরঞ্জাম: ৩,০००-৫,०००টাকা</li>
+                                <li><strong>মোট:</strong> ১৬,०००-२४,०००টাকা</li>
+                            </ul>
+                            <h4>মাসিক খরচ:</h4>
+                            <ul class="feature-list">
+                                <li>খাদ্য খরচ: ২,०००-२,५००টাকা</li>
+                                <li>স্বাস্থ্য ও টিকা: २००-३००टাका</li>
+                                <li>শ্রম: ১,०००-१,५००टाকा</li>
+                                <li><strong>মোট:</strong> ३,२००-४,३००टाका</li>
+                            </ul>
+                            <h4>মাসিক আয় (ডিম পাড়ার মৌসুমে):</h4>
+                            <ul class="feature-list">
+                                <li>ডিম উৎপাদন: ৩০-৪০টি হাঁস × ২৫০-३०० ডিম বার্ষিক ÷ १२</li>
+                                <li>মাসিক ডিম উৎপাদন: ৩১०-४००টি ডিম</li>
+                                <li>দাম: ৫-৬ টাকা প্রতিটি</li>
+                                <li>ডিম বিক্রয়: ১,५००-२,४००टाकa</li>
+                                <li>বাচ্চা ও পুরাতন হাঁস বিক্রয়: १,०००-२,०००टाकa</li>
+                                <li><strong>মোট মাসিক আয়:</strong> २,५००-४,४००टाका</li>
+                            </ul>
+                            <h4><strong>মাসিক লাভ: ०-२,२००टाकa (ঋতু অনুযায়ী পরিবর্তনশীল)</strong></h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison Table Section -->
+        <section class="comparison-section section" id="comparison">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">পশুপালন তুলনা</h2>
+                    <p class="section-subtitle">বিভিন্ন পশু পালনের তুলনামূলক বিশ্লেষণ</p>
+                </div>
+
+                <div class="table-wrapper">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>বৈশিষ্ট্য</th>
+                                <th>গরু পালন</th>
+                                <th>ছাগল পালন</th>
+                                <th>মুরগি পালন</th>
+                                <th>হাঁস পালন</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>প্রাথমিক বিনিয়োগ</strong></td>
+                                <td>৮০-১,०५ হাজার</td>
+                                <td>६০-७५ হাজার</td>
+                                <td>२९-४० হাজার</td>
+                                <td>१६-२४ হাজার</td>
+                            </tr>
+                            <tr>
+                                <td><strong>মাসিক খরচ</strong></td>
+                                <td>६,५००-९,००० টা</td>
+                                <td>३,३००-४,५०० টা</td>
+                                <td>३,५००-৪,००० টা</td>
+                                <td>३,२००-४,३०० টা</td>
+                            </tr>
+                            <tr>
+                                <td><strong>মাসিক লাভ</strong></td>
+                                <td>२२,००००-३०,००० টা</td>
+                                <td>७,००००-११,००० টা</td>
+                                <td>६,००००-८,०००००टा</td>
+                                <td>०-२,२०० টা</td>
+                            </tr>
+                            <tr>
+                                <td><strong>বিনিয়োগ ফেরত</strong></td>
+                                <td>३-४ মাস</td>
+                                <td>६-८ মাস</td>
+                                <td>१-२ মাস (ব্রয়লার)</td>
+                                <td>६-८ মাস</td>
+                            </tr>
+                            <tr>
+                                <td><strong>জায়গার প্রয়োজন</strong></td>
+                                <td>মধ্যম</td>
+                                <td>কম</td>
+                                <td>কম</td>
+                                <td>কম (পানি চাই)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>প্রযুক্তি জ্ঞান</strong></td>
+                                <td>মধ্যম</td>
+                                <td>কম</td>
+                                <td>বেশি</td>
+                                <td>মধ্যম</td>
+                            </tr>
+                            <tr>
+                                <td><strong>ঝুঁকি স্তর</strong></td>
+                                <td>কম</td>
+                                <td>কম</td>
+                                <td>মধ্যম</td>
+                                <td>মধ্যম</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tips & Recommendations Section -->
+        <section class="tips-section section bg-light" id="tips">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">পশুপালনের গুরুত্বপূর্ণ পরামর্শ</h2>
+                    <p class="section-subtitle">সফল পশুপালন ব্যবসার জন্য মূল্যবান টিপস</p>
+                </div>
+
+                <div class="tips-grid">
+                    <article class="tip-card featured">
+                        <div class="tip-content">
+                            <h3 class="tip-title">সঠিক জাত নির্বাচন</h3>
+                            <p class="tip-excerpt">আপনার অঞ্চল ও জলবায়ু অনুযায়ী পশুর জাত নির্বাচন করুন। স্থানীয় জাত সাধারণত কম খরচে বেশি লাভজনক হয়।</p>
+                        </div>
+                    </article>
+
+                    <article class="tip-card">
+                        <div class="tip-content">
+                            <h3 class="tip-title">পুষ্টিকর খাবার</h3>
+                            <p class="tip-excerpt">সুষম খাদ্য সরবরাহ করুন যাতে প্রোটিন, শক্তি ও খনিজ উপাদান সঠিক হয়। এতে রোগ কম হয় ও উৎপাদন বেশি হয়।</p>
+                        </div>
+                    </article>
+
+                    <article class="tip-card">
+                        <div class="tip-content">
+                            <h3 class="tip-title">টিকা কর্মসূচি মেনে চলা</h3>
+                            <p class="tip-excerpt">নিয়মিত টিকা দিন এবং বিজ্ঞানীদের পরামর্শ অনুসরণ করুন। এতে রোগ প্রতিরোধ ক্ষমতা বাড়ে এবং ক্ষতি কমে।</p>
+                        </div>
+                    </article>
+
+                    <article class="tip-card">
+                        <div class="tip-content">
+                            <h3 class="tip-title">পরিষ্কার পরিচ্ছন্নতা</h3>
+                            <p class="tip-excerpt">পশুর ঘর নিয়মিত পরিষ্কার রাখুন। ভাল জীবন পরিস্থিতি পশুর স্বাস্থ্য ও উৎপাদনশীলতা বৃদ্ধি করে।</p>
+                        </div>
+                    </article>
+
+                    <article class="tip-card">
+                        <div class="tip-content">
+                            <h3 class="tip-title">বাজার গবেষণা</h3>
+                            <p class="tip-excerpt">স্থানীয় বাজারে চাহিদা ও দাম জেনে পশু পালন শুরু করুন। এতে লাভজনকতা নিশ্চিত করা যায়।</p>
+                        </div>
+                    </article>
+
+                    <article class="tip-card">
+                        <div class="tip-content">
+                            <h3 class="tip-title">প্রশিক্ষণ ও পরামর্শ</h3>
+                            <p class="tip-excerpt">স্থানীয় পশু চিকিৎসক ও কৃষি বিভাগ থেকে নিয়মিত পরামর্শ নিন। তারা আপনাকে সঠিক দিকনির্দেশনা দিতে পারে।</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section section" id="ctaSection">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">আজই শুরু করুন আপনার পশুপালন ব্যবসা</h2>
+                    <p class="cta-text">সস্যর সাথে লাভজনক পশুপালন ব্যবসা শুরু করুন। আমাদের বিশেষজ্ঞদের কাছ থেকে সম্পূর্ণ গাইড ও পরামর্শ পান। আপনার স্বপ্নের খামার গড়ে তুলুন আজই।</p>
+                    <div class="cta-btns">
+                        <a href="contact.html" class="btn btn-primary btn-lg">আজই যোগাযোগ করুন</a>
+                        <a href="blog.html" class="btn btn-outline btn-lg">আরও গল্প পড়ুন</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-icon">🌾</span>
+                        <span class="logo-text">সস্য</span>
+                    </a>
+                    <p class="footer-description">বাংলাদেশের কৃষি জ্ঞান প্ল্যাটফর্ম। কৃষকদের জন্য নির্ভরযোগ্য তথ্য ও পরামর্শ।</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3V2z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#fff"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5 0-.28-.03-.56-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-title">দ্রুত লিংক</h3>
+                    <ul>
+                        <li><a href="index.html">হোম</a></li>
+                        <li><a href="crops.html">ফসল চাষ</a></li>
+                        <li><a href="fertilizers.html">সার ও কীটনাশক</a></li>
+                        <li><a href="livestock.html">গবাদি পশু</a></li>
+                        <li><a href="calendar.html">ঋতু ক্যালেন্ডার</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-title">সম্পদ</h3>
+                    <ul>
+                        <li><a href="blog.html">ব্লগ</a></li>
+                        <li><a href="about.html">আমাদের সম্পর্কে</a></li>
+                        <li><a href="contact.html">যোগাযোগ</a></li>
+                        <li><a href="#">গ্যালারি</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3 class="footer-title">যোগাযোগ</h3>
+                    <ul>
+                        <li>
+                            <span class="contact-icon">📍</span>
+                            <span>ঢাকা, বাংলাদেশ</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">📞</span>
+                            <span>+৮৮০ ১৭XX-XXXXXX</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">✉️</span>
+                            <span>info@sosso.bd</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; ২০२६ সস्य। সর्वस्वत्ব সংরক्षিত।</p>
+                <div class="footer-legal">
+                    <a href="#">গোপনীয়তা নীতি</a>
+                    <a href="#">শর্তাবলী</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script type="module" src="/main.js"></script>
+</body>
+</html>

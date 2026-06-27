@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="সস্য - বাংলাদেশের কৃষি জ্ঞান প্ল্যাটফর্ম। ফসল চাষ, গবাদি পশু, সার ও কীটনাশক, ঋতু ভিত্তিক চাষের গাইড।">
+    <meta name="keywords" content="কৃষি, বাংলাদেশ, চাষ, ফসল, ধান, গম, পশুপালন, কৃষি পরামর্শ">
+    <meta name="author" content="Sosso Bangladesh">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="সস্য - বাংলাদেশের কৃষি জ্ঞান প্ল্যাটফর্ম">
+    <meta property="og:description" content="বাংলাদেশি কৃষকদের জন্য নির্ভরযোগ্য কৃষি তথ্য ও গাইড">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="bn_BD">
+
+    <link rel="icon" type="image/svg+xml" href="/vite.svg">
+    <title>সস্য - বাংলাদেশের কৃষি জ্ঞান প্ল্যাটফর্ম | Sosso Agriculture Bangladesh</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader-wrapper" id="loader">
+        <div class="loader">
+            <div class="leaf-loader"></div>
+            <p>লোড হচ্ছে...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🌾</span>
+                    <span class="logo-text">সস্য</span>
+                </a>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link active">হোম</a></li>
+                    <li><a href="crops.html" class="nav-link">ফসল চাষ</a></li>
+                    <li><a href="fertilizers.html" class="nav-link">সার ও কীটনাশক</a></li>
+                    <li><a href="livestock.html" class="nav-link">গবাদি পশু</a></li>
+                    <li><a href="calendar.html" class="nav-link">ঋতু ক্যালেন্ডার</a></li>
+                    <li><a href="blog.html" class="nav-link">ব্লগ</a></li>
+                    <li><a href="about.html" class="nav-link">আমাদের সম্পর্কে</a></li>
+                    <li><a href="contact.html" class="nav-link">যোগাযোগ</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                        <span class="sun-icon">☀</span>
+                        <span class="moon-icon">☾</span>
+                    </button>
+                    <button class="search-btn" id="searchBtn" aria-label="Search">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="M21 21l-4.35-4.35"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-content">
+            <button class="search-close" id="searchClose">&times;</button>
+            <h3>কৃষি বিষয় খুঁজুন</h3>
+            <div class="search-input-wrapper">
+                <input type="text" id="searchInput" placeholder="ফসল, সার, রোগ ইত্যাদি খুঁজুন..." autocomplete="off">
+                <button class="search-submit">খুঁজুন</button>
+            </div>
+            <div class="search-results" id="searchResults">
+                <p class="search-hint">জনপ্রিয় অনুসন্ধান: ধান চাষ, গম, সার প্রয়োগ, গরু পালন</p>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-bg">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="hero-badge">🌱 বাংলাদেশের কৃষি বিপ্লব</span>
+                    <h1 class="hero-title">
+                        আধুনিক কৃষি জ্ঞান<br>
+                        <span class="highlight">সবার জন্য উন্মুক্ত</span>
+                    </h1>
+                    <p class="hero-description">
+                        সস্য আপনাকে বাংলাদেশের কৃষি জ্ঞানের এক বিশ্বস্ত প্ল্যাটফর্মে স্বাগতম।
+                        ফসল চাষ থেকে গবাদি পশু পর্যন্ত - সব তথ্য এক ছাদের নিচে।
+                    </p>
+                    <div class="hero-btns">
+                        <a href="crops.html" class="btn btn-primary">ফসল গাইড দেখুন</a>
+                        <a href="calendar.html" class="btn btn-secondary">ঋতু ক্যালেন্ডার</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <span class="stat-number" data-count="50">0</span>+
+                            <span class="stat-label">ফসল গাইড</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="stat-number" data-count="10000">0</span>+
+                            <span class="stat-label">কৃষক সম্প্রদায়</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="stat-number" data-count="500">0</span>+
+                            <span class="stat-label">প্রবন্ধ</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image-wrapper">
+                        <img src="https://images.pexels.com/photos/265216/pexels-photo-265216.jpeg?auto=compress&cs=tinysrgb&w=600" alt="সবুজ ক্ষেত" class="hero-image" loading="lazy">
+                        <div class="floating-card card-1">
+                            <span class="card-icon">🌾</span>
+                            <span class="card-text">ধান চাষ</span>
+                        </div>
+                        <div class="floating-card card-2">
+                            <span class="card-icon">🐄</span>
+                            <span class="card-text">গবাদি পশু</span>
+                        </div>
+                        <div class="floating-card card-3">
+                            <span class="card-icon">🥬</span>
+                            <span class="card-text">শাকসবজি</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-wave">
+                <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                    <path d="M0,60 C360,120 1080,0 1440,60 L1440,120 L0,120 Z" fill="currentColor"/>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Search Farming Topics Section -->
+        <section class="search-topics section" id="searchTopics">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">কৃষি বিষয় খুঁজুন</h2>
+                    <p class="section-subtitle">যেকোনো কৃষি বিষয়ে তথ্য পান</p>
+                </div>
+                <div class="topics-search-box">
+                    <div class="topics-search">
+                        <input type="text" id="topicsSearch" placeholder="কী খুঁজতে চান? যেমন: ধান রোগ, সার মাত্রা...">
+                        <button class="topics-search-btn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/>
+                                <path d="M21 21l-4.35-4.35"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="quick-topics">
+                        <span class="quick-label">জনপ্রিয়:</span>
+                        <button class="quick-topic" data-topic="ধান চাষ">ধান চাষ</button>
+                        <button class="quick-topic" data-topic="গম চাষ">গম চাষ</button>
+                        <button class="quick-topic" data-topic="আলু চাষ">আলু চাষ</button>
+                        <button class="quick-topic" data-topic="সার প্রয়োগ">সার প্রয়োগ</button>
+                        <button class="quick-topic" data-topic="পোকামাকড়">পোকামাকড়</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Crops Section -->
+        <section class="featured-crops section" id="featuredCrops">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">জনপ্রিয় ফসল</span>
+                    <h2 class="section-title">ফসল চাষের সম্পূর্ণ গাইড</h2>
+                    <p class="section-subtitle">বাংলাদেশের প্রধান ফসলগুলোর বিস্তারিত চাষ পদ্ধতি</p>
+                </div>
+
+                <div class="crops-slider">
+                    <div class="slider-wrapper" id="cropsSlider">
+                        <div class="crop-card">
+                            <div class="crop-image">
+                                <img src="https://images.pexels.com/photos/326082/pexels-photo-326082.jpeg?auto=compress&cs=tinysrgb&w=400" alt="ধান ক্ষেত" loading="lazy">
+                            </div>
+                            <div class="crop-content">
+                                <span class="crop-category">প্রধান ফসল</span>
+                                <h3 class="crop-title">ধান চাষ</h3>
+                                <p class="crop-description">বাংলাদেশের প্রধান খাদ্য ফসল ধানের বিস্তারিত চাষ পদ্ধতি।</p>
+                                <div class="crop-meta">
+                                    <span class="meta-item"><span class="meta-icon">📅</span> ৩ মৌসুম</span>
+                                    <span class="meta-item"><span class="meta-icon">⏱</span> ১২০-১৫০ দিন</span>
+                                </div>
+                                <a href="crops.html#rice" class="crop-link">বিস্তারিত দেখুন →</a>
+                            </div>
+                        </div>
+
+                        <div class="crop-card">
+                            <div class="crop-image">
+                                <img src="https://images.pexels.com/photos/326087/pexels-photo-326087.jpeg?auto=compress&cs=tinysrgb&w=400" alt="গম ক্ষেত" loading="lazy">
+                            </div>
+                            <div class="crop-content">
+                                <span class="crop-category">শীতকালীন ফসল</span>
+                                <h3 class="crop-title">গম চাষ</h3>
+                                <p class="crop-description">শীতকালে গম চাষের আধুনিক পদ্ধতি ও লাভজনকতা।</p>
+                                <div class="crop-meta">
+                                    <span class="meta-item"><span class="meta-icon">📅</span> নভেম্বর-ডিসেম্বর</span>
+                                    <span class="meta-item"><span class="meta-icon">⏱</span> ১১০-১২০ দিন</span>
+                                </div>
+                                <a href="crops.html#wheat" class="crop-link">বিস্তারিত দেখুন →</a>
+                            </div>
+                        </div>
+
+                        <div class="crop-card">
+                            <div class="crop-image">
+                                <img src="https://images.pexels.com/photos/2286776/pexels-photo-2286776.jpeg?auto=compress&cs=tinysrgb&w=400" alt="আলু ক্ষেত" loading="lazy">
+                            </div>
+                            <div class="crop-content">
+                                <span class="crop-category">শীতকালীন সবজি</span>
+                                <h3 class="crop-title">আলু চাষ</h3>
+                                <p class="crop-description">বাংলাদেশে আলু চাষের লাভজনক পদ্ধতি ও সংরক্ষণ।</p>
+                                <div class="crop-meta">
+                                    <span class="meta-item"><span class="meta-icon">📅</span> অক্টোবর-নভেম্বর</span>
+                                    <span class="meta-item"><span class="meta-icon">⏱</span> ৯০-১১০ দিন</span>
+                                </div>
+                                <a href="crops.html#potato" class="crop-link">বিস্তারিত দেখুন →</a>
+                            </div>
+                        </div>
+
+                        <div class="crop-card">
+                            <div class="crop-image">
+                                <img src="https://images.pexels.com/photos/533882/pexels-photo-533882.jpeg?auto=compress&cs=tinysrgb&w=400" alt="পেঁয়াজ ক্ষেত" loading="lazy">
+                            </div>
+                            <div class="crop-content">
+                                <span class="crop-category">মসলা ফসল</span>
+                                <h3 class="crop-title">পেঁয়াজ চাষ</h3>
+                                <p class="crop-description">পেঁয়াজ চাষের আধুনিক পদ্ধতি ও বাজার সম্ভাবনা।</p>
+                                <div class="crop-meta">
+                                    <span class="meta-item"><span class="meta-icon">📅</span> অক্টোবর-ডিসেম্বর</span>
+                                    <span class="meta-item"><span class="meta-icon">⏱</span> ১০০-১২০ দিন</span>
+                                </div>
+                                <a href="crops.html#onion" class="crop-link">বিস্তারিত দেখুন →</a>
+                            </div>
+                        </div>
+
+                        <div class="crop-card">
+                            <div class="crop-image">
+                                <img src="https://images.pexels.com/photos/533882/pexels-photo-533882.jpeg?auto=compress&cs=tinysrgb&w=400" alt="টমেটো" loading="lazy">
+                            </div>
+                            <div class="crop-content">
+                                <span class="crop-category">শীতকালীন সবজি</span>
+                                <h3 class="crop-title">টমেটো চাষ</h3>
+                                <p class="crop-description">টমেটো চাষের আধুনিক পদ্ধতি ও উন্নত জাত।</p>
+                                <div class="crop-meta">
+                                    <span class="meta-item"><span class="meta-icon">📅</span> নভেম্বর-জানুয়ারি</span>
+                                    <span class="meta-item"><span class="meta-icon">⏱</span> ৯০-১২০ দিন</span>
+                                </div>
+                                <a href="crops.html#tomato" class="crop-link">বিস্তারিত দেখুন →</a>
+                            </div>
+                        </div>
+
+                        <div class="crop-card">
+                            <div class="crop-image">
+                                <img src="https://images.pexels.com/photos/724073/pexels-photo-724073.jpeg?auto=compress&cs=tinysrgb&w=400" alt="ভুট্টা" loading="lazy">
+                            </div>
+                            <div class="crop-content">
+                                <span class="crop-category">খাদ্যশস্য</span>
+                                <h3 class="crop-title">ভুট্টা চাষ</h3>
+                                <p class="crop-description">ভুট্টা চাষের সম্পূর্ণ গাইড ও বাজার সম্ভাবনা।</p>
+                                <div class="crop-meta">
+                                    <span class="meta-item"><span class="meta-icon">📅</span> অক্টোবর-মার্চ</span>
+                                    <span class="meta-item"><span class="meta-icon">⏱</span> ৯০-১১০ দিন</span>
+                                </div>
+                                <a href="crops.html#maize" class="crop-link">বিস্তারিত দেখুন →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="slider-controls">
+                        <button class="slider-btn prev" id="cropsPrev" aria-label="Previous">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M15 18l-6-6 6-6"/>
+                            </svg>
+                        </button>
+                        <div class="slider-dots" id="cropsDots"></div>
+                        <button class="slider-btn next" id="cropsNext" aria-label="Next">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 18l6-6-6-6"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="section-cta">
+                    <a href="crops.html" class="btn btn-outline">সকল ফসল দেখুন</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seasonal Farming Guide Section -->
+        <section class="seasonal-guide section bg-light" id="seasonalGuide">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">ঋতু ভিত্তিক চাষ</span>
+                    <h2 class="section-title">এখন কী চাষ করবেন?</h2>
+                    <p class="section-subtitle">বর্তমান মৌসুমে উপযুক্ত ফসল নির্বাচন করুন</p>
+                </div>
+
+                <div class="season-tabs">
+                    <button class="season-tab active" data-season="summer">গ্রীষ্মকাল</button>
+                    <button class="season-tab" data-season="rainy">বর্ষাকাল</button>
+                    <button class="season-tab" data-season="autumn">শরৎকাল</button>
+                    <button class="season-tab" data-season="winter">শীতকাল</button>
+                    <button class="season-tab" data-season="spring">বসন্তকাল</button>
+                </div>
+
+                <div class="season-content">
+                    <div class="season-panel active" id="summer-content">
+                        <div class="season-info">
+                            <div class="season-header">
+                                <span class="season-icon">☀️</span>
+                                <div>
+                                    <h3>গ্রীষ্মকাল</h3>
+                                    <p>মার্চ - মে</p>
+                                </div>
+                            </div>
+                            <p class="season-description">গ্রীষ্মকালে তাপমাত্রা বেশি থাকে। সেচের ব্যবস্থা থাকলে এ সময় বোরো ধান, পাট, তৈল বীজ চাষ করা যায়।</p>
+                        </div>
+                        <div class="seasonal-crops">
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🌾</span>
+                                <span class="crop-name">বোরো ধান</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🌿</span>
+                                <span class="crop-name">পাট</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🥜</span>
+                                <span class="crop-name">চিনাবাদাম</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🫛</span>
+                                <span class="crop-name">তৈলবীজ</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🌶️</span>
+                                <span class="crop-name">মরিচ</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🥒</span>
+                                <span class="crop-name">শসা</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="season-panel" id="rainy-content">
+                        <div class="season-info">
+                            <div class="season-header">
+                                <span class="season-icon">🌧️</span>
+                                <div>
+                                    <h3>বর্ষাকাল</h3>
+                                    <p>জুন - সেপ্টেম্বর</p>
+                                </div>
+                            </div>
+                            <p class="season-description">বর্ষাকাল আমন ধানের প্রধান মৌসুম। এ সময় প্রচুর বৃষ্টিপাত হয় যা ধান চাষের জন্য আদর্শ।</p>
+                        </div>
+                        <div class="seasonal-crops">
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🌾</span>
+                                <span class="crop-name">আমন ধান</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🌽</span>
+                                <span class="crop-name">ভুট্টা</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🥒</span>
+                                <span class="crop-name">লাউ</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🥬</span>
+                                <span class="crop-name">পুঁইশাক</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🫛</span>
+                                <span class="crop-name">বরবটি</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🎃</span>
+                                <span class="crop-name">কুমড়ো</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="season-panel" id="autumn-content">
+                        <div class="season-info">
+                            <div class="season-header">
+                                <span class="season-icon">🍂</span>
+                                <div>
+                                    <h3>শরৎকাল</h3>
+                                    <p>অক্টোবর - নভেম্বর</p>
+                                </div>
+                            </div>
+                            <p class="season-description">শরৎকাল শীতকালীন ফসলের বপনের সময়। এ সময় আলু, পেঁয়াজ, সবজি চাষের আদর্শ সময়।</p>
+                        </div>
+                        <div class="seasonal-crops">
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🥔</span>
+                                <span class="crop-name">আলু</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🧅</span>
+                                <span class="crop-name">পেঁয়াজ</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🧄</span>
+                                <span class="crop-name">রসুন</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🍅</span>
+                                <span class="crop-name">টমেটো</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🍆</span>
+                                <span class="crop-name">বেগুন</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🥕</span>
+                                <span class="crop-name">গাজর</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="season-panel" id="winter-content">
+                        <div class="season-info">
+                            <div class="season-header">
+                                <span class="season-icon">❄️</span>
+                                <div>
+                                    <h3>শীতকাল</h3>
+                                    <p>ডিসেম্বর - ফেব্রুয়ারি</p>
+                                </div>
+                            </div>
+                            <p class="season-description">শীতকাল শাকসবজি ও গম চাষের প্রধান মৌসুম। ঠান্ডা আবহাওয়া অনেক সবজির জন্য উপযোগী।</p>
+                        </div>
+                        <div class="seasonal-crops">
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🌾</span>
+                                <span class="crop-name">গম</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🥬</span>
+                                <span class="crop-name">বাঁধাকপি</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🥦</span>
+                                <span class="crop-name">ফুলকপি</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🥕</span>
+                                <span class="crop-name">গাজর</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🌿</span>
+                                <span class="crop-name">ধনিয়া</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🫛</span>
+                                <span class="crop-name">মটর</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="season-panel" id="spring-content">
+                        <div class="season-info">
+                            <div class="season-header">
+                                <span class="season-icon">🌸</span>
+                                <div>
+                                    <h3>বসন্তকাল</h3>
+                                    <p>ফেব্রুয়ারি - মার্চ</p>
+                                </div>
+                            </div>
+                            <p class="season-description">বসন্তকাল মূলত ফসল সংগ্রহের সময়। এ সময় গ্রীষ্মকালীন ফসলের প্রস্তুতি নেওয়া হয়।</p>
+                        </div>
+                        <div class="seasonal-crops">
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🔥</span>
+                                <span class="crop-name">তিল</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🌶️</span>
+                                <span class="crop-name">মরিচ</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🫛</span>
+                                <span class="crop-name">মসুর</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🥒</span>
+                                <span class="crop-name">করলা</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🍈</span>
+                                <span class="crop-name">তরমুজ</span>
+                            </div>
+                            <div class="seasonal-crop">
+                                <span class="crop-icon">🎵</span>
+                                <span class="crop-name">পেঁপে</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-cta">
+                    <a href="calendar.html" class="btn btn-primary">সম্পূর্ণ ক্যালেন্ডার দেখুন</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Agricultural Tips -->
+        <section class="tips-section section" id="tipsSection">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">কৃষি টিপস</span>
+                    <h2 class="section-title">আধুনিক কৃষি পরামর্শ</h2>
+                    <p class="section-subtitle">কৃষি বিশেষজ্ঞদের মূল্যবান পরামর্শ</p>
+                </div>
+
+                <div class="tips-grid">
+                    <article class="tip-card featured">
+                        <div class="tip-image">
+                            <img src="https://images.pexels.com/photos/2165759/pexels-photo-2165759.jpeg?auto=compress&cs=tinysrgb&w=600" alt="মাটি পরীক্ষা" loading="lazy">
+                            <span class="tip-badge">গুরুত্বপূর্ণ</span>
+                        </div>
+                        <div class="tip-content">
+                            <span class="tip-category">মাটি ব্যবস্থাপনা</span>
+                            <h3 class="tip-title">মাটি পরীক্ষার গুরুত্ব ও পদ্ধতি</h3>
+                            <p class="tip-excerpt">মাটি পরীক্ষা করলে জানা যায় মাটিতে কোন উপাদানের ঘাটতি আছে। এতে সঠিক সার ব্যবহার করা যায়।</p>
+                            <a href="blog.html" class="tip-link">বিস্তারিত পড়ুন →</a>
+                        </div>
+                    </article>
+
+                    <article class="tip-card">
+                        <div class="tip-image">
+                            <img src="https://images.pexels.com/photos/2605510/pexels-photo-2605510.jpeg?auto=compress&cs=tinysrgb&w=400" alt="জৈব সার" loading="lazy">
+                        </div>
+                        <div class="tip-content">
+                            <span class="tip-category">জৈব চাষ</span>
+                            <h3 class="tip-title">জৈব সার তৈরির সহজ পদ্ধতি</h3>
+                            <p class="tip-excerpt">গোবর ও গাছের পাতা থেকে জৈব সার তৈরি করুন।</p>
+                            <a href="blog.html" class="tip-link">পড়ুন →</a>
+                        </div>
+                    </article>
+
+                    <article class="tip-card">
+                        <div class="tip-image">
+                            <img src="https://images.pexels.com/photos/265216/pexels-photo-265216.jpeg?auto=compress&cs=tinysrgb&w=400" alt="সেচ ব্যবস্থা" loading="lazy">
+                        </div>
+                        <div class="tip-content">
+                            <span class="tip-category">সেচ</span>
+                            <h3 class="tip-title">ফসলে সেচের সঠিক সময়</h3>
+                            <p class="tip-excerpt">প্রতিটি ফসলের সেচের চাহিদা ভিন্ন। জেনে নিন কখন পানি দেবেন।</p>
+                            <a href="blog.html" class="tip-link">পড়ুন →</a>
+                        </div>
+                    </article>
+
+                    <article class="tip-card">
+                        <div class="tip-image">
+                            <img src="https://images.pexels.com/photos/2889127/pexels-photo-2889127.jpeg?auto=compress&cs=tinysrgb&w=400" alt="বীজ নির্বাচন" loading="lazy">
+                        </div>
+                        <div class="tip-content">
+                            <span class="tip-category">বীজ</span>
+                            <h3 class="tip-title">উন্নত বীজ নির্বাচনের কৌশল</h3>
+                            <p class="tip-excerpt">ভালো ফলনের জন্য সঠিক বীজ নির্বাচন জরুরি।</p>
+                            <a href="blog.html" class="tip-link">পড়ুন →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Livestock Section -->
+        <section class="livestock-section section bg-light" id="livestockSection">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">গবাদি পশু</span>
+                    <h2 class="section-title">পশুপালন গাইড</h2>
+                    <p class="section-subtitle">লাভজনক পশুপালনের সম্পূর্ণ নির্দেশিকা</p>
+                </div>
+
+                <div class="livestock-grid">
+                    <div class="livestock-card">
+                        <div class="livestock-icon">
+                            <span>🐄</span>
+                        </div>
+                        <h3 class="livestock-title">গরু পালন</h3>
+                        <p class="livestock-description">দুগ্ধ ও মাংস উৎপাদনে গরু পালনের আধুনিক পদ্ধতি।</p>
+                        <ul class="livestock-features">
+                            <li>জাত নির্বাচন</li>
+                            <li>খাদ্য ব্যবস্থাপনা</li>
+                            <li>রোগ প্রতিকার</li>
+                        </ul>
+                        <a href="livestock.html#cattle" class="livestock-link">বিস্তারিত দেখুন →</a>
+                    </div>
+
+                    <div class="livestock-card">
+                        <div class="livestock-icon">
+                            <span>🐐</span>
+                        </div>
+                        <h3 class="livestock-title">ছাগল পালন</h3>
+                        <p class="livestock-description">ছাগল পালন - কম খরচে বেশি লাভের উপায়।</p>
+                        <ul class="livestock-features">
+                            <li>দেশি ও বিদেশি জাত</li>
+                            <li>প্রজনন ব্যবস্থা</li>
+                            <li>বাজার সম্ভাবনা</li>
+                        </ul>
+                        <a href="livestock.html#goat" class="livestock-link">বিস্তারিত দেখুন →</a>
+                    </div>
+
+                    <div class="livestock-card">
+                        <div class="livestock-icon">
+                            <span>🐔</span>
+                        </div>
+                        <h3 class="livestock-title">মুরগি পালন</h3>
+                        <p class="livestock-description">ব্রয়লার ও ডিমের মুরগি পালনের পূর্ণাঙ্গ গাইড।</p>
+                        <ul class="livestock-features">
+                            <li>খামার স্থাপন</li>
+                            <li>টিকা সূচি</li>
+                            <li>খাদ্য তালিকা</li>
+                        </ul>
+                        <a href="livestock.html#poultry" class="livestock-link">বিস্তারিত দেখুন →</a>
+                    </div>
+
+                    <div class="livestock-card">
+                        <div class="livestock-icon">
+                            <span>🦆</span>
+                        </div>
+                        <h3 class="livestock-title">হাঁস পালন</h3>
+                        <p class="livestock-description">হাঁস পালন - ডিম ও মাংস উভয় লাভ।</p>
+                        <ul class="livestock-features">
+                            <li>হাঁসের জাত</li>
+                            <li>প্রজনন পদ্ধতি</li>
+                            <li>রোগ নিয়ন্ত্রণ</li>
+                        </ul>
+                        <a href="livestock.html#duck" class="livestock-link">বিস্তারিত দেখুন →</a>
+                    </div>
+                </div>
+
+                <div class="section-cta">
+                    <a href="livestock.html" class="btn btn-outline">সকল পশুপালন তথ্য</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Success Stories Section -->
+        <section class="success-stories section" id="successStories">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">সফলতার গল্প</span>
+                    <h2 class="section-title">কৃষকদের সাফল্যের কাহিনী</h2>
+                    <p class="section-subtitle">বাংলাদেশের সফল কৃষকদের অনুপ্রেরণামূলক গল্প</p>
+                </div>
+
+                <div class="stories-slider" id="storiesSlider">
+                    <div class="story-card">
+                        <div class="story-content">
+                            <div class="quote-icon">"</div>
+                            <p class="story-text">সস্যর মাধ্যমে ধান চাষের আধুনিক পদ্ধতি শিখেছি। এখন প্রতি বিঘায় ২০ মণ বেশি ফলন পাচ্ছি।</p>
+                            <div class="story-author">
+                                <img src="https://images.pexels.com/photo-2379005/pexels-photo-2379005.jpeg?auto=comprass&cs=tinysrgb&w=100" alt="আব্দুল করিম" loading="lazy">
+                                <div>
+                                    <h4>আব্দুল করিম</h4>
+                                    <span>কৃষক, বগুড়া</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="story-card">
+                        <div class="story-content">
+                            <div class="quote-icon">"</div>
+                            <p class="story-text">ছাগল পালনের টিপস পড়ে শুরু করেছিলাম। এখন আমার ৫০টি ছাগলের খামার। মাসে ৩০ হাজার টাকা আয়।</p>
+                            <div class="story-author">
+                                <img src="https://images.pexels.com/photo-3760196/pexels-photo-3760196.jpeg?auto=compress&cs=tinysrgb&w=100" alt="ফাতেমা বেগম" loading="lazy">
+                                <div>
+                                    <h4>ফাতেমা বেগম</h4>
+                                    <span>ছাগল পালক, রাজশাহী</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="story-card">
+                        <div class="story-content">
+                            <div class="quote-icon">"</div>
+                            <p class="story-text">সারের সঠিক মাত্রা জানতে পারার পর সার খরচ ৩০% কমেছে। আর ফলন বেড়েছে ১৫%।</p>
+                            <div class="story-author">
+                                <img src="https://images.pexels.com/photo-2379005/pexels-photo-2379005.jpeg?auto=compress&cs=tinysrgb&w=100" alt="মোঃ রফিকুল" loading="lazy">
+                                <div>
+                                    <h4>মোঃ রফিকুল ইসলাম</h4>
+                                    <span>কৃষক, দিনাজপুর</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Counter Section -->
+        <section class="stats-section section" id="statsSection">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-icon">🌾</span>
+                        <span class="stat-value counter" data-target="50">0</span>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label">ফসল গাইড</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">👨‍🌾</span>
+                        <span class="stat-value counter" data-target="10000">0</span>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label">সক্রিয় কৃষক</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">📝</span>
+                        <span class="stat-value counter" data-target="500">0</span>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label">প্রবন্ধ</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">🏆</span>
+                        <span class="stat-value counter" data-target="64">0</span>
+                        <span class="stat-suffix">জেলা</span>
+                        <span class="stat-label">কভারেজ</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="cta-section section" id="ctaSection">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">আজই শুরু করুন আপনার কৃষি যাত্রা</h2>
+                    <p class="cta-text">সস্যর সাথে যুক্ত হয়ে আধুনিক কৃষি জ্ঞান অর্জন করুন। আপনার চাষের ফলন বাড়াতে পান বিশেষজ্ঞের পরামর্শ।</p>
+                    <div class="cta-btns">
+                        <a href="crops.html" class="btn btn-primary btn-lg">ফসল গাইড দেখুন</a>
+                        <a href="contact.html" class="btn btn-outline btn-lg">যোগাযোগ করুন</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section section bg-light" id="newsletterSection">
+            <div class="container">
+                <div class="newsletter-content">
+                    <div class="newsletter-text">
+                        <h2 class="newsletter-title">কৃষি নিউজলেটার</h2>
+                        <p class="newsletter-description">সপ্তাহিক কৃষি টিপস, ঋতু ভিত্তিক পরামর্শ ও নতুন আপডেট পেতে সাবস্ক্রাইব করুন।</p>
+                    </div>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <div class="form-group">
+                            <input type="email" id="newsletterEmail" placeholder="আপনার ইমেইল লিখুন" required>
+                            <button type="submit" class="btn btn-primary">সাবস্ক্রাইব</button>
+                        </div>
+                        <p class="form-message" id="newsletterMessage"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-icon">🌾</span>
+                        <span class="logo-text">সস্য</span>
+                    </a>
+                    <p class="footer-description">বাংলাদেশের কৃষি জ্ঞান প্ল্যাটফর্ম। কৃষকদের জন্য নির্ভরযোগ্য তথ্য ও পরামর্শ।</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3V2z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#fff"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5 0-.28-.03-.56-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-title">দ্রুত লিংক</h3>
+                    <ul>
+                        <li><a href="index.html">হোম</a></li>
+                        <li><a href="crops.html">ফসল চাষ</a></li>
+                        <li><a href="fertilizers.html">সার ও কীটনাশক</a></li>
+                        <li><a href="livestock.html">গবাদি পশু</a></li>
+                        <li><a href="calendar.html">ঋতু ক্যালেন্ডার</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-title">সম্পদ</h3>
+                    <ul>
+                        <li><a href="blog.html">ব্লগ</a></li>
+                        <li><a href="about.html">আমাদের সম্পর্কে</a></li>
+                        <li><a href="contact.html">যোগাযোগ</a></li>
+                        <li><a href="#">গ্যালারি</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3 class="footer-title">যোগাযোগ</h3>
+                    <ul>
+                        <li>
+                            <span class="contact-icon">📍</span>
+                            <span>ঢাকা, বাংলাদেশ</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">📞</span>
+                            <span>+৮৮০ ১৭XX-XXXXXX</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">✉️</span>
+                            <span>info@sosso.bd</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; ২০২৬ সস্য। সর্বস্বত্ব সংরক্ষিত।</p>
+                <div class="footer-legal">
+                    <a href="#">গোপনীয়তা নীতি</a>
+                    <a href="#">শর্তাবলী</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script type="module" src="/main.js"></script>
+</body>
+</html>

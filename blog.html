@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="সস্য ব্লগ - আধুনিক কৃষি পরামর্শ, সাফল্যের গল্প এবং কৃষি প্রযুক্তি সম্পর্কে জানুন।">
+    <meta name="keywords" content="কৃষি ব্লগ, কৃষি টিপস, আধুনিক চাষ, টেকসই কৃষি, কৃষি প্রযুক্তি">
+    <meta name="author" content="Sosso Bangladesh">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="সস্য ব্লগ - কৃষি জ্ঞান ও পরামর্শ">
+    <meta property="og:description" content="বাংলাদেশি কৃষকদের জন্য মূল্যবান কৃষি নিবন্ধ এবং আধুনিক চাষাবাদের টিপস।">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="bn_BD">
+
+    <link rel="icon" type="image/svg+xml" href="/vite.svg">
+    <title>সস্য ব্লগ - কৃষি পরামর্শ এবং আধুনিক কৃষি | Sosso Agriculture Blog</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader-wrapper" id="loader">
+        <div class="loader">
+            <div class="leaf-loader"></div>
+            <p>লোড হচ্ছে...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🌾</span>
+                    <span class="logo-text">সস্য</span>
+                </a>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">হোম</a></li>
+                    <li><a href="crops.html" class="nav-link">ফসল চাষ</a></li>
+                    <li><a href="fertilizers.html" class="nav-link">সার ও কীটনাশক</a></li>
+                    <li><a href="livestock.html" class="nav-link">গবাদি পশু</a></li>
+                    <li><a href="calendar.html" class="nav-link">ঋতু ক্যালেন্ডার</a></li>
+                    <li><a href="blog.html" class="nav-link active">ব্লগ</a></li>
+                    <li><a href="about.html" class="nav-link">আমাদের সম্পর্কে</a></li>
+                    <li><a href="contact.html" class="nav-link">যোগাযোগ</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                        <span class="sun-icon">☀</span>
+                        <span class="moon-icon">☾</span>
+                    </button>
+                    <button class="search-btn" id="searchBtn" aria-label="Search">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="M21 21l-4.35-4.35"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-content">
+            <button class="search-close" id="searchClose">&times;</button>
+            <h3>কৃষি বিষয় খুঁজুন</h3>
+            <div class="search-input-wrapper">
+                <input type="text" id="searchInput" placeholder="ফসল, সার, রোগ ইত্যাদি খুঁজুন..." autocomplete="off">
+                <button class="search-submit">খুঁজুন</button>
+            </div>
+            <div class="search-results" id="searchResults">
+                <p class="search-hint">জনপ্রিয় অনুসন্ধান: ধান চাষ, গম, সার প্রয়োগ, গরু পালন</p>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Blog Header Section -->
+        <section class="blog-header section bg-light" id="blogHeader">
+            <div class="container">
+                <!-- Breadcrumb Navigation -->
+                <nav class="breadcrumb" aria-label="breadcrumb">
+                    <ul>
+                        <li><a href="index.html">হোম</a></li>
+                        <li><span>/</span></li>
+                        <li><a href="blog.html" class="active">ব্লগ</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Page Title and Description -->
+                <div class="blog-header-content">
+                    <span class="section-badge">আমাদের ব্লগ</span>
+                    <h1 class="section-title">কৃষি জ্ঞান ও অভিজ্ঞতা</h1>
+                    <p class="section-subtitle">বাংলাদেশের কৃষি উন্নয়নে নিবেদিত নিবন্ধ, পরামর্শ এবং সাফল্যের গল্প</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Filter Section -->
+        <section class="blog-section section" id="blogSection">
+            <div class="container">
+                <!-- Filter Buttons -->
+                <div class="blog-filter">
+                    <button class="filter-btn active" data-filter="all">সকল নিবন্ধ</button>
+                    <button class="filter-btn" data-filter="modern-agriculture">আধুনিক চাষ</button>
+                    <button class="filter-btn" data-filter="farming-tips">চাষের কৌশল</button>
+                    <button class="filter-btn" data-filter="success-stories">সফলতার গল্প</button>
+                    <button class="filter-btn" data-filter="technology">প্রযুক্তি</button>
+                    <button class="filter-btn" data-filter="sustainable-farming">টেকসই চাষ</button>
+                </div>
+
+                <!-- Blog Grid -->
+                <div class="blog-grid">
+                    <!-- Article 1: Modern Agriculture -->
+                    <article class="blog-card" data-category="modern-agriculture">
+                        <div class="blog-image">
+                            <img src="https://images.pexels.com/photos/2469501/pexels-photo-2469501.jpeg?auto=compress&cs=tinysrgb&w=600" alt="ড্রিপ সেচ পদ্ধতি" loading="lazy">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-category">আধুনিক চাষ</span>
+                                <span class="blog-date">২৫ জুন, ২০২৬</span>
+                            </div>
+                            <h2 class="blog-title">ড্রিপ সেচ পদ্ধতি - পানি সাশ্রয়ী চাষ</h2>
+                            <p class="blog-excerpt">ড্রিপ সেচ পদ্ধতি ব্যবহার করে আপনি পানির ব্যবহার ৪০-৬০% কমাতে পারেন এবং ফলন ২০-৩০% বৃদ্ধি করতে পারেন।</p>
+                            <div class="blog-meta" style="margin-top: var(--space-md);">
+                                <span class="blog-author">👤 কৃষি বিশেষজ্ঞ রহিম</span>
+                            </div>
+                            <a href="#" class="blog-link">বিস্তারিত পড়ুন →</a>
+                        </div>
+                    </article>
+
+                    <!-- Article 2: Farming Tips -->
+                    <article class="blog-card" data-category="farming-tips">
+                        <div class="blog-image">
+                            <img src="https://images.pexels.com/photos/5632399/pexels-photo-5632399.jpeg?auto=compress&cs=tinysrgb&w=600" alt="মাটি পরীক্ষা" loading="lazy">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-category">চাষের কৌশল</span>
+                                <span class="blog-date">২৪ জুন, ২০২৬</span>
+                            </div>
+                            <h2 class="blog-title">মাটি পরীক্ষার গুরুত্ব ও পদ্ধতি</h2>
+                            <p class="blog-excerpt">ভালো ফসলের জন্য মাটি পরীক্ষা করা অত্যন্ত জরুরি। এটি আপনাকে সঠিক সার নির্বাচন করতে সাহায্য করে।</p>
+                            <div class="blog-meta" style="margin-top: var(--space-md);">
+                                <span class="blog-author">👤 ড. সারা খান</span>
+                            </div>
+                            <a href="#" class="blog-link">বিস্তারিত পড়ুন →</a>
+                        </div>
+                    </article>
+
+                    <!-- Article 3: Success Story -->
+                    <article class="blog-card" data-category="success-stories">
+                        <div class="blog-image">
+                            <img src="https://images.pexels.com/photos/7974320/pexels-photo-7974320.jpeg?auto=compress&cs=tinysrgb&w=600" alt="সফল কৃষক" loading="lazy">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-category">সফলতার গল্প</span>
+                                <span class="blog-date">২৩ জুন, ২০২৬</span>
+                            </div>
+                            <h2 class="blog-title">রহিম সাহেবের সফলতার গল্প - বোরো ধান চাষ</h2>
+                            <p class="blog-excerpt">নওগাঁয় এক ছোট চাষী আধুনিক পদ্ধতি প্রয়োগ করে বিঘায় ৬০ মণ বোরো ধান উৎপাদন করেছেন।</p>
+                            <div class="blog-meta" style="margin-top: var(--space-md);">
+                                <span class="blog-author">👤 আমাদের সম্পাদক</span>
+                            </div>
+                            <a href="#" class="blog-link">বিস্তারিত পড়ুন →</a>
+                        </div>
+                    </article>
+
+                    <!-- Article 4: Technology -->
+                    <article class="blog-card" data-category="technology">
+                        <div class="blog-image">
+                            <img src="https://images.pexels.com/photos/3803517/pexels-photo-3803517.jpeg?auto=compress&cs=tinysrgb&w=600" alt="কৃষি প্রযুক্তি" loading="lazy">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-category">প্রযুক্তি</span>
+                                <span class="blog-date">২২ জুন, ২০२६</span>
+                            </div>
+                            <h2 class="blog-title">স্মার্ট ফার্মিং - কৃষিতে ডিজিটাল বিপ্লব</h2>
+                            <p class="blog-excerpt">মোবাইল অ্যাপ ব্যবহার করে আপনি আপনার ক্ষেতের আবহাওয়া, মাটির আর্দ্রতা এবং ফসলের স্বাস্থ্য পর্যবেক্ষণ করতে পারেন।</p>
+                            <div class="blog-meta" style="margin-top: var(--space-md);">
+                                <span class="blog-author">👤 প্রযুক্তি বিশেষজ্ঞ করিম</span>
+                            </div>
+                            <a href="#" class="blog-link">বিস্তারিত পড়ুন →</a>
+                        </div>
+                    </article>
+
+                    <!-- Article 5: Modern Agriculture -->
+                    <article class="blog-card" data-category="modern-agriculture">
+                        <div class="blog-image">
+                            <img src="https://images.pexels.com/photos/5632401/pexels-photo-5632401.jpeg?auto=compress&cs=tinysrgb&w=600" alt="জৈব সার" loading="lazy">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-category">আধুনিক চাষ</span>
+                                <span class="blog-date">২১ জুন, ২০२६</span>
+                            </div>
+                            <h2 class="blog-title">জৈব সার তৈরির সহজ পদ্ধতি</h2>
+                            <p class="blog-excerpt">ঘরে বসে গোবর এবং উদ্ভিদ্য পদার্থ ব্যবহার করে কম খরচে উন্নত জৈব সার তৈরি করুন।</p>
+                            <div class="blog-meta" style="margin-top: var(--space-md);">
+                                <span class="blog-author">👤 পরিবেশ বিজ্ঞানী নাজমা</span>
+                            </div>
+                            <a href="#" class="blog-link">বিস্তারিত পড়ুন →</a>
+                        </div>
+                    </article>
+
+                    <!-- Article 6: Sustainable Farming -->
+                    <article class="blog-card" data-category="sustainable-farming">
+                        <div class="blog-image">
+                            <img src="https://images.pexels.com/photos/4391478/pexels-photo-4391478.jpeg?auto=compress&cs=tinysrgb&w=600" alt="টেকসই চাষ" loading="lazy">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-category">টেকসই চাষ</span>
+                                <span class="blog-date">২০ জুন, ২०२६</span>
+                            </div>
+                            <h2 class="blog-title">ফসল চক্র - টেকসই কৃষির চাবিকাঠি</h2>
+                            <p class="blog-excerpt">ঠিক ফসল চক্র অনুসরণ করলে মাটির উর্বরতা বজায় থাকে এবং রোগ ও পোকার আক্রমণ কমে।</p>
+                            <div class="blog-meta" style="margin-top: var(--space-md);">
+                                <span class="blog-author">👤 মৃত্তিকা বিজ্ঞানী সাকিব</span>
+                            </div>
+                            <a href="#" class="blog-link">বিস্তারিত পড়ুন →</a>
+                        </div>
+                    </article>
+
+                    <!-- Article 7: Farming Tips -->
+                    <article class="blog-card" data-category="farming-tips">
+                        <div class="blog-image">
+                            <img src="https://images.pexels.com/photos/5632402/pexels-photo-5632402.jpeg?auto=compress&cs=tinysrgb&w=600" alt="পোকা দমন" loading="lazy">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-category">চাষের কৌশল</span>
+                                <span class="blog-date">১৯ জুন, २०२६</span>
+                            </div>
+                            <h2 class="blog-title">রাসায়নিক পোকানাশক ছাড়াই পোকা দমন</h2>
+                            <p class="blog-excerpt">আঠা ফাঁদ, হলুদ ফাঁদ এবং প্রাকৃতিক কীটনাশক ব্যবহার করে পোকা নিয়ন্ত্রণ করুন।</p>
+                            <div class="blog-meta" style="margin-top: var(--space-md);">
+                                <span class="blog-author">👤 কীটনাশক বিশেষজ্ঞ হাবিব</span>
+                            </div>
+                            <a href="#" class="blog-link">বিস্তারিত পড়ুন →</a>
+                        </div>
+                    </article>
+
+                    <!-- Article 8: Success Story -->
+                    <article class="blog-card" data-category="success-stories">
+                        <div class="blog-image">
+                            <img src="https://images.pexels.com/photos/5632403/pexels-photo-5632403.jpeg?auto=compress&cs=tinysrgb&w=600" alt="সফল মহিলা কৃষক" loading="lazy">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-category">সফলতার গল্প</span>
+                                <span class="blog-date">१८ जून, २०२६</span>
+                            </div>
+                            <h2 class="blog-title">ফাতেমা আক্তারের ছাগল পালনের সফলতা</h2>
+                            <p class="blog-excerpt">মহিলা উদ্যোক্তা ফাতেমা তার ছাগল খামার থেকে মাসে ৫০,০০০ টাকা আয় করছেন।</p>
+                            <div class="blog-meta" style="margin-top: var(--space-md);">
+                                <span class="blog-author">👤 কৃষি সাংবাদিক জামিলা</span>
+                            </div>
+                            <a href="#" class="blog-link">বিস্তারিত পড়ুন →</a>
+                        </div>
+                    </article>
+
+                    <!-- Article 9: Technology -->
+                    <article class="blog-card" data-category="technology">
+                        <div class="blog-image">
+                            <img src="https://images.pexels.com/photos/3962287/pexels-photo-3962287.jpeg?auto=compress&cs=tinysrgb&w=600" alt="কৃষি যন্ত্রপাতি" loading="lazy">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-category">প্রযুক্তি</span>
+                                <span class="blog-date">१७ जून, २०२६</span>
+                            </div>
+                            <h2 class="blog-title">কৃষি যন্ত্রপাতি ভাড়া নেওয়ার সুবিধা</h2>
+                            <p class="blog-excerpt">ছোট চাষীরা এখন সহজে ট্রাক্টর, কম্বাইন এবং অন্যান্য যন্ত্রপাতি ভাড়া নিয়ে চাষাবাদ করতে পারেন।</p>
+                            <div class="blog-meta" style="margin-top: var(--space-md);">
+                                <span class="blog-author">👤 কৃষি যন্ত্রবিদ নিজাম</span>
+                            </div>
+                            <a href="#" class="blog-link">বিস্তারিত পড়ুন →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="cta-section section" id="ctaSection">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">আমাদের সাথে যোগাযোগ করুন</h2>
+                    <p class="cta-text">আপনার কৃষি সংক্রান্ত প্রশ্ন বা মতামত জানাতে আমাদের সাথে যোগাযোগ করুন। আমরা সবসময় আপনার সেবায় নিয়োজিত।</p>
+                    <div class="cta-btns">
+                        <a href="contact.html" class="btn btn-primary btn-lg">যোগাযোগ করুন</a>
+                        <a href="crops.html" class="btn btn-outline btn-lg">ফসল গাইড দেখুন</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section section bg-light" id="newsletterSection">
+            <div class="container">
+                <div class="newsletter-content">
+                    <div class="newsletter-text">
+                        <h2 class="newsletter-title">কৃষি নিউজলেটার</h2>
+                        <p class="newsletter-description">সপ্তাহিক কৃষি টিপস, ঋতু ভিত্তিক পরামর্শ ও নতুন ব্লগ আপডেট পেতে সাবস্ক্রাইব করুন।</p>
+                    </div>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <div class="form-group">
+                            <input type="email" id="newsletterEmail" placeholder="আপনার ইমেইল লিখুন" required>
+                            <button type="submit" class="btn btn-primary">সাবস্ক্রাইব</button>
+                        </div>
+                        <p class="form-message" id="newsletterMessage"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-icon">🌾</span>
+                        <span class="logo-text">সস্য</span>
+                    </a>
+                    <p class="footer-description">বাংলাদেশের কৃষি জ্ঞান প্ল্যাটফর্ম। কৃষকদের জন্য নির্ভরযোগ্য তথ্য ও পরামর্শ।</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3V2z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#fff"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5 0-.28-.03-.56-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-title">দ্রুত লিংক</h3>
+                    <ul>
+                        <li><a href="index.html">হোম</a></li>
+                        <li><a href="crops.html">ফসল চাষ</a></li>
+                        <li><a href="fertilizers.html">সার ও কীটনাশক</a></li>
+                        <li><a href="livestock.html">গবাদি পশু</a></li>
+                        <li><a href="calendar.html">ঋতু ক্যালেন্ডার</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-title">সম্পদ</h3>
+                    <ul>
+                        <li><a href="blog.html">ব্লগ</a></li>
+                        <li><a href="about.html">আমাদের সম্পর্কে</a></li>
+                        <li><a href="contact.html">যোগাযোগ</a></li>
+                        <li><a href="#">গ্যালারি</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3 class="footer-title">যোগাযোগ</h3>
+                    <ul>
+                        <li>
+                            <span class="contact-icon">📍</span>
+                            <span>ঢাকা, বাংলাদেশ</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">📞</span>
+                            <span>+৮৮০ ১৭XX-XXXXXX</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">✉️</span>
+                            <span>info@sosso.bd</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; २०२६ সস্য। সর্বস্বত্ব সংরক্ষিত।</p>
+                <div class="footer-legal">
+                    <a href="#">গোপনীয়তা নীতি</a>
+                    <a href="#">শর্তাবলী</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script type="module" src="/main.js"></script>
+</body>
+</html>

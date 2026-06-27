@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="সস্য - বাংলাদেশের কৃষি ঋতু ক্যালেন্ডার। সকল ঋতুর ফসল চাষ, বপন সময়, কর্তন সময় এবং মাসিক কৃষি কাজ।">
+    <meta name="keywords" content="কৃষি ক্যালেন্ডার, ঋতু ক্যালেন্ডার, বাংলাদেশ, বপন সময়, কর্তন সময়, মাসিক কাজ">
+    <meta name="author" content="Sosso Bangladesh">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="সস্য - কৃষি ঋতু ক্যালেন্ডার">
+    <meta property="og:description" content="বাংলাদেশের সম্পূর্ণ কৃষি ঋতু ক্যালেন্ডার - সকল ফসলের বপন ও কর্তন সময়">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="bn_BD">
+
+    <link rel="icon" type="image/svg+xml" href="/vite.svg">
+    <title>ঋতু ক্যালেন্ডার - সস্য কৃষি ঋতু ক্যালেন্ডার</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader-wrapper" id="loader">
+        <div class="loader">
+            <div class="leaf-loader"></div>
+            <p>লোড হচ্ছে...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🌾</span>
+                    <span class="logo-text">সস্য</span>
+                </a>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">হোম</a></li>
+                    <li><a href="crops.html" class="nav-link">ফসল চাষ</a></li>
+                    <li><a href="fertilizers.html" class="nav-link">সার ও কীটনাশক</a></li>
+                    <li><a href="livestock.html" class="nav-link">গবাদি পশু</a></li>
+                    <li><a href="calendar.html" class="nav-link active">ঋতু ক্যালেন্ডার</a></li>
+                    <li><a href="blog.html" class="nav-link">ব্লগ</a></li>
+                    <li><a href="about.html" class="nav-link">আমাদের সম্পর্কে</a></li>
+                    <li><a href="contact.html" class="nav-link">যোগাযোগ</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                        <span class="sun-icon">☀</span>
+                        <span class="moon-icon">☾</span>
+                    </button>
+                    <button class="search-btn" id="searchBtn" aria-label="Search">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="M21 21l-4.35-4.35"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-content">
+            <button class="search-close" id="searchClose">&times;</button>
+            <h3>কৃষি বিষয় খুঁজুন</h3>
+            <div class="search-input-wrapper">
+                <input type="text" id="searchInput" placeholder="ফসল, সার, রোগ ইত্যাদি খুঁজুন..." autocomplete="off">
+                <button class="search-submit">খুঁজুন</button>
+            </div>
+            <div class="search-results" id="searchResults">
+                <p class="search-hint">জনপ্রিয় অনুসন্ধান: ধান চাষ, গম, সার প্রয়োগ, গরু পালন</p>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Breadcrumb Navigation -->
+        <section class="breadcrumb-section">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <ol class="breadcrumb-list">
+                        <li><a href="index.html">হোম</a></li>
+                        <li><span>ঋতু ক্যালেন্ডার</span></li>
+                    </ol>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <div class="page-header-content">
+                    <h1 class="page-title">বাংলাদেশের কৃষি ঋতু ক্যালেন্ডার</h1>
+                    <p class="page-subtitle">সকল ঋতুতে সঠিক ফসল নির্বাচন করুন এবং সর্বোচ্চ ফলন পান</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seasonal Farming Calendar Overview -->
+        <section class="seasonal-overview section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">ছয় ঋতু</span>
+                    <h2 class="section-title">বাংলাদেশের ছয় ঋতু</h2>
+                    <p class="section-subtitle">প্রতিটি ঋতুতে উপযুক্ত ফসল ও কৃষি কাজ</p>
+                </div>
+
+                <div class="seasons-grid">
+                    <!-- Grisma (গ্রীষ্ম) - Summer -->
+                    <div class="season-card">
+                        <div class="season-card-header">
+                            <span class="season-emoji">☀️</span>
+                            <h3 class="season-name">গ্রীষ্মকাল</h3>
+                        </div>
+                        <div class="season-card-body">
+                            <p class="season-months">মার্চ - মে</p>
+                            <p class="season-description">গরম এবং শুষ্ক আবহাওয়া। সেচের সুবিধা থাকলে বোরো ধান, পাট ও তৈল বীজ চাষের আদর্শ সময়।</p>
+                            <div class="season-features">
+                                <span class="feature-badge">🌡️ তাপমাত্রা: ২৫-৩৫°সে</span>
+                                <span class="feature-badge">💧 বৃষ্টিপাত: ন্যূনতম</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Barsha (বর্ষা) - Rainy -->
+                    <div class="season-card">
+                        <div class="season-card-header">
+                            <span class="season-emoji">🌧️</span>
+                            <h3 class="season-name">বর্ষাকাল</h3>
+                        </div>
+                        <div class="season-card-body">
+                            <p class="season-months">জুন - সেপ্টেম্বর</p>
+                            <p class="season-description">প্রচুর বৃষ্টিপাত। আমন ধান, ভুট্টা ও বিভিন্ন সবজি চাষের প্রধান মৌসুম।</p>
+                            <div class="season-features">
+                                <span class="feature-badge">🌡️ তাপমাত্রা: ২৪-৩২°সে</span>
+                                <span class="feature-badge">💧 বৃষ্টিপাত: ৫০০-৭০০ মিমি</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sharat (শরৎ) - Autumn -->
+                    <div class="season-card">
+                        <div class="season-card-header">
+                            <span class="season-emoji">🍂</span>
+                            <h3 class="season-name">শরৎকাল</h3>
+                        </div>
+                        <div class="season-card-body">
+                            <p class="season-months">অক্টোবর - নভেম্বর</p>
+                            <p class="season-description">শীতের প্রারম্ভিক আবহাওয়া। আলু, পেঁয়াজ, রসুন ও শীতকালীন সবজি বপনের সেরা সময়।</p>
+                            <div class="season-features">
+                                <span class="feature-badge">🌡️ তাপমাত্রা: ২০-৩০°সে</span>
+                                <span class="feature-badge">💧 বৃষ্টিপাত: ৫০-১০০ মিমি</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hemanta (হেমন্ত) - Early Winter -->
+                    <div class="season-card">
+                        <div class="season-card-header">
+                            <span class="season-emoji">❄️</span>
+                            <h3 class="season-name">হেমন্তকাল</h3>
+                        </div>
+                        <div class="season-card-body">
+                            <p class="season-months">নভেম্বর - ডিসেম্বর</p>
+                            <p class="season-description">ঠান্ডা শুরু হয়। গম, সরিষা, ডাল জাতীয় ফসল ও শাকসবজির প্রবৃদ্ধি পর্যায়।</p>
+                            <div class="season-features">
+                                <span class="feature-badge">🌡️ তাপমাত্রা: ১৫-২৫°সে</span>
+                                <span class="feature-badge">💧 বৃষ্টিপাত: ২০-৫০ মিমি</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Shita (শীত) - Winter -->
+                    <div class="season-card">
+                        <div class="season-card-header">
+                            <span class="season-emoji">❄️</span>
+                            <h3 class="season-name">শীতকাল</h3>
+                        </div>
+                        <div class="season-card-body">
+                            <p class="season-months">ডিসেম্বর - ফেব্রুয়ারি</p>
+                            <p class="season-description">সর্বনিম্ন তাপমাত্রা। গম, সরিষা, ডাল ও সকল শীতকালীন সবজির উৎপাদনশীল পর্যায়।</p>
+                            <div class="season-features">
+                                <span class="feature-badge">🌡️ তাপমাত্রা: ১০-২০°সে</span>
+                                <span class="feature-badge">💧 বৃষ্টিপাত: ৩০-৭০ মিমি</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Basanta (বসন্ত) - Spring -->
+                    <div class="season-card">
+                        <div class="season-card-header">
+                            <span class="season-emoji">🌸</span>
+                            <h3 class="season-name">বসন্তকাল</h3>
+                        </div>
+                        <div class="season-card-body">
+                            <p class="season-months">ফেব্রুয়ারি - মার্চ</p>
+                            <p class="season-description">তাপমাত্রা ক্রমবর্ধমান। গম, সরিষা ও শীতকালীন সবজি সংগ্রহের সময়।</p>
+                            <div class="season-features">
+                                <span class="feature-badge">🌡️ তাপমাত্রা: ১৫-৩০°সে</span>
+                                <span class="feature-badge">💧 বৃষ্টিপাত: ৩০-৬০ মিমি</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Monthly Farming Activities Calendar -->
+        <section class="monthly-calendar section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">১২ মাস</span>
+                    <h2 class="section-title">মাসিক কৃষি কার্যক্রম ক্যালেন্ডার</h2>
+                    <p class="section-subtitle">প্রতিটি মাসে কী করবেন তা জানুন</p>
+                </div>
+
+                <div class="calendar-grid">
+                    <!-- জানুয়ারি -->
+                    <div class="month-card">
+                        <div class="month-header">
+                            <h3 class="month-name">জানুয়ারি</h3>
+                            <span class="month-season">শীত</span>
+                        </div>
+                        <div class="month-activities">
+                            <h4 class="activity-title">প্রধান কাজ:</h4>
+                            <ul class="activity-list">
+                                <li>গম, সরিষা, ডাল সংগ্রহ</li>
+                                <li>শাকসবজি পরিচর্যা</li>
+                                <li>আলু, পেঁয়াজ সংরক্ষণ</li>
+                                <li>গবাদি পশুর যত্ন</li>
+                                <li>আগামী বোরো ধানের প্রস্তুতি</li>
+                            </ul>
+                        </div>
+                        <div class="month-crops">
+                            <span class="month-crop-tag">🌾 গম</span>
+                            <span class="month-crop-tag">🌿 সরিষা</span>
+                            <span class="month-crop-tag">🥬 শাকসবজি</span>
+                        </div>
+                    </div>
+
+                    <!-- ফেব্রুয়ারি -->
+                    <div class="month-card">
+                        <div class="month-header">
+                            <h3 class="month-name">ফেব্রুয়ারি</h3>
+                            <span class="month-season">বসন্ত</span>
+                        </div>
+                        <div class="month-activities">
+                            <h4 class="activity-title">প্রধান কাজ:</h4>
+                            <ul class="activity-list">
+                                <li>গম ও সরিষা সংগ্রহের প্রস্তুতি</li>
+                                <li>টোলা গাছ তৈরি করুন</li>
+                                <li>শীতকালীন সবজি সংগ্রহ</li>
+                                <li>বীজধান বপনের প্রস্তুতি</li>
+                                <li>প্রয়োজনীয় সেচ প্রদান</li>
+                            </ul>
+                        </div>
+                        <div class="month-crops">
+                            <span class="month-crop-tag">🌾 গম</span>
+                            <span class="month-crop-tag">🌿 সরিষা</span>
+                            <span class="month-crop-tag">🥔 আলু</span>
+                        </div>
+                    </div>
+
+                    <!-- মার্চ -->
+                    <div class="month-card">
+                        <div class="month-header">
+                            <h3 class="month-name">মার্চ</h3>
+                            <span class="month-season">গ্রীষ্ম</span>
+                        </div>
+                        <div class="month-activities">
+                            <h4 class="activity-title">প্রধান কাজ:</h4>
+                            <ul class="activity-list">
+                                <li>গম, সরিষা সংগ্রহ ও মাড়াই</li>
+                                <li>আমন ধানের খাদ্য ব্যবস্থাপনা</li>
+                                <li>বোরো ধান রোপণের প্রস্তুতি</li>
+                                <li>পাটের জন্য মাটি প্রস্তুত করুন</li>
+                                <li>গ্রীষ্মকালীন সবজির বপন</li>
+                            </ul>
+                        </div>
+                        <div class="month-crops">
+                            <span class="month-crop-tag">🌾 বোরো ধান</span>
+                            <span class="month-crop-tag">🌿 পাট</span>
+                            <span class="month-crop-tag">🌶️ মরিচ</span>
+                        </div>
+                    </div>
+
+                    <!-- এপ্রিল -->
+                    <div class="month-card">
+                        <div class="month-header">
+                            <h3 class="month-name">এপ্রিল</h3>
+                            <span class="month-season">গ্রীষ্ম</span>
+                        </div>
+                        <div class="month-activities">
+                            <h4 class="activity-title">প্রধান কাজ:</h4>
+                            <ul class="activity-list">
+                                <li>বোরো ধান পরিপক্ক হওয়ার জন্য প্রস্তুত</li>
+                                <li>পাট বীজ বপন</li>
+                                <li>গ্রীষ্মকালীন সবজির যত্ন</li>
+                                <li>তৈল বীজ বপনের শেষ সময়</li>
+                                <li>সেচ ও আগাছা নিয়ন্ত্রণ</li>
+                            </ul>
+                        </div>
+                        <div class="month-crops">
+                            <span class="month-crop-tag">🌾 বোরো ধান</span>
+                            <span class="month-crop-tag">🌿 পাট</span>
+                            <span class="month-crop-tag">🥒 শসা</span>
+                        </div>
+                    </div>
+
+                    <!-- মে -->
+                    <div class="month-card">
+                        <div class="month-header">
+                            <h3 class="month-name">মে</h3>
+                            <span class="month-season">গ্রীষ্ম</span>
+                        </div>
+                        <div class="month-activities">
+                            <h4 class="activity-title">প্রধান কাজ:</h4>
+                            <ul class="activity-list">
+                                <li>বোরো ধান সংগ্রহ</li>
+                                <li>আমন ধানের জন্য পুদিনা তৈরি</li>
+                                <li>পাটের পরিচর্যা</li>
+                                <li>গ্রীষ্মকালীন সবজি সংগ্রহ</li>
+                                <li>ক্ষেত পরিষ্কার করুন</li>
+                            </ul>
+                        </div>
+                        <div class="month-crops">
+                            <span class="month-crop-tag">🌾 আমন ধান</span>
+                            <span class="month-crop-tag">🌿 পাট</span>
+                            <span class="month-crop-tag">🥬 সবজি</span>
+                        </div>
+                    </div>
+
+                    <!-- জুন -->
+                    <div class="month-card">
+                        <div class="month-header">
+                            <h3 class="month-name">জুন</h3>
+                            <span class="month-season">বর্ষা</span>
+                        </div>
+                        <div class="month-activities">
+                            <h4 class="activity-title">প্রধান কাজ:</h4>
+                            <ul class="activity-list">
+                                <li>আমন ধান বীজতলা তৈরি</li>
+                                <li>পাট সংগ্রহ ও রেওয়া দেওয়া</li>
+                                <li>বর্ষাকালীন সবজি বপন</li>
+                                <li>ভুট্টা বপনের সময়</li>
+                                <li>মাটি পরীক্ষা করান</li>
+                            </ul>
+                        </div>
+                        <div class="month-crops">
+                            <span class="month-crop-tag">🌾 আমন ধান</span>
+                            <span class="month-crop-tag">🌽 ভুট্টা</span>
+                            <span class="month-crop-tag">🥬 সবজি</span>
+                        </div>
+                    </div>
+
+                    <!-- জুলাই -->
+                    <div class="month-card">
+                        <div class="month-header">
+                            <h3 class="month-name">জুলাই</h3>
+                            <span class="month-season">বর্ষা</span>
+                        </div>
+                        <div class="month-activities">
+                            <h4 class="activity-title">প্রধান কাজ:</h4>
+                            <ul class="activity-list">
+                                <li>আমন ধান রোপণ শুরু</li>
+                                <li>বর্ষাকালীন সবজি পরিচর্যা</li>
+                                <li>ভুট্টার যত্ন</li>
+                                <li>আগাছা নিয়ন্ত্রণ</li>
+                                <li>পুদিনার পানি নিকাশ নিশ্চিত করুন</li>
+                            </ul>
+                        </div>
+                        <div class="month-crops">
+                            <span class="month-crop-tag">🌾 আমন ধান</span>
+                            <span class="month-crop-tag">🌽 ভুট্টা</span>
+                            <span class="month-crop-tag">🎃 কুমড়ো</span>
+                        </div>
+                    </div>
+
+                    <!-- আগস্ট -->
+                    <div class="month-card">
+                        <div class="month-header">
+                            <h3 class="month-name">আগস্ট</h3>
+                            <span class="month-season">বর্ষা</span>
+                        </div>
+                        <div class="month-activities">
+                            <h4 class="activity-title">প্রধান কাজ:</h4>
+                            <ul class="activity-list">
+                                <li>আমন ধান রোপণ চলমান</li>
+                                <li>রোপিত আমনের পরিচর্যা</li>
+                                <li>বর্ষাকালীন সবজি পরিচর্যা</li>
+                                <li>ভুট্টার গুচি বের করুন</li>
+                                <li>পানি নিকাশ নিয়ন্ত্রণ</li>
+                            </ul>
+                        </div>
+                        <div class="month-crops">
+                            <span class="month-crop-tag">🌾 আমন ধান</span>
+                            <span class="month-crop-tag">🥒 লাউ</span>
+                            <span class="month-crop-tag">🥬 সবজি</span>
+                        </div>
+                    </div>
+
+                    <!-- সেপ্টেম্বর -->
+                    <div class="month-card">
+                        <div class="month-header">
+                            <h3 class="month-name">সেপ্টেম্বর</h3>
+                            <span class="month-season">বর্ষা</span>
+                        </div>
+                        <div class="month-activities">
+                            <h4 class="activity-title">প্রধান কাজ:</h4>
+                            <ul class="activity-list">
+                                <li>আমন ধান রোপণের শেষ সময়</li>
+                                <li>রোপিত আমনের খাদ্য ব্যবস্থাপনা</li>
+                                <li>ভুট্টা সংগ্রহ শুরু</li>
+                                <li>বর্ষা সবজি সংগ্রহ</li>
+                                <li>আগামী শীত ফসলের প্রস্তুতি</li>
+                            </ul>
+                        </div>
+                        <div class="month-crops">
+                            <span class="month-crop-tag">🌾 আমন ধান</span>
+                            <span class="month-crop-tag">🌽 ভুট্টা</span>
+                            <span class="month-crop-tag">🥬 পুঁইশাক</span>
+                        </div>
+                    </div>
+
+                    <!-- অক্টোবর -->
+                    <div class="month-card">
+                        <div class="month-header">
+                            <h3 class="month-name">অক্টোবর</h3>
+                            <span class="month-season">শরৎ</span>
+                        </div>
+                        <div class="month-activities">
+                            <h4 class="activity-title">প্রধান কাজ:</h4>
+                            <ul class="activity-list">
+                                <li>আলু বপন শুরু</li>
+                                <li>পেঁয়াজ বীজতলা তৈরি</li>
+                                <li>আমন ধান পরিপক্ক হচ্ছে</li>
+                                <li>শীতকালীন সবজি বপন</li>
+                                <li>রসুন বপনের প্রস্তুতি</li>
+                            </ul>
+                        </div>
+                        <div class="month-crops">
+                            <span class="month-crop-tag">🥔 আলু</span>
+                            <span class="month-crop-tag">🧅 পেঁয়াজ</span>
+                            <span class="month-crop-tag">🍅 টমেটো</span>
+                        </div>
+                    </div>
+
+                    <!-- নভেম্বর -->
+                    <div class="month-card">
+                        <div class="month-header">
+                            <h3 class="month-name">নভেম্বর</h3>
+                            <span class="month-season">হেমন্ত</span>
+                        </div>
+                        <div class="month-activities">
+                            <h4 class="activity-title">প্রধান কাজ:</h4>
+                            <ul class="activity-list">
+                                <li>আমন ধান সংগ্রহ শুরু</li>
+                                <li>আলু বপন চলমান</li>
+                                <li>পেঁয়াজ চারা রোপণ</li>
+                                <li>রসুন বপন</li>
+                                <li>শীতকালীন সবজি পরিচর্যা</li>
+                            </ul>
+                        </div>
+                        <div class="month-crops">
+                            <span class="month-crop-tag">🌾 আমন ধান</span>
+                            <span class="month-crop-tag">🧅 পেঁয়াজ</span>
+                            <span class="month-crop-tag">🧄 রসুন</span>
+                        </div>
+                    </div>
+
+                    <!-- ডিসেম্বর -->
+                    <div class="month-card">
+                        <div class="month-header">
+                            <h3 class="month-name">ডিসেম্বর</h3>
+                            <span class="month-season">শীত</span>
+                        </div>
+                        <div class="month-activities">
+                            <h4 class="activity-title">প্রধান কাজ:</h4>
+                            <ul class="activity-list">
+                                <li>আমন ধান সংগ্রহ চলমান</li>
+                                <li>গম বপন শুরু</li>
+                                <li>সরিষা বপন</li>
+                                <li>শীতকালীন সবজি পরিচর্যা</li>
+                                <li>আলু ফসলের যত্ন</li>
+                            </ul>
+                        </div>
+                        <div class="month-crops">
+                            <span class="month-crop-tag">🌾 গম</span>
+                            <span class="month-crop-tag">🌿 সরিষা</span>
+                            <span class="month-crop-tag">🥬 শাকসবজি</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Planting & Harvesting Schedule -->
+        <section class="planting-schedule section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">বপন ও কর্তন</span>
+                    <h2 class="section-title">প্রধান ফসলের বপন ও কর্তন সময়সূচী</h2>
+                    <p class="section-subtitle">প্রতিটি ফসলের সঠিক সময় জানুন</p>
+                </div>
+
+                <div class="schedule-table-wrapper">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>ফসলের নাম</th>
+                                <th>বপন সময়</th>
+                                <th>রোপণ সময়</th>
+                                <th>কর্তন সময়</th>
+                                <th>মেয়াদ</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="crop-name-icon">🌾</span> বোরো ধান</td>
+                                <td>ডিসেম্বর - জানুয়ারি</td>
+                                <td>জানুয়ারি - ফেব্রুয়ারি</td>
+                                <td>এপ্রিল - মে</td>
+                                <td>১২০-১৫০ দিন</td>
+                            </tr>
+                            <tr>
+                                <td><span class="crop-name-icon">🌾</span> আমন ধান</td>
+                                <td>জুন - জুলাই</td>
+                                <td>জুলাই - আগস্ট</td>
+                                <td>অক্টোবর - নভেম্বর</td>
+                                <td>১৩০-১৫০ দিন</td>
+                            </tr>
+                            <tr>
+                                <td><span class="crop-name-icon">🌾</span> আউশ ধান</td>
+                                <td>মার্চ - এপ্রিল</td>
+                                <td>এপ্রিল - মে</td>
+                                <td>জুন - জুলাই</td>
+                                <td>৯০-১২০ দিন</td>
+                            </tr>
+                            <tr>
+                                <td><span class="crop-name-icon">🌾</span> গম</td>
+                                <td>ডিসেম্বর - জানুয়ারি</td>
+                                <td>সরাসরি বপন</td>
+                                <td>মার্চ - এপ্রিল</td>
+                                <td>১১০-১২০ দিন</td>
+                            </tr>
+                            <tr>
+                                <td><span class="crop-name-icon">🌿</span> সরিষা</td>
+                                <td>ডিসেম্বর - জানুয়ারি</td>
+                                <td>সরাসরি বপন</td>
+                                <td>ফেব্রুয়ারি - মার্চ</td>
+                                <td>১০০-১১০ দিন</td>
+                            </tr>
+                            <tr>
+                                <td><span class="crop-name-icon">🥔</span> আলু</td>
+                                <td>অক্টোবর - নভেম্বর</td>
+                                <td>সরাসরি বপন</td>
+                                <td>ডিসেম্বর - জানুয়ারি</td>
+                                <td>৯০-১১০ দিন</td>
+                            </tr>
+                            <tr>
+                                <td><span class="crop-name-icon">🧅</span> পেঁয়াজ</td>
+                                <td>জুন - জুলাই</td>
+                                <td>অক্টোবর - নভেম্বর</td>
+                                <td>ফেব্রুয়ারি - মার্চ</td>
+                                <td>১২০-১৫০ দিন</td>
+                            </tr>
+                            <tr>
+                                <td><span class="crop-name-icon">🧄</span> রসুন</td>
+                                <td>অগাস্ট - সেপ্টেম্বর</td>
+                                <td>সরাসরি বপন</td>
+                                <td>ফেব্রুয়ারি - এপ্রিল</td>
+                                <td>১৫০-১৮০ দিন</td>
+                            </tr>
+                            <tr>
+                                <td><span class="crop-name-icon">🌿</span> পাট</td>
+                                <td>মার্চ - এপ্রিল</td>
+                                <td>সরাসরি বপন</td>
+                                <td>জুন - জুলাই</td>
+                                <td>১২০-১৪০ দিন</td>
+                            </tr>
+                            <tr>
+                                <td><span class="crop-name-icon">🌽</span> ভুট্টা</td>
+                                <td>মার্চ - জুলাই</td>
+                                <td>সরাসরি বপন</td>
+                                <td>জুন - অক্টোবর</td>
+                                <td>৯০-১১০ দিন</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seasonal Crop Recommendations -->
+        <section class="seasonal-crops section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">ঋতু ভিত্তিক</span>
+                    <h2 class="section-title">ঋতু অনুযায়ী ফসল সুপারিশ</h2>
+                    <p class="section-subtitle">প্রতিটি ঋতুতে সর্বোত্তম ফসল নির্বাচন করুন</p>
+                </div>
+
+                <!-- Grisma Section -->
+                <div class="seasonal-recommendation">
+                    <div class="recommendation-header">
+                        <span class="season-icon">☀️</span>
+                        <h3>গ্রীষ্মকাল (মার্চ - মে)</h3>
+                    </div>
+                    <div class="crops-recommendation-grid">
+                        <div class="recommendation-card">
+                            <h4 class="crop-type">🌾 শস্যদানা</h4>
+                            <ul class="crop-list">
+                                <li>বোরো ধান</li>
+                                <li>আউশ ধান</li>
+                                <li>ভুট্টা</li>
+                            </ul>
+                        </div>
+                        <div class="recommendation-card">
+                            <h4 class="crop-type">🌿 আঁশ ফসল</h4>
+                            <ul class="crop-list">
+                                <li>পাট</li>
+                                <li>তিসি</li>
+                            </ul>
+                        </div>
+                        <div class="recommendation-card">
+                            <h4 class="crop-type">🫛 তৈল বীজ</h4>
+                            <ul class="crop-list">
+                                <li>চিনাবাদাম</li>
+                                <li>তিল</li>
+                            </ul>
+                        </div>
+                        <div class="recommendation-card">
+                            <h4 class="crop-type">🥬 সবজি</h4>
+                            <ul class="crop-list">
+                                <li>শসা</li>
+                                <li>মরিচ</li>
+                                <li>ঝিঙে</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Barsha Section -->
+                <div class="seasonal-recommendation">
+                    <div class="recommendation-header">
+                        <span class="season-icon">🌧️</span>
+                        <h3>বর্ষাকাল (জুন - সেপ্টেম্বর)</h3>
+                    </div>
+                    <div class="crops-recommendation-grid">
+                        <div class="recommendation-card">
+                            <h4 class="crop-type">🌾 শস্যদানা</h4>
+                            <ul class="crop-list">
+                                <li>আমন ধান</li>
+                                <li>ভুট্টা</li>
+                            </ul>
+                        </div>
+                        <div class="recommendation-card">
+                            <h4 class="crop-type">🌿 আঁশ ফসল</h4>
+                            <ul class="crop-list">
+                                <li>পাট (প্রারম্ভিক)</li>
+                            </ul>
+                        </div>
+                        <div class="recommendation-card">
+                            <h4 class="crop-type">🫛 ডাল</h4>
+                            <ul class="crop-list">
+                                <li>বরবটি</li>
+                                <li>মসুর (প্রারম্ভিক)</li>
+                            </ul>
+                        </div>
+                        <div class="recommendation-card">
+                            <h4 class="crop-type">🥬 সবজি</h4>
+                            <ul class="crop-list">
+                                <li>লাউ</li>
+                                <li>কুমড়ো</li>
+                                <li>পুঁইশাক</li>
+                                <li>করলা</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sharat Section -->
+                <div class="seasonal-recommendation">
+                    <div class="recommendation-header">
+                        <span class="season-icon">🍂</span>
+                        <h3>শরৎকাল (অক্টোবর - নভেম্বর)</h3>
+                    </div>
+                    <div class="crops-recommendation-grid">
+                        <div class="recommendation-card">
+                            <h4 class="crop-type">🥔 মূল ফসল</h4>
+                            <ul class="crop-list">
+                                <li>আলু</li>
+                                <li>মিষ্টি আলু</li>
+                            </ul>
+                        </div>
+                        <div class="recommendation-card">
+                            <h4 class="crop-type">🧅 মসলা ফসল</h4>
+                            <ul class="crop-list">
+                                <li>পেঁয়াজ</li>
+                                <li>রসুন</li>
+                            </ul>
+                        </div>
+                        <div class="recommendation-card">
+                            <h4 class="crop-type">🥬 সবজি</h4>
+                            <ul class="crop-list">
+                                <li>টমেটো</li>
+                                <li>বেগুন</li>
+                                <li>ক্ষীরা</li>
+                                <li>গাজর</li>
+                            </ul>
+                        </div>
+                        <div class="recommendation-card">
+                            <h4 class="crop-type">🌿 শাক</h4>
+                            <ul class="crop-list">
+                                <li>পুদিনা শাক</li>
+                                <li>লাউ শাক</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Winter Section -->
+                <div class="seasonal-recommendation">
+                    <div class="recommendation-header">
+                        <span class="season-icon">❄️</span>
+                        <h3>শীতকাল (ডিসেম্বর - ফেব্রুয়ারি)</h3>
+                    </div>
+                    <div class="crops-recommendation-grid">
+                        <div class="recommendation-card">
+                            <h4 class="crop-type">🌾 শস্যদানা</h4>
+                            <ul class="crop-list">
+                                <li>গম</li>
+                                <li>যব</li>
+                            </ul>
+                        </div>
+                        <div class="recommendation-card">
+                            <h4 class="crop-type">🌿 তেল ফসল</h4>
+                            <ul class="crop-list">
+                                <li>সরিষা</li>
+                            </ul>
+                        </div>
+                        <div class="recommendation-card">
+                            <h4 class="crop-type">🫛 ডাল</h4>
+                            <ul class="crop-list">
+                                <li>মসুর</li>
+                                <li>খেসারি</li>
+                                <li>মটর</li>
+                            </ul>
+                        </div>
+                        <div class="recommendation-card">
+                            <h4 class="crop-type">🥬 সবজি</h4>
+                            <ul class="crop-list">
+                                <li>বাঁধাকপি</li>
+                                <li>ফুলকপি</li>
+                                <li>ব্রকলি</li>
+                                <li>গাজর</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practical Tips Section -->
+        <section class="practical-tips section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">কৃষি পরামর্শ</span>
+                    <h2 class="section-title">ক্যালেন্ডার ব্যবহারের টিপস</h2>
+                    <p class="section-subtitle">সঠিক সময়ে সঠিক ফসল চাষ করুন</p>
+                </div>
+
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <div class="tip-number">১</div>
+                        <h4 class="tip-title">স্থানীয় জলবায়ু বিবেচনা করুন</h4>
+                        <p class="tip-text">এই ক্যালেন্ডার সারা বাংলাদেশের জন্য সাধারণ নির্দেশিকা। আপনার এলাকার বৃষ্টিপাত, তাপমাত্রা এবং মাটির ধরন বিবেচনা করে ১-২ সপ্তাহ আগে বা পরে বপন করতে পারেন।</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-number">২</div>
+                        <h4 class="tip-title">বীজ ও সার দ্রুত সংগ্রহ করুন</h4>
+                        <p class="tip-text">বপনের সঠিক সময়ের ১-২ সপ্তাহ আগে থেকেই উন্নত বীজ এবং সার সংগ্রহ করে রাখুন যাতে সময়মত বপন করতে পারেন।</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-number">৩</div>
+                        <h4 class="tip-title">মাটি পরীক্ষা অপরিহার্য</h4>
+                        <p class="tip-text">ফসল নির্বাচনের আগে মাটি পরীক্ষা করান। এটি আপনাকে সঠিক সার ও ফসল নির্বাচনে সাহায্য করবে।</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-number">৪</div>
+                        <h4 class="tip-title">ফসল ঘূর্ণায়ন অনুসরণ করুন</h4>
+                        <p class="tip-text">একই জমিতে প্রতি বছর একই ফসল চাষ করবেন না। বিভিন্ন ফসল চাষ করে মাটির স্বাস্থ্য বজায় রাখুন।</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-number">৫</div>
+                        <h4 class="tip-title">আবহাওয়ার খবর অনুসরণ করুন</h4>
+                        <p class="tip-text">বপনের সময় স্থানীয় আবহাওয়ার পূর্বাভাস জানুন। অপ্রত্যাশিত বন্যা বা খরার জন্য প্রস্তুত থাকুন।</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-number">৬</div>
+                        <h4 class="tip-title">সেচ ব্যবস্থাপনা পরিকল্পনা করুন</h4>
+                        <p class="tip-text">গ্রীষ্মকালীন ফসলের জন্য সেচের ব্যবস্থা আগে থেকেই নিশ্চিত করুন যাতে সময়মত পানি দিতে পারেন।</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="cta-section section" id="ctaSection">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">এই ক্যালেন্ডার ডাউনলোড করুন</h2>
+                    <p class="cta-text">আপনার মোবাইল বা কম্পিউটারে এই কৃষি ক্যালেন্ডার সংরক্ষণ করুন এবং যেকোনো সময় দেখুন।</p>
+                    <div class="cta-btns">
+                        <a href="#" class="btn btn-primary btn-lg">পিডিএফ ডাউনলোড করুন</a>
+                        <a href="blog.html" class="btn btn-outline btn-lg">আরও টিপস পড়ুন</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-icon">🌾</span>
+                        <span class="logo-text">সস্য</span>
+                    </a>
+                    <p class="footer-description">বাংলাদেশের কৃষি জ্ঞান প্ল্যাটফর্ম। কৃষকদের জন্য নির্ভরযোগ্য তথ্য ও পরামর্শ।</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3V2z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#fff"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5 0-.28-.03-.56-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-title">দ্রুত লিংক</h3>
+                    <ul>
+                        <li><a href="index.html">হোম</a></li>
+                        <li><a href="crops.html">ফসল চাষ</a></li>
+                        <li><a href="fertilizers.html">সার ও কীটনাশক</a></li>
+                        <li><a href="livestock.html">গবাদি পশু</a></li>
+                        <li><a href="calendar.html">ঋতু ক্যালেন্ডার</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-title">সম্পদ</h3>
+                    <ul>
+                        <li><a href="blog.html">ব্লগ</a></li>
+                        <li><a href="about.html">আমাদের সম্পর্কে</a></li>
+                        <li><a href="contact.html">যোগাযোগ</a></li>
+                        <li><a href="#">গ্যালারি</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3 class="footer-title">যোগাযোগ</h3>
+                    <ul>
+                        <li>
+                            <span class="contact-icon">📍</span>
+                            <span>ঢাকা, বাংলাদেশ</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">📞</span>
+                            <span>+৮৮০ ১৭XX-XXXXXX</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">✉️</span>
+                            <span>info@sosso.bd</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; ২০২৬ সস্য। সর্বস্বত্ব সংরক্ষিত।</p>
+                <div class="footer-legal">
+                    <a href="#">গোপনীয়তা নীতি</a>
+                    <a href="#">শর্তাবলী</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script type="module" src="/main.js"></script>
+</body>
+</html>

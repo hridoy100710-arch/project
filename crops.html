@@ -1,0 +1,1577 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="সস্য - বাংলাদেশের প্রধান ফসলগুলোর সম্পূর্ণ চাষ গাইড। ধান, গম, ভুট্টা, আলু এবং আরও অনেক ফসলের বিস্তারিত চাষ পদ্ধতি।">
+    <meta name="keywords" content="ফসল চাষ, ধান চাষ, গম চাষ, আলু চাষ, পেঁয়াজ চাষ, সবজি চাষ, বাংলাদেশ, কৃষি">
+    <meta name="author" content="Sosso Bangladesh">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="ফসল চাষ গাইড - সস্য বাংলাদেশ">
+    <meta property="og:description" content="বাংলাদেশের প্রধান ১০টি ফসলের সম্পূর্ণ চাষ পদ্ধতি ও আধুনিক কৌশল।">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="bn_BD">
+
+    <link rel="icon" type="image/svg+xml" href="/vite.svg">
+    <title>ফসল চাষ গাইড - সস্য বাংলাদেশের কৃষি প্ল্যাটফর্ম</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader-wrapper" id="loader">
+        <div class="loader">
+            <div class="leaf-loader"></div>
+            <p>লোড হচ্ছে...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🌾</span>
+                    <span class="logo-text">সস্য</span>
+                </a>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">হোম</a></li>
+                    <li><a href="crops.html" class="nav-link active">ফসল চাষ</a></li>
+                    <li><a href="fertilizers.html" class="nav-link">সার ও কীটনাশক</a></li>
+                    <li><a href="livestock.html" class="nav-link">গবাদি পশু</a></li>
+                    <li><a href="calendar.html" class="nav-link">ঋতু ক্যালেন্ডার</a></li>
+                    <li><a href="blog.html" class="nav-link">ব্লগ</a></li>
+                    <li><a href="about.html" class="nav-link">আমাদের সম্পর্কে</a></li>
+                    <li><a href="contact.html" class="nav-link">যোগাযোগ</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                        <span class="sun-icon">☀</span>
+                        <span class="moon-icon">☾</span>
+                    </button>
+                    <button class="search-btn" id="searchBtn" aria-label="Search">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="M21 21l-4.35-4.35"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-content">
+            <button class="search-close" id="searchClose">&times;</button>
+            <h3>কৃষি বিষয় খুঁজুন</h3>
+            <div class="search-input-wrapper">
+                <input type="text" id="searchInput" placeholder="ফসল, সার, রোগ ইত্যাদি খুঁজুন..." autocomplete="off">
+                <button class="search-submit">খুঁজুন</button>
+            </div>
+            <div class="search-results" id="searchResults">
+                <p class="search-hint">জনপ্রিয় অনুসন্ধান: ধান চাষ, গম, সার প্রয়োগ, গরু পালন</p>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Page Header with Breadcrumb -->
+        <section class="page-header">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html">হোম</a>
+                    <span class="separator">›</span>
+                    <span class="current">ফসল চাষ গাইড</span>
+                </div>
+                <h1 class="page-title">ফসল চাষের সম্পূর্ণ গাইড</h1>
+                <p class="page-subtitle">বাংলাদেশের প্রধান ফসলগুলোর বিস্তারিত চাষ পদ্ধতি এবং আধুনিক কৌশল</p>
+            </div>
+        </section>
+
+        <!-- Crops Navigation Menu -->
+        <section class="crops-nav section">
+            <div class="container">
+                <h2 class="section-title">ফসল নির্বাচন করুন</h2>
+                <div class="crops-menu">
+                    <a href="#rice" class="crop-menu-item">
+                        <span class="crop-menu-icon">🌾</span>
+                        <span class="crop-menu-name">ধান</span>
+                    </a>
+                    <a href="#wheat" class="crop-menu-item">
+                        <span class="crop-menu-icon">🌾</span>
+                        <span class="crop-menu-name">গম</span>
+                    </a>
+                    <a href="#maize" class="crop-menu-item">
+                        <span class="crop-menu-icon">🌽</span>
+                        <span class="crop-menu-name">ভুট্টা</span>
+                    </a>
+                    <a href="#potato" class="crop-menu-item">
+                        <span class="crop-menu-icon">🥔</span>
+                        <span class="crop-menu-name">আলু</span>
+                    </a>
+                    <a href="#onion" class="crop-menu-item">
+                        <span class="crop-menu-icon">🧅</span>
+                        <span class="crop-menu-name">পেঁয়াজ</span>
+                    </a>
+                    <a href="#garlic" class="crop-menu-item">
+                        <span class="crop-menu-icon">🧄</span>
+                        <span class="crop-menu-name">রসুন</span>
+                    </a>
+                    <a href="#tomato" class="crop-menu-item">
+                        <span class="crop-menu-icon">🍅</span>
+                        <span class="crop-menu-name">টমেটো</span>
+                    </a>
+                    <a href="#brinjal" class="crop-menu-item">
+                        <span class="crop-menu-icon">🍆</span>
+                        <span class="crop-menu-name">বেগুন</span>
+                    </a>
+                    <a href="#chili" class="crop-menu-item">
+                        <span class="crop-menu-icon">🌶️</span>
+                        <span class="crop-menu-name">মরিচ</span>
+                    </a>
+                    <a href="#mustard" class="crop-menu-item">
+                        <span class="crop-menu-icon">🫘</span>
+                        <span class="crop-menu-name">সরিষা</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Individual Crop Guides -->
+
+        <!-- Rice (ধান) -->
+        <section class="crop-guide section" id="rice">
+            <div class="container">
+                <div class="crop-guide-header">
+                    <div class="crop-header-content">
+                        <h2 class="crop-guide-title">ধান চাষ</h2>
+                        <p class="crop-guide-subtitle">বাংলাদেশের প্রধান খাদ্য শস্য ধানের সম্পূর্ণ চাষ পদ্ধতি</p>
+                    </div>
+                    <div class="crop-header-image">
+                        <img src="https://images.pexels.com/photos/326082/pexels-photo-326082.jpeg?auto=compress&cs=tinysrgb&w=600" alt="ধান ক্ষেত" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="crop-content">
+                    <div class="crop-guide-grid">
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বপনের উপযুক্ত সময়</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>আউশ ধান:</strong> মে-জুন</li>
+                                    <li><strong>আমন ধান:</strong> জুলাই-আগস্ট</li>
+                                    <li><strong>বোরো ধান:</strong> নভেম্বর-ডিসেম্বর</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">জমি প্রস্তুতি</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>প্রথমে জমি পরিষ্কার করুন</li>
+                                    <li>২-৩ বার গভীর চাষ দিন</li>
+                                    <li>মই দিয়ে সমতল করুন</li>
+                                    <li>পানি নিকাশের ব্যবস্থা নিশ্চিত করুন</li>
+                                    <li>ঘাস ও মাটির শক্ত덩어리দূর করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বীজ নির্বাচন (বীজ নির্বাচন)</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>প্রত্যয়িত বীজ ব্যবহার করুন</li>
+                                    <li>অঙ্কুরণ ক্ষমতা ৮০% এর বেশি হতে হবে</li>
+                                    <li>প্রতি শতকে ১.৫-২ কেজি বীজ প্রয়োজন</li>
+                                    <li>বীজতলায় ৩০-৩৫ দিনের গাছ ব্যবহার করুন</li>
+                                    <li>রোগমুক্ত বীজ নির্বাচন করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সারের মাত্রা (সারের মাত্রা)</h3>
+                            <div class="guide-content">
+                                <table class="fertilizer-table">
+                                    <tr>
+                                        <th>সার এর ধরন</th>
+                                        <th>পরিমাণ (প্রতি শতক)</th>
+                                    </tr>
+                                    <tr>
+                                        <td>গোবর বা কম্পোস্ট</td>
+                                        <td>৫০ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>ইউরিয়া</td>
+                                        <td>২-২.৫ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>টিএসপি</td>
+                                        <td>৭৫০-১০০০ গ্রাম</td>
+                                    </tr>
+                                    <tr>
+                                        <td>এমওপি</td>
+                                        <td>৭৫০-১০০০ গ্রাম</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সেচ ব্যবস্থা (সেচ ব্যবস্থা)</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>প্রথম সেচ:</strong> রোপণের ৮-১০ দিন পর</li>
+                                    <li><strong>দ্বিতীয় সেচ:</strong> কুশি অবস্থায় (দিন ২০-২৫)</li>
+                                    <li><strong>তৃতীয় সেচ:</strong> গাছ বড় হওয়ার সময় (দিন ৪০-৪৫)</li>
+                                    <li><strong>চতুর্থ সেচ:</strong> ফুলের সময়</li>
+                                    <li><strong>পঞ্চম সেচ:</strong> দানা বাঁধার সময়</li>
+                                    <li>প্রতিবার ৫-৭ সেন্টিমিটার পানি প্রয়োজন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">রোগ দমন (রোগ দমন)</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>ব্লাস্ট:</strong> ট্রায়াজল জাতীয় ছত্রাকনাশক ব্যবহার করুন</li>
+                                    <li><strong>শীথ ব্লাইট:</strong> প্রোপিকোনাজল ২৫% প্রয়োগ করুন</li>
+                                    <li><strong>লিফ রোল ভাইরাস:</strong> আক্রান্ত গাছ তুলে ফেলুন</li>
+                                    <li><strong>শিকড় পচা রোগ:</strong> জমিতে পানি নিকাশ নিশ্চিত করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">পোকা দমন (পোকা দমন)</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>গাছ ফড়িং:</strong> নিম তেল ৩% ছিটান</li>
+                                    <li><strong>ঘোড়া পোকা:</strong> ফিপ্রোনিল ৫% ব্যবহার করুন</li>
+                                    <li><strong>চুঙ্গি পোকা:</strong> কার্টাপ হাইড্রোক্লোরাইড ৫% ছিটান</li>
+                                    <li><strong>পাতা মোড়ক পোকা:</strong> বাছাই করে নষ্ট করুন</li>
+                                    <li>জৈব কীটনাশক প্রথমে ব্যবহার করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">ফসল তোলা (ফসল তোলা)</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>ধান সম্পূর্ণ পরিপক্ক হওয়ার ২০-২৫ দিন পর কাটুন</li>
+                                    <li>দানার রং পরিপক্ক সোনালী হলে কাটার সময়</li>
+                                    <li>কাটার সময় ৩-৫ সেন্টিমিটার গোড়া রেখে কাটুন</li>
+                                    <li>মাড়াই করুন এবং রোদে ভালোভাবে শুকান</li>
+                                    <li>ফলন: প্রতি শতকে ৫-৮ মণ</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wheat (গম) -->
+        <section class="crop-guide section bg-light" id="wheat">
+            <div class="container">
+                <div class="crop-guide-header">
+                    <div class="crop-header-content">
+                        <h2 class="crop-guide-title">গম চাষ</h2>
+                        <p class="crop-guide-subtitle">শীতকালীন খাদ্যশস্য গমের আধুনিক চাষ পদ্ধতি</p>
+                    </div>
+                    <div class="crop-header-image">
+                        <img src="https://images.pexels.com/photos/326087/pexels-photo-326087.jpeg?auto=compress&cs=tinysrgb&w=600" alt="গম ক্ষেত" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="crop-content">
+                    <div class="crop-guide-grid">
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বপনের উপযুক্ত সময়</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>নভেম্বর-ডিসেম্বর</li>
+                                    <li>সর্বোত্তম সময়: প্রথম সপ্তাহে বপন</li>
+                                    <li>দেরিতে বপন করলে ফলন কমে যায়</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">জমি প্রস্তুতি</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>বোরো ধানের পর জমি নির্বাচন করুন</li>
+                                    <li>২-৩ বার চাষ দিয়ে জমি সমতল করুন</li>
+                                    <li>পানি নিকাশের ব্যবস্থা নিশ্চিত করুন</li>
+                                    <li>পূর্ববর্তী ফসলের অবশেষ পরিষ্কার করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বীজ নির্বাচন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>প্রত্যয়িত উচ্চ ফলনশীল জাত ব্যবহার করুন</li>
+                                    <li>প্রতি হেক্টরে ১০০-১২৫ কেজি বীজ প্রয়োজন</li>
+                                    <li>বীজ শোধন বাইভিস্টিন দিয়ে করুন</li>
+                                    <li>অঙ্কুরণ ক্ষমতা কমপক্ষে ৮৫%</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সারের মাত্রা</h3>
+                            <div class="guide-content">
+                                <table class="fertilizer-table">
+                                    <tr>
+                                        <th>সার এর ধরন</th>
+                                        <th>পরিমাণ (প্রতি হেক্টর)</th>
+                                    </tr>
+                                    <tr>
+                                        <td>জৈব সার</td>
+                                        <td>১০-১৫ টন</td>
+                                    </tr>
+                                    <tr>
+                                        <td>ইউরিয়া</td>
+                                        <td>১৫০-২০০ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>টিএসপি</td>
+                                        <td>৬০-৭৫ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>এমওপি</td>
+                                        <td>৫০-৬০ কেজি</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সেচ ব্যবস্থা</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>প্রথম সেচ:</strong> বীজ বপনের ২০-২৫ দিন পর</li>
+                                    <li><strong>দ্বিতীয় সেচ:</strong> ফুলের ২০-২৫ দিন আগে</li>
+                                    <li><strong>তৃতীয় সেচ:</strong> দানা বাঁধার সময়</li>
+                                    <li>সাধারণত ৩-৪টি সেচ প্রয়োজন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">রোগ দমন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>পাতার দাগ রোগ:</strong> ম্যানকোজেব ২% ছিটান</li>
+                                    <li><strong>পাউডারি মিলডিউ:</strong> সালফার ২-৩% প্রয়োগ করুন</li>
+                                    <li><strong>লুজ স্মাট:</strong> কার্বেন্ডাজিম দিয়ে বীজ শোধন করুন</li>
+                                    <li>রোগের প্রাথমিক লক্ষণ দেখলে পরিষ্কার পানিতে স্প্রে করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">পোকা দমন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>শুঁড়ি পোকা:</strong> ফস্ফিন গ্যাস দিয়ে সংরক্ষণ</li>
+                                    <li><strong>বীজ মাছি:</strong> ডাইমেথোয়েট ৩০% ছিটান</li>
+                                    <li><strong>গাছ পোকা:</strong> নিম তেল ৫% প্রয়োগ করুন</li>
+                                    <li>জমিতে মাল্চিং করে পোকার প্রকোপ কমান</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">ফসল তোলা</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>গাছ সম্পূর্ণ সবুজ থেকে হলুদ রঙ হওয়ার সময় কাটুন</li>
+                                    <li>রোদে ভালোভাবে শুকিয়ে নিন</li>
+                                    <li>মাড়াই করে পরিষ্কার করুন</li>
+                                    <li>ফলন: প্রতি হেক্টরে ৪-৫ টন</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Maize (ভুট্টা) -->
+        <section class="crop-guide section" id="maize">
+            <div class="container">
+                <div class="crop-guide-header">
+                    <div class="crop-header-content">
+                        <h2 class="crop-guide-title">ভুট্টা চাষ</h2>
+                        <p class="crop-guide-subtitle">আধুনিক হাইব্রিড ভুট্টা চাষের সম্পূর্ণ গাইড</p>
+                    </div>
+                    <div class="crop-header-image">
+                        <img src="https://images.pexels.com/photos/724073/pexels-photo-724073.jpeg?auto=compress&cs=tinysrgb&w=600" alt="ভুট্টা ক্ষেত" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="crop-content">
+                    <div class="crop-guide-grid">
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বপনের উপযুক্ত সময়</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>বসন্তকালীন:</strong> ফেব্রুয়ারি-মার্চ</li>
+                                    <li><strong>গ্রীষ্মকালীন:</strong> এপ্রিল-মে</li>
+                                    <li><strong>শীতকালীন:</strong> অক্টোবর-নভেম্বর</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">জমি প্রস্তুতি</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>উঁচু এবং ভালো পানি নিকাশযুক্ত জমি বেছে নিন</li>
+                                    <li>২-৩ বার গভীর চাষ দিন</li>
+                                    <li>সমতল এবং সুঝরা জমি তৈরি করুন</li>
+                                    <li>লাইনে লাইনে বীজ বপনের ব্যবস্থা করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বীজ নির্বাচন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>উচ্চ ফলনশীল হাইব্রিড জাত ব্যবহার করুন</li>
+                                    <li>প্রতি হেক্টরে ১৮-২০ কেজি বীজ প্রয়োজন</li>
+                                    <li>বীজের দূরত্ব: গাছ থেকে গাছ ১৮ সেন্টিমিটার</li>
+                                    <li>সারি থেকে সারি ৬০-৭০ সেন্টিমিটার</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সারের মাত্রা</h3>
+                            <div class="guide-content">
+                                <table class="fertilizer-table">
+                                    <tr>
+                                        <th>সার এর ধরন</th>
+                                        <th>পরিমাণ (প্রতি হেক্টর)</th>
+                                    </tr>
+                                    <tr>
+                                        <td>জৈব সার</td>
+                                        <td>৮-১০ টন</td>
+                                    </tr>
+                                    <tr>
+                                        <td>ইউরিয়া</td>
+                                        <td>২৫০-৩০০ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>টিএসপি</td>
+                                        <td>১০০-১২৫ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>এমওপি</td>
+                                        <td>১০০-১২৫ কেজি</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সেচ ব্যবস্থা</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>প্রথম সেচ:</strong> বীজ বপনের ২০-২৫ দিন পর</li>
+                                    <li><strong>দ্বিতীয় সেচ:</strong> ফুলের ২৫-৩০ দিন আগে</li>
+                                    <li><strong>তৃতীয় সেচ:</strong> ফুলের সময়</li>
+                                    <li><strong>চতুর্থ সেচ:</strong> দানা বাঁধার সময়</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">রোগ দমন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>পাতার দাগ রোগ:</strong> ম্যানকোজেব ২.৫% ছিটান</li>
+                                    <li><strong>ডাউনি মিলডিউ:</strong> মেটালাক্সিল ৬% প্রয়োগ করুন</li>
+                                    <li><strong>কান ও ডাঁটার রোগ:</strong> আক্রান্ত অংশ কেটে ফেলুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">পোকা দমন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>ভুট্টা ছিদ্রকারী:</strong> কার্বোফিউরান ৩% পাউডার ব্যবহার করুন</li>
+                                    <li><strong>শুঁড়ি পোকা:</strong> নিম তেল ৫% ছিটান</li>
+                                    <li><strong>কান পোকা:</strong> ক্লোরপাইরিফস ২০% ইসি প্রয়োগ করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">ফসল তোলা</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>মোচা সম্পূর্ণ পরিপক্ক হওয়ার ২০-২৫ দিন পর তুলুন</li>
+                                    <li>শাঁস সাদা এবং কঠিন হওয়ার সময় কাটুন</li>
+                                    <li>প্রতিটি গাছ থেকে ১-২টি মোচা সংগ্রহ করুন</li>
+                                    <li>ফলন: প্রতি হেক্টরে ৬-৮ টন</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Potato (আলু) -->
+        <section class="crop-guide section bg-light" id="potato">
+            <div class="container">
+                <div class="crop-guide-header">
+                    <div class="crop-header-content">
+                        <h2 class="crop-guide-title">আলু চাষ</h2>
+                        <p class="crop-guide-subtitle">শীতকালীন সবজি আলুর লাভজনক চাষ পদ্ধতি</p>
+                    </div>
+                    <div class="crop-header-image">
+                        <img src="https://images.pexels.com/photos/2286776/pexels-photo-2286776.jpeg?auto=compress&cs=tinysrgb&w=600" alt="আলু ক্ষেত" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="crop-content">
+                    <div class="crop-guide-grid">
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বপনের উপযুক্ত সময়</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>অক্টোবর-নভেম্বর</li>
+                                    <li>সর্বোত্তম তাপমাত্রা: ১৫-২০ ডিগ্রি সেলসিয়াস</li>
+                                    <li>দেরিতে রোপণ করলে ফলন কমে যায়</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">জমি প্রস্তুতি</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>উঁচু এবং সুঝরা জমি নির্বাচন করুন</li>
+                                    <li>৪-৫ বার চাষ দিয়ে ভালোভাবে প্রস্তুত করুন</li>
+                                    <li>মেড তৈরি করে লাইনে লাইনে বীজ বপন করুন</li>
+                                    <li>জৈব সার মিশিয়ে মাটি তৈরি করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বীজ নির্বাচন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>মাঝারি আকারের স্বাস্থ্যকর বীজ আলু ব্যবহার করুন</li>
+                                    <li>প্রতিটি বীজ আলুর ওজন ২৫-৩০ গ্রাম হতে হবে</li>
+                                    <li>প্রতি হেক্টরে ২০-২৫ টন বীজ আলু প্রয়োজন</li>
+                                    <li>ভাইরাস মুক্ত বীজ ব্যবহার করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সারের মাত্রা</h3>
+                            <div class="guide-content">
+                                <table class="fertilizer-table">
+                                    <tr>
+                                        <th>সার এর ধরন</th>
+                                        <th>পরিমাণ (প্রতি হেক্টর)</th>
+                                    </tr>
+                                    <tr>
+                                        <td>জৈব সার</td>
+                                        <td>১৫-২০ টন</td>
+                                    </tr>
+                                    <tr>
+                                        <td>ইউরিয়া</td>
+                                        <td>২৫০ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>টিএসপি</td>
+                                        <td>১৫০-২০০ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>এমওপি</td>
+                                        <td>২০০-২৫০ কেজি</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সেচ ব্যবস্থা</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>প্রথম সেচ:</strong> বপনের পর ১০-১৫ দিন</li>
+                                    <li><strong>দ্বিতীয় সেচ:</strong> ৩০-৩৫ দিন পর</li>
+                                    <li><strong>তৃতীয় সেচ:</strong> ৫০-৫৫ দিন পর</li>
+                                    <li><strong>চতুর্থ সেচ:</strong> কন্দ বৃদ্ধির সময় (৭০-৭৫ দিন)</li>
+                                    <li>শীতকালীন চাষে সাধারণত ৩-৪টি সেচ প্রয়োজন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">রোগ দমন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>লেট ব্লাইট:</strong> ম্যানকোজেব ২.৫% বা অ্যালুমেট ৫% প্রয়োগ করুন</li>
+                                    <li><strong>আর্লি ব্লাইট:</strong> কপার অক্সিক্লোরাইড ৫০% ছিটান</li>
+                                    <li><strong>ভাইরাস রোগ:</strong> আক্রান্ত গাছ তুলে ফেলুন এবং ধ্বংস করুন</li>
+                                    <li><strong>স্কেব রোগ:</strong> জমিতে চুন প্রয়োগ করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">পোকা দমন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>থ্রিপস:</strong> মেলাথিয়ন ৫% ছিটান</li>
+                                    <li><strong>আলু বিটল:</strong> সিপারমেথ্রিন ১০% প্রয়োগ করুন</li>
+                                    <li><strong>কাটিং পোকা:</strong> কার্বোফিউরান ৩% পাউডার ব্যবহার করুন</li>
+                                    <li>নিয়মিত জমি পর্যবেক্ষণ করুন এবং পোকা দেখলে তাৎক্ষণিক ব্যবস্থা নিন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">ফসল তোলা</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>গাছের পাতা হলুদ হওয়া শুরু করলে খোঁড়া শুরু করুন</li>
+                                    <li>খোঁড়া করার ৭-১০ দিন আগে পানি দেওয়া বন্ধ করুন</li>
+                                    <li>সাবধানে খোঁড়া করে আলু সংগ্রহ করুন</li>
+                                    <li>আলু শুকিয়ে বাছাই করে রাখুন</li>
+                                    <li>ফলন: প্রতি হেক্টরে ১৮-২৫ টন</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Onion (পেঁয়াজ) -->
+        <section class="crop-guide section" id="onion">
+            <div class="container">
+                <div class="crop-guide-header">
+                    <div class="crop-header-content">
+                        <h2 class="crop-guide-title">পেঁয়াজ চাষ</h2>
+                        <p class="crop-guide-subtitle">বাণিজ্যিকভাবে লাভজনক পেঁয়াজ চাষের সম্পূর্ণ গাইড</p>
+                    </div>
+                    <div class="crop-header-image">
+                        <img src="https://images.pexels.com/photos/533882/pexels-photo-533882.jpeg?auto=compress&cs=tinysrgb&w=600" alt="পেঁয়াজ ক্ষেত" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="crop-content">
+                    <div class="crop-guide-grid">
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বপনের উপযুক্ত সময়</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>বসন্তকালীন:</strong> ফেব্রুয়ারি-মার্চ</li>
+                                    <li><strong>শীতকালীন:</strong> অক্টোবর-ডিসেম্বর</li>
+                                    <li>সর্বোত্তম সময়: অক্টোবর-নভেম্বর</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">জমি প্রস্তুতি</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>উঁচু এবং সুঝরা জমি নির্বাচন করুন</li>
+                                    <li>৪-৫ বার চাষ করে মাটি ভালোভাবে প্রস্তুত করুন</li>
+                                    <li>মেড তৈরি করে চাষাবাদ করুন</li>
+                                    <li>পানি নিকাশের ব্যবস্থা নিশ্চিত করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বীজ নির্বাচন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>রোগ মুক্ত স্বাস্থ্যকর বীজ ব্যবহার করুন</li>
+                                    <li>প্রতিটি বীজ পেঁয়াজের ওজন ১০-১৫ গ্রাম</li>
+                                    <li>প্রতি হেক্টরে ৮-১০ টন বীজ পেঁয়াজ প্রয়োজন</li>
+                                    <li>বীজতালা থেকে ৪০-৪৫ দিনের চারা রোপণ করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সারের মাত্রা</h3>
+                            <div class="guide-content">
+                                <table class="fertilizer-table">
+                                    <tr>
+                                        <th>সার এর ধরন</th>
+                                        <th>পরিমাণ (প্রতি হেক্টর)</th>
+                                    </tr>
+                                    <tr>
+                                        <td>জৈব সার</td>
+                                        <td>১০-১৫ টন</td>
+                                    </tr>
+                                    <tr>
+                                        <td>ইউরিয়া</td>
+                                        <td>২০০ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>টিএসপি</td>
+                                        <td>১০০ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>এমওপি</td>
+                                        <td>১০০ কেজি</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সেচ ব্যবস্থা</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>প্রথম সেচ:</strong> রোপণের ১০-১৫ দিন পর</li>
+                                    <li><strong>দ্বিতীয় সেচ:</strong> ৩০-৩৫ দিন পর</li>
+                                    <li><strong>তৃতীয় সেচ:</strong> ৫০-৬০ দিন পর</li>
+                                    <li><strong>চতুর্থ সেচ:</strong> বাল্ব সংগঠনের সময়</li>
+                                    <li>সাধারণত ৫-৬টি সেচ প্রয়োজন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">রোগ দমন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>পাতার দাগ রোগ:</strong> ম্যানকোজেব ২% ছিটান</li>
+                                    <li><strong>ডাউনি মিলডিউ:</strong> কপার অক্সিক্লোরাইড ৫০% প্রয়োগ করুন</li>
+                                    <li><strong>বেসাল রট:</strong> ট্রাইকোডারমা ব্যবহার করুন</li>
+                                    <li><strong>স্টেমফিলিয়াম লিফ ব্লোচ:</strong> স্টোবিলিউরিন জাতীয় ছত্রাকনাশক ছিটান</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">পোকা দমন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>থ্রিপস:</strong> স্পাইনোসাড ৪৫% ছিটান</li>
+                                    <li><strong>কাটিং পোকা:</strong> ক্লোরপাইরিফস ২০% প্রয়োগ করুন</li>
+                                    <li><strong>সাদা মাছি:</strong> নিম তেল ৫% ছিটান</li>
+                                    <li>জৈব পদ্ধতি প্রথম পছন্দ করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">ফসল তোলা</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>পাতা হলুদ হয়ে শুকিয়ে আসলে খোঁড়া শুরু করুন</li>
+                                    <li>বাল্ব গভীরভাবে রোপিত থাকলে হালকা কুপিয়ে বের করুন</li>
+                                    <li>সাবধানে বাল্ব খোঁড়া করে সংগ্রহ করুন</li>
+                                    <li>রোদে ভালোভাবে শুকিয়ে সংরক্ষণ করুন</li>
+                                    <li>ফলন: প্রতি হেক্টরে ১৮-২২ টন</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Garlic (রসুন) -->
+        <section class="crop-guide section bg-light" id="garlic">
+            <div class="container">
+                <div class="crop-guide-header">
+                    <div class="crop-header-content">
+                        <h2 class="crop-guide-title">রসুন চাষ</h2>
+                        <p class="crop-guide-subtitle">মূল্যবান মসলা রসুনের চাষ পদ্ধতি</p>
+                    </div>
+                    <div class="crop-header-image">
+                        <img src="https://images.pexels.com/photos/533882/pexels-photo-533882.jpeg?auto=compress&cs=tinysrgb&w=600" alt="রসুন ক্ষেত" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="crop-content">
+                    <div class="crop-guide-grid">
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বপনের উপযুক্ত সময়</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>সেপ্টেম্বর-অক্টোবর</li>
+                                    <li>সর্বোত্তম তাপমাত্রা: ১২-১৮ ডিগ্রি সেলসিয়াস</li>
+                                    <li>প্রাথমিক বপন সবচেয়ে ভাল</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">জমি প্রস্তুতি</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>উঁচু এবং সুঝরা জমি নির্বাচন করুন</li>
+                                    <li>৪-৫ বার চাষ করে মাটি প্রস্তুত করুন</li>
+                                    <li>মেড তৈরি করে রসুন রোপণ করুন</li>
+                                    <li>জৈব সার প্রচুর পরিমাণে মিশান</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বীজ নির্বাচন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>রোগ মুক্ত স্বাস্থ্যকর কোয়াথি (কাঁটি) ব্যবহার করুন</li>
+                                    <li>প্রতিটি কোয়াথির ওজন ১.৫-২ গ্রাম</li>
+                                    <li>প্রতি হেক্টরে ২-২.৫ টন বীজ প্রয়োজন</li>
+                                    <li>বড় এবং মধ্যম আকারের কোয়াথি বেছে নিন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সারের মাত্রা</h3>
+                            <div class="guide-content">
+                                <table class="fertilizer-table">
+                                    <tr>
+                                        <th>সার এর ধরন</th>
+                                        <th>পরিমাণ (প্রতি হেক্টর)</th>
+                                    </tr>
+                                    <tr>
+                                        <td>জৈব সার</td>
+                                        <td>১৫-২০ টন</td>
+                                    </tr>
+                                    <tr>
+                                        <td>ইউরিয়া</td>
+                                        <td>২২৫ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>টিএসপি</td>
+                                        <td>১২৫ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>এমওপি</td>
+                                        <td>১২৫ কেজি</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সেচ ব্যবস্থা</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>প্রথম সেচ:</strong> রোপণের ১৫-২০ দিন পর</li>
+                                    <li><strong>দ্বিতীয় সেচ:</strong> ৩৫-৪০ দিন পর</li>
+                                    <li><strong>তৃতীয় সেচ:</strong> ৫৫-৬০ দিন পর</li>
+                                    <li><strong>চতুর্থ সেচ:</strong> কোয়াথি সংগঠনের সময়</li>
+                                    <li>সাধারণত ৬-৭টি সেচ প্রয়োজন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">রোগ দমন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>পার্পল ব্লচ:</strong> ম্যানকোজেব ৭৫% ছিটান</li>
+                                    <li><strong>হোয়াইট রট:</strong> ট্রাইকোডারমা ব্যবহার করুন</li>
+                                    <li><strong>স্টেম এবং বাল্ব নেমাটোড:</strong> আক্রান্ত গাছ তুলে ফেলুন</li>
+                                    <li>ট্রাইকোডারমা ও সিউডোমোনাস ব্যবহার করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">পোকা দমন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>থ্রিপস:</strong> স্পাইনোসাড ৪৫% ইসি ছিটান</li>
+                                    <li><strong>স্টেম বোরার:</strong> সিপারমেথ্রিন ১০% প্রয়োগ করুন</li>
+                                    <li><strong>মাছি:</strong> নিম তেল ৫% ছিটান</li>
+                                    <li>জৈব পদ্ধতি অনুসরণ করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">ফসল তোলা</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>পাতা হলুদ হয়ে শুকিয়ে আসলে খোঁড়া শুরু করুন</li>
+                                    <li>সাবধানে রসুন খোঁড়া করে সংগ্রহ করুন</li>
+                                    <li>রোদে ভালোভাবে শুকিয়ে নিন</li>
+                                    <li>কোয়াথি আলাদা করে রাখুন</li>
+                                    <li>ফলন: প্রতি হেক্টরে ১০-১৫ টন</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tomato (টমেটো) -->
+        <section class="crop-guide section" id="tomato">
+            <div class="container">
+                <div class="crop-guide-header">
+                    <div class="crop-header-content">
+                        <h2 class="crop-guide-title">টমেটো চাষ</h2>
+                        <p class="crop-guide-subtitle">শীতকালীন সবজি টমেটোর আধুনিক চাষ পদ্ধতি</p>
+                    </div>
+                    <div class="crop-header-image">
+                        <img src="https://images.pexels.com/photos/533882/pexels-photo-533882.jpeg?auto=compress&cs=tinysrgb&w=600" alt="টমেটো বাগান" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="crop-content">
+                    <div class="crop-guide-grid">
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বপনের উপযুক্ত সময়</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>বীজতালা:</strong> সেপ্টেম্বর-অক্টোবর</li>
+                                    <li><strong>রোপণ:</strong> নভেম্বর-ডিসেম্বর</li>
+                                    <li><strong>ফসল তোলা:</strong> ফেব্রুয়ারি-এপ্রিল</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">জমি প্রস্তুতি</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>উঁচু এবং সুঝরা জমি নির্বাচন করুন</li>
+                                    <li>৫-৬ বার চাষ করে মাটি প্রস্তুত করুন</li>
+                                    <li>মেড তৈরি করে টমেটো রোপণ করুন</li>
+                                    <li>নালা তৈরি করে পানি নিকাশের ব্যবস্থা করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বীজ নির্বাচন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>উচ্চ ফলনশীল এবং রোগ প্রতিরোধী জাত ব্যবহার করুন</li>
+                                    <li>প্রতি শতকে ১০০-১২৫ গ্রাম বীজ প্রয়োজন</li>
+                                    <li>প্রতি বর্গমিটারে ৫০টি চারার প্রয়োজন</li>
+                                    <li>বীজতলায় ৫০-৬০ দিনের চারা রোপণ করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সারের মাত্রা</h3>
+                            <div class="guide-content">
+                                <table class="fertilizer-table">
+                                    <tr>
+                                        <th>সার এর ধরন</th>
+                                        <th>পরিমাণ (প্রতি হেক্টর)</th>
+                                    </tr>
+                                    <tr>
+                                        <td>জৈব সার</td>
+                                        <td>১০-১৫ টন</td>
+                                    </tr>
+                                    <tr>
+                                        <td>ইউরিয়া</td>
+                                        <td>৩০০ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>টিএসপি</td>
+                                        <td>১৫০ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>এমওপি</td>
+                                        <td>২০০ কেজি</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সেচ ব্যবস্থা</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>প্রথম সেচ:</strong> রোপণের ২-৩ দিন পর</li>
+                                    <li><strong>দ্বিতীয় সেচ:</strong> ১৫-২০ দিন পর</li>
+                                    <li><strong>অন্যান্য সেচ:</strong> প্রতি ১০-১৫ দিনে</li>
+                                    <li>ফুল ও ফল ধরার সময় বেশি সেচের প্রয়োজন</li>
+                                    <li>সাধারণত ১৫-২০টি সেচ প্রয়োজন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">রোগ দমন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>লেট ব্লাইট:</strong> ম্যানকোজেব ২.৫% ছিটান</li>
+                                    <li><strong>আর্লি ব্লাইট:</strong> কপার অক্সিক্লোরাইড ৫০% প্রয়োগ করুন</li>
+                                    <li><strong>ব্যাক্টেরিয়াল উইল্ট:</strong> আক্রান্ত গাছ তুলে ফেলুন এবং জমিতে লাইম প্রয়োগ করুন</li>
+                                    <li><strong>ভাইরাস রোগ:</strong> সুস্থ গাছ রোপণ করুন এবং বাহক পোকা দমন করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">পোকা দমন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>পাতা খাওয়া কীট:</strong> কুইনালফস ২৫% প্রয়োগ করুন</li>
+                                    <li><strong>ফল ছিদ্রকারী:</strong> স্পাইনোসাড ৪৫% ছিটান</li>
+                                    <li><strong>থ্রিপস:</strong> অ্যাসিটামিপ্রিড ২০% ইসি ব্যবহার করুন</li>
+                                    <li><strong>সাদা মাছি:</strong> নিম তেল ৫% ছিটান</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">ফসল তোলা</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>ফল সবুজ থেকে গোলাপি বর্ণ ধারণ করলে সংগ্রহ করুন</li>
+                                    <li>প্রতি ৫-৭ দিন অন্তরে ফল সংগ্রহ করুন</li>
+                                    <li>পরিপক্ক ফল হাতে তুলে সংগ্রহ করুন</li>
+                                    <li>সংগৃহীত ফল মাঝেমাঝে ওঠান যাতে কোন ক্ষতি না হয়</li>
+                                    <li>ফলন: প্রতি হেক্টরে ৪০-৫০ টন</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brinjal (বেগুন) -->
+        <section class="crop-guide section bg-light" id="brinjal">
+            <div class="container">
+                <div class="crop-guide-header">
+                    <div class="crop-header-content">
+                        <h2 class="crop-guide-title">বেগুন চাষ</h2>
+                        <p class="crop-guide-subtitle">বছরব্যাপী বেগুন চাষের সফল পদ্ধতি</p>
+                    </div>
+                    <div class="crop-header-image">
+                        <img src="https://images.pexels.com/photos/533882/pexels-photo-533882.jpeg?auto=compress&cs=tinysrgb&w=600" alt="বেগুন বাগান" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="crop-content">
+                    <div class="crop-guide-grid">
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বপনের উপযুক্ত সময়</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>বর্ষাকালীন:</strong> মে-জুন (সেরা)</li>
+                                    <li><strong>শীতকালীন:</strong> আগস্ট-সেপ্টেম্বর</li>
+                                    <li><strong>গ্রীষ্মকালীন:</strong> জানুয়ারি-ফেব্রুয়ারি</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">জমি প্রস্তুতি</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>উঁচু এবং সুঝরা জমি নির্বাচন করুন</li>
+                                    <li>৬-৭ বার চাষ করে মাটি সুঝরা করুন</li>
+                                    <li>মেড তৈরি করে বেগুন রোপণ করুন</li>
+                                    <li>পানি নিকাশের সুবিধা নিশ্চিত করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বীজ নির্বাচন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>উচ্চ ফলনশীল এবং রোগ প্রতিরোধী জাত ব্যবহার করুন</li>
+                                    <li>প্রতি শতকে ৩৫-৪০ গ্রাম বীজ প্রয়োজন</li>
+                                    <li>প্রতি বর্গমিটারে ২৫-৩০টি চারার প্রয়োজন</li>
+                                    <li>বীজতলায় ৬০-৭০ দিনের চারা রোপণ করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সারের মাত্রা</h3>
+                            <div class="guide-content">
+                                <table class="fertilizer-table">
+                                    <tr>
+                                        <th>সার এর ধরন</th>
+                                        <th>পরিমাণ (প্রতি হেক্টর)</th>
+                                    </tr>
+                                    <tr>
+                                        <td>জৈব সার</td>
+                                        <td>১০-১৫ টন</td>
+                                    </tr>
+                                    <tr>
+                                        <td>ইউরিয়া</td>
+                                        <td>২৫০ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>টিএসপি</td>
+                                        <td>১৫০ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>এমওপি</td>
+                                        <td>১৫০ কেজি</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সেচ ব্যবস্থা</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>প্রথম সেচ:</strong> রোপণের ২-৩ দিন পর</li>
+                                    <li><strong>গ্রীষ্মকালীন:</strong> ৫-৭ দিনে একবার</li>
+                                    <li><strong>শীতকালীন:</strong> ১০-১৫ দিনে একবার</li>
+                                    <li><strong>বর্ষাকালীন:</strong> প্রয়োজন অনুযায়ী</li>
+                                    <li>ফুল ও ফল ধরার সময় নিয়মিত সেচ জরুরি</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">রোগ দমন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>ফিউজেরিয়াম উইল্ট:</strong> ট্রাইকোডারমা ব্যবহার করুন</li>
+                                    <li><strong>ফটোফথোরা ব্লাইট:</strong> ম্যানকোজেব ২.৫% ছিটান</li>
+                                    <li><strong>অ্যান্থ্রাক্নোজ:</strong> কার্বেন্ডাজিম ৫০% প্রয়োগ করুন</li>
+                                    <li><strong>ব্যাকটেরিয়াল উইল্ট:</strong> আক্রান্ত গাছ তুলে ফেলুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">পোকা দমন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>গোটা বোরার:</strong> কার্বোফিউরান ৩% পাউডার ব্যবহার করুন</li>
+                                    <li><strong>পাতা খাওয়া কীট:</strong> কুইনালফস ২৫% ছিটান</li>
+                                    <li><strong>থ্রিপস:</strong> স্পাইনোসাড ৪৫% প্রয়োগ করুন</li>
+                                    <li><strong>সাদা মাছি:</strong> নিম তেল ৫% ছিটান</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">ফসল তোলা</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>ফল সবুজ এবং উজ্জ্বল হলেই সংগ্রহ করুন</li>
+                                    <li>ফল খুব বড় হতে দেবেন না</li>
+                                    <li>প্রতি ২-৩ দিন অন্তরে ফল সংগ্রহ করুন</li>
+                                    <li>ছুরি বা চাকু দিয়ে ফল আলাদা করুন</li>
+                                    <li>ফলন: প্রতি হেক্টরে ৩০-৪০ টন</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chili (মরিচ) -->
+        <section class="crop-guide section" id="chili">
+            <div class="container">
+                <div class="crop-guide-header">
+                    <div class="crop-header-content">
+                        <h2 class="crop-guide-title">মরিচ চাষ</h2>
+                        <p class="crop-guide-subtitle">মূল্যবান মসলা মরিচের চাষ ও লাভ বৃদ্ধি</p>
+                    </div>
+                    <div class="crop-header-image">
+                        <img src="https://images.pexels.com/photos/533882/pexels-photo-533882.jpeg?auto=compress&cs=tinysrgb&w=600" alt="মরিচ বাগান" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="crop-content">
+                    <div class="crop-guide-grid">
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বপনের উপযুক্ত সময়</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>বর্ষাকালীন:</strong> এপ্রিল-জুন</li>
+                                    <li><strong>শীতকালীন:</strong> সেপ্টেম্বর-অক্টোবর</li>
+                                    <li>সর্বোত্তম তাপমাত্রা: ২১-২৯ ডিগ্রি সেলসিয়াস</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">জমি প্রস্তুতি</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>উঁচু এবং সুঝরা জমি নির্বাচন করুন</li>
+                                    <li>৫-৬ বার গভীর চাষ দিয়ে মাটি প্রস্তুত করুন</li>
+                                    <li>মেড তৈরি করে মরিচ রোপণ করুন</li>
+                                    <li>পানি নিকাশের ব্যবস্থা নিশ্চিত করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বীজ নির্বাচন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>উচ্চ ফলনশীল এবং মানসম্পন্ন জাত ব্যবহার করুন</li>
+                                    <li>প্রতি শতকে ৬০-৮০ গ্রাম বীজ প্রয়োজন</li>
+                                    <li>প্রতি বর্গমিটারে ৪০-৫০টি চারার প্রয়োজন</li>
+                                    <li>বীজতলায় ৬-৮ সপ্তাহের চারা রোপণ করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সারের মাত্রা</h3>
+                            <div class="guide-content">
+                                <table class="fertilizer-table">
+                                    <tr>
+                                        <th>সার এর ধরন</th>
+                                        <th>পরিমাণ (প্রতি হেক্টর)</th>
+                                    </tr>
+                                    <tr>
+                                        <td>জৈব সার</td>
+                                        <td>১০-১৫ টন</td>
+                                    </tr>
+                                    <tr>
+                                        <td>ইউরিয়া</td>
+                                        <td>২০০ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>টিএসপি</td>
+                                        <td>১০০ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>এমওপি</td>
+                                        <td>১২৫ কেজি</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সেচ ব্যবস্থা</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>প্রথম সেচ:</strong> রোপণের ২-৩ দিন পর</li>
+                                    <li><strong>গ্রীষ্মকালীন:</strong> ৫-৭ দিনে একবার</li>
+                                    <li><strong>শীতকালীন:</strong> ১৫-২০ দিনে একবার</li>
+                                    <li><strong>বর্ষাকালীন:</strong> প্রয়োজন অনুযায়ী</li>
+                                    <li>ফুল ও ফল ধরার সময় নিয়মিত সেচ অপরিহার্য</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">রোগ দমন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>পাতার দাগ রোগ:</strong> ম্যানকোজেব ২% ছিটান</li>
+                                    <li><strong>অ্যান্থ্রাক্নোজ:</strong> কার্বেন্ডাজিম ৫০% প্রয়োগ করুন</li>
+                                    <li><strong>ডাইব্যাক:</strong> প্রোপিকোনাজল ২৫% ছিটান</li>
+                                    <li><strong>ভাইরাস রোগ:</strong> ভেক্টর পোকা নিয়ন্ত্রণ করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">পোকা দমন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>ফল বিদ্ধ কারী:</strong> স্পাইনোসাড ৪৫% ছিটান</li>
+                                    <li><strong>পাতা খাওয়া কীট:</strong> কুইনালফস ২৫% প্রয়োগ করুন</li>
+                                    <li><strong>শুঁড়ি পোকা:</strong> ইমিডাক্লোপ্রিড ১৭.৮% ছিটান</li>
+                                    <li><strong>অ্যাফিড:</strong> নিম তেল ৫% ছিটান</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">ফসল তোলা</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>ফল সবুজ থেকে লাল রঙ ধারণ করলে সংগ্রহ করুন</li>
+                                    <li>সবুজ মরিচ বাজারের চাহিদা অনুযায়ী সংগ্রহ করুন</li>
+                                    <li>লাল মরিচ সম্পূর্ণ পরিপক্ক হলে সংগ্রহ করুন</li>
+                                    <li>নিয়মিত ফল সংগ্রহ বৃদ্ধি করে ফলনকে উৎসাহিত করে</li>
+                                    <li>ফলন: প্রতি হেক্টরে ১৫-২০ টন (সবুজ)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mustard (সরিষা) -->
+        <section class="crop-guide section bg-light" id="mustard">
+            <div class="container">
+                <div class="crop-guide-header">
+                    <div class="crop-header-content">
+                        <h2 class="crop-guide-title">সরিষা চাষ</h2>
+                        <p class="crop-guide-subtitle">শীতকালীন তৈল বীজ সরিষার চাষ পদ্ধতি</p>
+                    </div>
+                    <div class="crop-header-image">
+                        <img src="https://images.pexels.com/photos/533882/pexels-photo-533882.jpeg?auto=compress&cs=tinysrgb&w=600" alt="সরিষা ক্ষেত" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="crop-content">
+                    <div class="crop-guide-grid">
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বপনের উপযুক্ত সময়</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>অক্টোবর-নভেম্বর</li>
+                                    <li>সর্বোত্তম সময়: মধ্য অক্টোবর</li>
+                                    <li>দেরিতে বপন করলে ফলন কমে যায়</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">জমি প্রস্তুতি</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>উঁচু এবং ভালো পানি নিকাশযুক্ত জমি নির্বাচন করুন</li>
+                                    <li>৩-৪ বার চাষ করে মাটি প্রস্তুত করুন</li>
+                                    <li>সমতল এবং সুঝরা জমি তৈরি করুন</li>
+                                    <li>জৈব সার মিশ্রিত করে বপনের জন্য প্রস্তুত করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">বীজ নির্বাচন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>উচ্চ ফলনশীল এবং রোগ প্রতিরোধী জাত ব্যবহার করুন</li>
+                                    <li>প্রতি হেক্টরে ৮-১০ কেজি বীজ প্রয়োজন</li>
+                                    <li>বীজ বড় এবং স্বাস্থ্যকর হতে হবে</li>
+                                    <li>বীজ শোধন ট্রাইকোডারমা দিয়ে করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সারের মাত্রা</h3>
+                            <div class="guide-content">
+                                <table class="fertilizer-table">
+                                    <tr>
+                                        <th>সার এর ধরন</th>
+                                        <th>পরিমাণ (প্রতি হেক্টর)</th>
+                                    </tr>
+                                    <tr>
+                                        <td>জৈব সার</td>
+                                        <td>৮-১০ টন</td>
+                                    </tr>
+                                    <tr>
+                                        <td>ইউরিয়া</td>
+                                        <td>১০০-১২৫ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>টিএসপি</td>
+                                        <td>৫০ কেজি</td>
+                                    </tr>
+                                    <tr>
+                                        <td>এমওপি</td>
+                                        <td>৬০ কেজি</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">সেচ ব্যবস্থা</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>প্রথম সেচ:</strong> বপনের ৩০-৩৫ দিন পর</li>
+                                    <li><strong>দ্বিতীয় সেচ:</strong> ফুলের আগে (৬০-৬৫ দিন)</li>
+                                    <li><strong>তৃতীয় সেচ:</strong> ফুল ফোটার সময় (৮৫-৯০ দিন)</li>
+                                    <li>সাধারণত ২-৩টি সেচ প্রয়োজন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">রোগ দমন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>হোয়াইট রাস্ট:</strong> কপার অক্সিক্লোরাইড ৫০% ছিটান</li>
+                                    <li><strong>অ্যালটারনেরিয়া লিফ স্পট:</strong> ম্যানকোজেব ২% প্রয়োগ করুন</li>
+                                    <li><strong>স্ক্লেরোটিনিয়া স্টেম রট:</strong> আক্রান্ত গাছ তুলে ফেলুন</li>
+                                    <li>ফাঙ্গাল রোগ প্রতিরোধে ট্রাইকোডারমা ব্যবহার করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">পোকা দমন</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li><strong>ফড়িং:</strong> ডাইমেথোয়েট ৩০% ছিটান</li>
+                                    <li><strong>সরলী পোকা:</strong> কুইনালফস ২৫% প্রয়োগ করুন</li>
+                                    <li><strong>ডিভ বোরার:</strong> মেলাথিয়ন ৫% ছিটান</li>
+                                    <li><strong>শুঁড়ি পোকা:</strong> নিম তেল ৫% প্রয়োগ করুন</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-section">
+                            <h3 class="guide-section-title">ফসল তোলা</h3>
+                            <div class="guide-content">
+                                <ul class="guide-list">
+                                    <li>ফল হলুদ বর্ণ ধারণ করে এবং শুকিয়ে আসলে কাটুন</li>
+                                    <li>ডিসেম্বর-জানুয়ারিতে সাধারণত ফসল তোলা হয়</li>
+                                    <li>ফসল কাটার পর রোদে ভালোভাবে শুকাতে হবে</li>
+                                    <li>মাড়াই করে বীজ আলাদা করুন</li>
+                                    <li>ফলন: প্রতি হেক্টরে ১.৫-২ টন</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="cta-section section" id="ctaSection">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">আরও কৃষি পরামর্শের জন্য আমাদের সাথে থাকুন</h2>
+                    <p class="cta-text">আপনার কৃষি সমস্যার সমাধান পেতে এবং আধুনিক চাষ পদ্ধতি শিখতে আমাদের সাথে যোগাযোগ করুন।</p>
+                    <div class="cta-btns">
+                        <a href="contact.html" class="btn btn-primary btn-lg">যোগাযোগ করুন</a>
+                        <a href="index.html" class="btn btn-outline btn-lg">হোমে ফিরুন</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-icon">🌾</span>
+                        <span class="logo-text">সস্য</span>
+                    </a>
+                    <p class="footer-description">বাংলাদেশের কৃষি জ্ঞান প্ল্যাটফর্ম। কৃষকদের জন্য নির্ভরযোগ্য তথ্য ও পরামর্শ।</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3V2z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#fff"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5 0-.28-.03-.56-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-title">দ্রুত লিংক</h3>
+                    <ul>
+                        <li><a href="index.html">হোম</a></li>
+                        <li><a href="crops.html">ফসল চাষ</a></li>
+                        <li><a href="fertilizers.html">সার ও কীটনাশক</a></li>
+                        <li><a href="livestock.html">গবাদি পশু</a></li>
+                        <li><a href="calendar.html">ঋতু ক্যালেন্ডার</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-title">সম্পদ</h3>
+                    <ul>
+                        <li><a href="blog.html">ব্লগ</a></li>
+                        <li><a href="about.html">আমাদের সম্পর্কে</a></li>
+                        <li><a href="contact.html">যোগাযোগ</a></li>
+                        <li><a href="#">গ্যালারি</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3 class="footer-title">যোগাযোগ</h3>
+                    <ul>
+                        <li>
+                            <span class="contact-icon">📍</span>
+                            <span>ঢাকা, বাংলাদেশ</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">📞</span>
+                            <span>+৮৮০ ১৭XX-XXXXXX</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">✉️</span>
+                            <span>info@sosso.bd</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; ২০২৬ সস্য। সর্বস্বত্ব সংরক্ষিত।</p>
+                <div class="footer-legal">
+                    <a href="#">গোপনীয়তা নীতি</a>
+                    <a href="#">শর্তাবলী</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script type="module" src="/main.js"></script>
+</body>
+</html>

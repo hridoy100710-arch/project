@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="সস্য সম্পর্কে জানুন - বাংলাদেশের কৃষি জ্ঞান প্ল্যাটফর্ম। আমাদের মিশন, ভিশন এবং মূল্যবোধ।">
+    <meta name="keywords" content="সস্য, কৃষি প্ল্যাটফর্ম, বাংলাদেশ, কৃষি জ্ঞান, মিশন, দৃষ্টিভঙ্গি">
+    <meta name="author" content="Sosso Bangladesh">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="আমাদের সম্পর্কে | সস্য - বাংলাদেশের কৃষি জ্ঞান প্ল্যাটফর্ম">
+    <meta property="og:description" content="সস্যর মিশন, ভিশন এবং বাংলাদেশি কৃষির প্রতি আমাদের প্রতিশ্রুতি জানুন।">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="bn_BD">
+
+    <link rel="icon" type="image/svg+xml" href="/vite.svg">
+    <title>আমাদের সম্পর্কে | সস্য - বাংলাদেশের কৃষি জ্ঞান প্ল্যাটফর্ম</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader-wrapper" id="loader">
+        <div class="loader">
+            <div class="leaf-loader"></div>
+            <p>লোড হচ্ছে...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🌾</span>
+                    <span class="logo-text">সস্য</span>
+                </a>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">হোম</a></li>
+                    <li><a href="crops.html" class="nav-link">ফসল চাষ</a></li>
+                    <li><a href="fertilizers.html" class="nav-link">সার ও কীটনাশক</a></li>
+                    <li><a href="livestock.html" class="nav-link">গবাদি পশু</a></li>
+                    <li><a href="calendar.html" class="nav-link">ঋতু ক্যালেন্ডার</a></li>
+                    <li><a href="blog.html" class="nav-link">ব্লগ</a></li>
+                    <li><a href="about.html" class="nav-link active">আমাদের সম্পর্কে</a></li>
+                    <li><a href="contact.html" class="nav-link">যোগাযোগ</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                        <span class="sun-icon">☀</span>
+                        <span class="moon-icon">☾</span>
+                    </button>
+                    <button class="search-btn" id="searchBtn" aria-label="Search">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="M21 21l-4.35-4.35"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-content">
+            <button class="search-close" id="searchClose">&times;</button>
+            <h3>কৃষি বিষয় খুঁজুন</h3>
+            <div class="search-input-wrapper">
+                <input type="text" id="searchInput" placeholder="ফসল, সার, রোগ ইত্যাদি খুঁজুন..." autocomplete="off">
+                <button class="search-submit">খুঁজুন</button>
+            </div>
+            <div class="search-results" id="searchResults">
+                <p class="search-hint">জনপ্রিয় অনুসন্ধান: ধান চাষ, গম, সার প্রয়োগ, গরু পালন</p>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Page Header with Breadcrumb -->
+        <section class="page-header">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html">হোম</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span>আমাদের সম্পর্কে</span>
+                </div>
+                <h1 class="page-title">আমাদের সম্পর্কে</h1>
+                <p class="page-subtitle">বাংলাদেশি কৃষির ভবিষ্যৎ গড়তে আমাদের যাত্রা</p>
+            </div>
+        </section>
+
+        <!-- About Hero Section -->
+        <section class="about-hero section">
+            <div class="container">
+                <div class="about-hero-content">
+                    <div class="about-hero-text">
+                        <span class="section-badge">আমাদের পরিচয়</span>
+                        <h2 class="section-title">সস্য - বাংলাদেশের কৃষি বিপ্লবের অগ্রদূত</h2>
+                        <p class="about-hero-description">
+                            সস্য একটি বিশ্বস্ত কৃষি জ্ঞান প্ল্যাটফর্ম যা বাংলাদেশের প্রতিটি কৃষকের জন্য আধুনিক এবং ব্যবহারিক কৃষি তথ্য প্রদান করে। আমরা বিশ্বাস করি যে প্রযুক্তি এবং জ্ঞানের মাধ্যমে কৃষকদের উৎপাদনশীলতা বৃদ্ধি করা সম্ভব।
+                        </p>
+                        <p class="about-hero-description">
+                            আমাদের প্ল্যাটফর্ম ফসল চাষ, পশুপালন, সার ব্যবস্থাপনা এবং ঋতু ভিত্তিক চাষের বিস্তারিত গাইড প্রদান করে। প্রতিটি তথ্য বাংলাদেশের স্থানীয় আবহাওয়া এবং মাটির জন্য বিশেষভাবে প্রস্তুত।
+                        </p>
+                        <div class="about-hero-cta">
+                            <a href="crops.html" class="btn btn-primary">ফসল গাইড অন্বেষণ করুন</a>
+                            <a href="contact.html" class="btn btn-secondary">আমাদের সাথে যোগাযোগ করুন</a>
+                        </div>
+                    </div>
+                    <div class="about-hero-image">
+                        <img src="https://images.pexels.com/photos/4874331/pexels-photo-4874331.jpeg?auto=compress&cs=tinysrgb&w=600" alt="সবুজ ক্ষেত এবং কৃষক" loading="lazy">
+                        <div class="about-image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission Section -->
+        <section class="mission-section section bg-light">
+            <div class="container">
+                <div class="mission-grid">
+                    <div class="mission-card">
+                        <div class="mission-icon">🎯</div>
+                        <h3>অভিলাষ (মিশন)</h3>
+                        <p>
+                            প্রতিটি বাংলাদেশি কৃষকের কাছে আধুনিক এবং নির্ভরযোগ্য কৃষি জ্ঞান পৌঁছে দেওয়া আমাদের প্রধান লক্ষ্য। আমরা প্রযুক্তির মাধ্যমে কৃষি উৎপাদনশীলতা বৃদ্ধি করতে এবং কৃষকদের আয় বাড়াতে প্রতিশ্রুতিবদ্ধ।
+                        </p>
+                        <ul class="mission-list">
+                            <li>সহজ এবং বোধগম্য কৃষি তথ্য প্রদান</li>
+                            <li>বিশেষজ্ঞ পরামর্শ এবং গাইডলাইন</li>
+                            <li>স্থানীয় পরিবেশের সাথে সামঞ্জস্যপূর্ণ সমাধান</li>
+                            <li>কৃষকদের আয় এবং উৎপাদন বৃদ্ধি</li>
+                        </ul>
+                    </div>
+
+                    <div class="mission-card">
+                        <div class="mission-icon">🌍</div>
+                        <h3>দৃষ্টিভঙ্গি (ভিশন)</h3>
+                        <p>
+                            বাংলাদেশে কৃষি খাতের ডিজিটাল রূপান্তর ঘটিয়ে একটি সমৃদ্ধ কৃষি সম্প্রদায় গড়ে তোলা আমাদের দীর্ঘমেয়াদী লক্ষ্য। আমরা এমন একটি ভবিষ্যৎ কল্পনা করি যেখানে প্রতিটি কৃষক আধুনিক কৃষি পদ্ধতি ব্যবহার করে লাভজনক ফসলের উৎপাদন করতে পারবে।
+                        </p>
+                        <ul class="mission-list">
+                            <li>প্রযুক্তি-চালিত কৃষি সম্প্রদায়</li>
+                            <li>টেকসই এবং পরিবেশ বান্ধব চাষ</li>
+                            <li>আঞ্চলিক খাদ্য নিরাপত্তা নিশ্চিতকরণ</li>
+                            <li>কৃষকদের মর্যাদা এবং সমৃদ্ধি বৃদ্ধি</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company Story Section -->
+        <section class="story-section section">
+            <div class="container">
+                <div class="story-content">
+                    <div class="story-text">
+                        <span class="section-badge">আমাদের গল্প</span>
+                        <h2 class="section-title">সস্যের যাত্রা শুরু থেকে আজ পর্যন্ত</h2>
+
+                        <div class="story-timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-marker">২০২৩</div>
+                                <div class="timeline-content">
+                                    <h4>প্রতিষ্ঠা এবং দৃষ্টিভঙ্গি</h4>
+                                    <p>সস্য প্রতিষ্ঠিত হয় বাংলাদেশের কৃষকদের জন্য একটি একক কৃষি জ্ঞান কেন্দ্র তৈরি করার উদ্দেশ্যে। আমাদের সংস্থাপক দল স্থানীয় কৃষকদের সাথে আলোচনা করে প্ল্যাটফর্মটি ডিজাইন করেন।</p>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-marker">২০২৩-২০২৪</div>
+                                <div class="timeline-content">
+                                    <h4>প্রাথমিক উন্নয়ন এবং সম্প্রসারণ</h4>
+                                    <p>প্রথম বছরে আমরা ৫০টিরও বেশি ফসলের বিস্তারিত গাইড তৈরি করি এবং বিভিন্ন অঞ্চলের কৃষকদের কাছ থেকে মূল্যবান প্রতিক্রিয়া সংগ্রহ করি।</p>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-marker">২০২৪-বর্তমান</div>
+                                <div class="timeline-content">
+                                    <h4>বৃদ্ধি এবং প্রভাব</h4>
+                                    <p>বর্তমানে সস্য বাংলাদেশের ৬৪টি জেলায় সক্রিয় এবং দশ হাজারেরও বেশি কৃষক আমাদের প্ল্যাটফর্ম ব্যবহার করছেন। আমরা ক্রমাগত নতুন বৈশিষ্ট্য এবং সামগ্রী যোগ করছি।</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="story-image">
+                        <img src="https://images.pexels.com/photos/2255935/pexels-photo-2255935.jpeg?auto=compress&cs=tinysrgb&w=600" alt="সস্যের যাত্রা" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Sosso Exists Section -->
+        <section class="why-section section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">আমাদের কারণ</span>
+                    <h2 class="section-title">সস্য কেন দরকার?</h2>
+                    <p class="section-subtitle">বাংলাদেশের কৃষি খাতের চ্যালেঞ্জ এবং সমাধান</p>
+                </div>
+
+                <div class="why-grid">
+                    <div class="why-card">
+                        <div class="why-icon">📚</div>
+                        <h3>তথ্যের অভাব</h3>
+                        <p>
+                            অনেক কৃষক আধুনিক চাষ পদ্ধতি সম্পর্কে জানেন না। ঐতিহ্যবাহী পদ্ধতি অনুসরণ করে তারা কম ফলন পান। সস্য এই তথ্যের শূন্যতা পূরণ করে।
+                        </p>
+                    </div>
+
+                    <div class="why-card">
+                        <div class="why-icon">🌾</div>
+                        <h3>উৎপাদনশীলতা বৃদ্ধি</h3>
+                        <p>
+                            সঠিক পদ্ধতি এবং সময়মত পরামর্শ পেলে কৃষকরা তাদের ফলন ২০-৩০% বৃদ্ধি করতে পারেন। এটি তাদের আয় এবং জীবনযাত্রার মান উন্নত করে।
+                        </p>
+                    </div>
+
+                    <div class="why-card">
+                        <div class="why-icon">💰</div>
+                        <h3>খরচ হ্রাস</h3>
+                        <p>
+                            অনাবশ্যক সার এবং কীটনাশক ব্যবহার করে অনেক কৃষক তাদের খরচ বাড়ান। সঠিক দিকনির্দেশনায় তারা ২৫-৩৫% খরচ কমাতে পারেন।
+                        </p>
+                    </div>
+
+                    <div class="why-card">
+                        <div class="why-icon">🌱</div>
+                        <h3>পরিবেশ সুরক্ষা</h3>
+                        <p>
+                            পরিবেশ বান্ধব চাষ পদ্ধতি প্রচার করে আমরা মাটি এবং পানির গুণমান রক্ষা করছি। টেকসই কৃষি আমাদের ভবিষ্যতের নিশ্চয়তা।
+                        </p>
+                    </div>
+
+                    <div class="why-card">
+                        <div class="why-icon">🤝</div>
+                        <h3>সম্প্রদায় সংযোগ</h3>
+                        <p>
+                            কৃষকরা একে অপরের অভিজ্ঞতা শেয়ার করতে পারেন এবং সমমনা মানুষদের সাথে নেটওয়ার্ক তৈরি করতে পারেন। এটি তাদের সমবায় শক্তি বৃদ্ধি করে।
+                        </p>
+                    </div>
+
+                    <div class="why-card">
+                        <div class="why-icon">🎓</div>
+                        <h3>দক্ষতা উন্নয়ন</h3>
+                        <p>
+                            প্রযুক্তি এবং কৃষি জ্ঞানের সমন্বয় নতুন প্রজন্মের কৃষকদের আকৃষ্ট করে। শিক্ষিত কৃষক বেশি দক্ষতার সাথে কাজ করতে পারেন।
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Commitment Section -->
+        <section class="commitment-section section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">আমাদের প্রতিশ্রুতি</span>
+                    <h2 class="section-title">বাংলাদেশি কৃষির প্রতি আমাদের অঙ্গীকার</h2>
+                </div>
+
+                <div class="commitment-content">
+                    <div class="commitment-item">
+                        <div class="commitment-number">০১</div>
+                        <h3>বিশ্বাসযোগ্য তথ্য</h3>
+                        <p>আমরা শুধুমাত্র যাচাইকৃত এবং বৈজ্ঞানিক তথ্য প্রদান করি। প্রতিটি নির্দেশিকা কৃষি বিশেষজ্ঞদের দ্বারা পর্যালোচনা করা হয়।</p>
+                    </div>
+
+                    <div class="commitment-item">
+                        <div class="commitment-number">০২</div>
+                        <h3>সাশ্রয়ী অ্যাক্সেস</h3>
+                        <p>সস্যের সমস্ত সামগ্রী বিনামূল্যে উপলব্ধ। আমরা বিশ্বাস করি জ্ঞান সবার অধিকার।</p>
+                    </div>
+
+                    <div class="commitment-item">
+                        <div class="commitment-number">০৩</div>
+                        <h3>ক্রমাগত উন্নতি</h3>
+                        <p>কৃষকদের প্রতিক্রিয়া শুনে আমরা আমাদের সেবা ক্রমাগত উন্নত করি। গ্রাহক সন্তুষ্টি আমাদের অগ্রাধিকার।</p>
+                    </div>
+
+                    <div class="commitment-item">
+                        <div class="commitment-number">০৪</div>
+                        <h3>সামাজিক দায়বদ্ধতা</h3>
+                        <p>আমরা কৃষি শিক্ষা এবং সম্প্রদায় উন্নয়ন কর্মসূচিতে সক্রিয়ভাবে অংশগ্রহণ করি।</p>
+                    </div>
+
+                    <div class="commitment-item">
+                        <div class="commitment-number">০৫</div>
+                        <h3>নবায়নযোগ্য প্রযুক্তি</h3>
+                        <p>আমরা পরিবেশ বান্ধব এবং টেকসই কৃষি পদ্ধতি প্রচার করি।</p>
+                    </div>
+
+                    <div class="commitment-item">
+                        <div class="commitment-number">০৬</div>
+                        <h3>ন্যায্য মূল্য</h3>
+                        <p>আমরা কৃষকদের তাদের পণ্যের ন্যায্য মূল্য পেতে সাহায্য করি এবং বাজার সম্পর্কে তথ্য প্রদান করি।</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section class="values-section section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">আমাদের মূল্যবোধ</span>
+                    <h2 class="section-title">সস্যের মূল নীতিমালা</h2>
+                    <p class="section-subtitle">এই মূল্যবোধগুলি আমাদের প্রতিটি কর্মকে পরিচালনা করে</p>
+                </div>
+
+                <div class="value-cards">
+                    <div class="value-card">
+                        <div class="value-icon">🌍</div>
+                        <h3>সততা</h3>
+                        <p>
+                            আমরা সবসময় সত্য এবং স্বচ্ছতার সাথে কাজ করি। কৃষকদের সাথে আমাদের প্রতিটি সম্পর্ক বিশ্বাসের উপর ভিত্তি করে গড়ে ওঠে। মিথ্যা বা বিভ্রান্তিমূলক তথ্য আমাদের প্ল্যাটফর্মে স্থান পায় না।
+                        </p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-icon">🤝</div>
+                        <h3>সমতা</h3>
+                        <p>
+                            প্রতিটি কৃষক সমান গুরুত্বপূর্ণ। ছোট খামার বা বড় খামার, আমরা সবাইকে একই মানের সেবা প্রদান করি। লিঙ্গ, বয়স বা অঞ্চল নির্বিশেষে সবার জন্য আমাদের দরজা খোলা।
+                        </p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-icon">🌱</div>
+                        <h3>স্থায়িত্ব</h3>
+                        <p>
+                            ভবিষ্যৎ প্রজন্মের কথা চিন্তা করে আমরা পরিবেশ বান্ধব চাষ পদ্ধতি প্রচার করি। মাটির স্বাস্থ্য, পানির সংরক্ষণ এবং জৈব বৈচিত্র্য আমাদের অগ্রাধিকার।
+                        </p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-icon">💡</div>
+                        <h3>উদ্ভাবন</h3>
+                        <p>
+                            আমরা ক্রমাগত নতুন পদ্ধতি এবং প্রযুক্তি অন্বেষণ করি যা কৃষকদের সাহায্য করতে পারে। আধুনিক বিজ্ঞান এবং ঐতিহ্যবাহী জ্ঞানের সমন্বয় আমাদের শক্তি।
+                        </p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-icon">🎯</div>
+                        <h3>উৎকর্ষতা</h3>
+                        <p>
+                            আমরা উচ্চ মানের সামগ্রী এবং সেবা প্রদানে প্রতিশ্রুতিবদ্ধ। প্রতিটি গাইড, প্রতিটি পরামর্শ সযত্নে প্রস্তুত করা হয় সর্বোচ্চ মান নিশ্চিত করতে।
+                        </p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-icon">❤️</div>
+                        <h3>করুণা</h3>
+                        <p>
+                            বাংলাদেশের কৃষকদের চ্যালেঞ্জ আমরা হৃদয় দিয়ে বুঝি। তাদের কষ্ট লাঘব এবং সমৃদ্ধি নিশ্চিত করা আমাদের দায়িত্ব এবং আবেগ।
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Section -->
+        <section class="stats-section section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">সস্যের প্রভাব এবং পরিসংখ্যান</h2>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-icon">🌾</span>
+                        <span class="stat-value counter" data-target="50">0</span>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label">ফসল গাইড</span>
+                        <p class="stat-description">বিস্তারিত চাষ পদ্ধতি এবং গাইড</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <span class="stat-icon">👨‍🌾</span>
+                        <span class="stat-value counter" data-target="10000">0</span>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label">সক্রিয় কৃষক</span>
+                        <p class="stat-description">বাংলাদেশ জুড়ে আমাদের কৃষক সম্প্রদায়</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <span class="stat-icon">📝</span>
+                        <span class="stat-value counter" data-target="500">0</span>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label">শিক্ষামূলক নিবন্ধ</span>
+                        <p class="stat-description">কৃষি সংক্রান্ত বিস্তারিত প্রবন্ধ ও টিপস</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <span class="stat-icon">🏆</span>
+                        <span class="stat-value counter" data-target="64">0</span>
+                        <span class="stat-suffix">টি</span>
+                        <span class="stat-label">জেলা কভারেজ</span>
+                        <p class="stat-description">বাংলাদেশের সকল জেলায় আমাদের উপস্থিতি</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team/Expert Section -->
+        <section class="team-section section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">আমাদের দল</span>
+                    <h2 class="section-title">কৃষি বিশেষজ্ঞ এবং পরামর্শদাতা</h2>
+                    <p class="section-subtitle">সস্য পরিচালনা করেন কৃষি বিশেষজ্ঞ, প্রকৌশলী এবং নিবেদিত পেশাদারদের একটি দল</p>
+                </div>
+
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=300" alt="কৃষি বিশেষজ্ঞ" loading="lazy">
+                        </div>
+                        <h3>কৃষি বিভাগ</h3>
+                        <p class="team-role">ফসল এবং মাটি বিশেষজ্ঞ</p>
+                        <p>ঐতিহ্য এবং আধুনিকতার সমন্বয়ে প্রতিটি ফসলের জন্য সর্বোত্তম পদ্ধতি নির্ধারণ করি।</p>
+                    </div>
+
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="https://images.pexels.com/photos/5632399/pexels-photo-5632399.jpeg?auto=compress&cs=tinysrgb&w=300" alt="পশুপালন বিশেষজ্ঞ" loading="lazy">
+                        </div>
+                        <h3>পশুপালন বিভাগ</h3>
+                        <p class="team-role">পশুচিকিৎসক এবং পশুপালন বিশেষজ্ঞ</p>
+                        <p>গবাদি পশু, হাঁস-মুরগি এবং অন্যান্য পশু পালনের সম্পূর্ণ নির্দেশনা প্রদান করি।</p>
+                    </div>
+
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="https://images.pexels.com/photos/3769974/pexels-photo-3769974.jpeg?auto=compress&cs=tinysrgb&w=300" alt="প্রযুক্তি দল" loading="lazy">
+                        </div>
+                        <h3>প্রযুক্তি বিভাগ</h3>
+                        <p class="team-role">সফটওয়্যার ইঞ্জিনিয়ার এবং ডিজাইনার</p>
+                        <p>ব্যবহারকারী বান্ধব প্ল্যাটফর্ম তৈরি করে তথ্য সকলের কাছে সহজলভ্য করছি।</p>
+                    </div>
+
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="https://images.pexels.com/photos/3807514/pexels-photo-3807514.jpeg?auto=compress&cs=tinysrgb&w=300" alt="গবেষণা দল" loading="lazy">
+                        </div>
+                        <h3>গবেষণা বিভাগ</h3>
+                        <p class="team-role">কৃষি গবেষণক এবং পরামর্শদাতা</p>
+                        <p>সর্বশেষ গবেষণা এবং কৃষি উদ্ভাবন আমাদের প্ল্যাটফর্মে তুলে ধরি।</p>
+                    </div>
+                </div>
+
+                <div class="team-info">
+                    <p class="team-description">
+                        আমাদের দল সারা দেশের বিভিন্ন কৃষি বিশ্ববিদ্যালয় এবং গবেষণা প্রতিষ্ঠান থেকে নির্বাচিত। প্রতিটি সদস্য তাদের ক্ষেত্রে অভিজ্ঞ এবং বাংলাদেশের কৃষি উন্নয়নে নিবেদিত।
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="cta-section section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">সস্যের সাথে যুক্ত হন</h2>
+                    <p class="cta-text">আপনার কৃষি যাত্রা শুরু করুন আজই। হাজার হাজার কৃষকের সাথে জয়েন করুন এবং আধুনিক কৃষি জ্ঞান পান।</p>
+                    <div class="cta-btns">
+                        <a href="crops.html" class="btn btn-primary btn-lg">ফসল গাইড অন্বেষণ করুন</a>
+                        <a href="contact.html" class="btn btn-outline btn-lg">আমাদের সাথে যোগাযোগ করুন</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-icon">🌾</span>
+                        <span class="logo-text">সস্য</span>
+                    </a>
+                    <p class="footer-description">বাংলাদেশের কৃষি জ্ঞান প্ল্যাটফর্ম। কৃষকদের জন্য নির্ভরযোগ্য তথ্য ও পরামর্শ।</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3V2z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#fff"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5 0-.28-.03-.56-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-title">দ্রুত লিংক</h3>
+                    <ul>
+                        <li><a href="index.html">হোম</a></li>
+                        <li><a href="crops.html">ফসল চাষ</a></li>
+                        <li><a href="fertilizers.html">সার ও কীটনাশক</a></li>
+                        <li><a href="livestock.html">গবাদি পশু</a></li>
+                        <li><a href="calendar.html">ঋতু ক্যালেন্ডার</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-title">সম্পদ</h3>
+                    <ul>
+                        <li><a href="blog.html">ব্লগ</a></li>
+                        <li><a href="about.html">আমাদের সম্পর্কে</a></li>
+                        <li><a href="contact.html">যোগাযোগ</a></li>
+                        <li><a href="#">গ্যালারি</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3 class="footer-title">যোগাযোগ</h3>
+                    <ul>
+                        <li>
+                            <span class="contact-icon">📍</span>
+                            <span>ঢাকা, বাংলাদেশ</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">📞</span>
+                            <span>+৮৮০ ১৭XX-XXXXXX</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">✉️</span>
+                            <span>info@sosso.bd</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; ২০২৬ সস্য। সর্বস্বত্ব সংরক্ষিত।</p>
+                <div class="footer-legal">
+                    <a href="#">গোপনীয়তা নীতি</a>
+                    <a href="#">শর্তাবলী</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
